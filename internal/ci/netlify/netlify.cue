@@ -125,6 +125,17 @@ redirects: [
 		from: "/issues/*"
 		to:   "https://github.com/cue-lang/cue/issues/:splat"
 	}, {
+		// The playground has moved to cue.dev. Netlify carries a share
+		// link's query string over to the target, and the browser keeps
+		// the settings held in its fragment, so every share link opens
+		// the same snippet with the same settings there. The rule names no
+		// path beyond /play/: the playground has none, and /play/* also
+		// matches /play itself. Robots may follow the permanent move.
+		from:   "/play/*"
+		to:     "https://cue.dev/play/"
+		status: 301
+		robotsTxt: disallow: false
+	}, {
 		from: "/discussion/*"
 		to:   "https://github.com/cue-lang/cue/discussions/:splat"
 	}, {
