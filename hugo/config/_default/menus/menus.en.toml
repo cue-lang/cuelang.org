@@ -28,7 +28,7 @@ weight = 411
 [[footer]]
 name = 'Playground'
 parent = 'column1'
-url = '/play/'
+url = 'https://cue.dev/play/'
 weight = 412
 
 [[footer]]
@@ -160,7 +160,7 @@ weight = 100
 [[main]]
 identifier = 'play'
 name = 'Play'
-url = '/play/'
+url = 'https://cue.dev/play/'
 weight = 101
 
 [[main]]

@@ -16,7 +16,7 @@ export GOCACHE=/caches/gobuild
 {{<warning>}}
 ### Try out CUE in your browser!
 You can use the latest version of CUE without installing anything -- just visit
-[cuelang.org/play](https://cuelang.org/play/)!
+[cue.dev/play](https://cue.dev/play/)!
 {{</warning>}}
 
 ## Installing the `cue` command

@@ -263,7 +263,7 @@ site: menus: en: {
 		{
 			identifier: "play"
 			name:       "Play"
-			url:        "/play/"
+			url:        "https://cue.dev/play/"
 			weight:     101
 		},
 		{
@@ -348,7 +348,7 @@ site: menus: en: {
 		{
 			parent: "column1"
 			name:   "Playground"
-			url:    "/play/"
+			url:    "https://cue.dev/play/"
 			weight: 412
 		},
 		{
