@@ -161,9 +161,6 @@ if [[ "${NETLIFY:-}" == "true" ]]; then
     bash _scripts/cacheWarm.bash
 fi
 
-# Build playground
-bash playground/_scripts/build.bash
-
 # Build the docker image as required (it is a no-op if it exists) but only if
 # we are not on Netlify (because if we are we don't have docker and we have
 # zero intention of running anything).

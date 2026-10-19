@@ -287,17 +287,6 @@ template: base.#writefs & {
 			"\(configDefault)/menus/menus.\(v).toml": contents: site.menus[v]
 		}
 
-		"playground/src/config/gen_cuelang_org_go_version.ts": {
-
-			encoding: "text"
-			contents: #"""
-				// \#(donotedit)
-
-				export const CUEVersion = '\#(versions.cue.playground.v)';
-
-				"""#
-		}
-
 		for _, cmd in command.cue {
 			"\(command.contentRoot)/\(cmd.dir)/page.cue": {
 				encoding: "text"
