@@ -12,6 +12,8 @@
 /projects/                          https://github.com/orgs/cue-lang/projects?query=is%3Aopen+sort%3Acreated-desc+is%3Apublic 302!
 /project/*                          https://github.com/orgs/cue-lang/projects/:splat 302!
 /projects/*                         https://github.com/orgs/cue-lang/projects/:splat 302!
+/releases/latest                    https://cue.dev/docs/releases/latest/ 302!
+/releases/                          https://cue.dev/docs/releases/ 302!
 /releases/*                         https://github.com/cue-lang/cue/releases/:splat 302!
 /s/community-calendar               https://calendar.google.com/calendar/u/0?cid=Y19lNzkxMWQ5OWQ4ZGIyMmU2ZTVjMzhkMTVkNjY2ZTVlNjdiNWE5ODNkZWU4N2JmNTU2NDY3NzI1OGIxYjJhMTFhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20 302!
 /docs/tour/basics/                  /docs/tour/basics/json-superset/ 302!
