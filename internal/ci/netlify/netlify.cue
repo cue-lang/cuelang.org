@@ -153,6 +153,20 @@ redirects: [
 		from: "/projects/*"
 		to:   "https://github.com/orgs/cue-lang/projects/:splat"
 	}, {
+		// The releases of the CUE Labs distribution of CUE are listed on
+		// cue.dev, and this is where the list of releases and the latest
+		// release lead. These two rules must come before "/releases/*":
+		// the first matching rule wins. Netlify matches a path with or
+		// without its trailing slash, so each rule covers both.
+		from: "/releases/latest"
+		to:   "https://cue.dev/docs/releases/latest/"
+	}, {
+		from: "/releases/"
+		to:   "https://cue.dev/docs/releases/"
+	}, {
+		// Every other path, such as a particular open-source release
+		// (/releases/tag/*) or one of its downloads (/releases/download/*),
+		// stays on GitHub.
 		from: "/releases/*"
 		to:   "https://github.com/cue-lang/cue/releases/:splat"
 	}, {
