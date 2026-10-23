@@ -3,7 +3,6 @@ title: "Documentation"
 index_hide: true
 cascade:
   header_type: wide
-disableNotification: true
 ---
 
 # Welcome to CUE!

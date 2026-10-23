@@ -133,7 +133,28 @@ site: params: {
 	logo: "svg/logo.svg"
 
 	// Site-wide notification-bar.
-	notification: {
+	//
+	// The bar usually announces the latest minor release. For the launch of
+	// CUE v0.18 it points instead to the announcement of the CUE Labs
+	// distribution on cue.dev, and the home page and the documentation index,
+	// which usually hide the bar, show it too. When the launch is over, and
+	// at the latest when the next minor release is announced, set
+	// notification to _releaseNotification and add "disableNotification:
+	// true" back to the front matter of content/_en.html and
+	// content/docs/_en.md.
+	notification: _distributionNotification
+
+	_distributionNotification: {
+		type: "cue-labs-distribution"
+		button: {
+			link: "https://cue.dev/blog/the-cue-labs-distribution/"
+			icon: "arrow-right"
+			text: "Read the announcement"
+		}
+		content: "**CUE v0.18.0 is out, and CUE now ships from cue.dev.**"
+	}
+
+	_releaseNotification: {
 		type: "cue-minor-release-\(versions.cue.latest.majorDotMinor)"
 		// Omitting the button field removes the bar's button entirely.
 		button: {
