@@ -7,13 +7,13 @@ images = ['img/social.png']
 logo = 'svg/logo.svg'
 
 [notification]
-content = '**CUE v0.17 is now available** -- learn more about its [new features and improvements](https://github.com/cue-lang/cue/releases/tag/v0.17.0)'
-type = 'cue-minor-release-v0.17'
+content = '**CUE v0.18.0 is out, and CUE now ships from cue.dev.**'
+type = 'cue-labs-distribution'
 
 [notification.button]
-icon = 'external-link'
-link = 'https://cue.dev/docs/installing-cue/'
-text = 'Get CUE'
+icon = 'arrow-right'
+link = 'https://cue.dev/blog/the-cue-labs-distribution/'
+text = 'Read the announcement'
 
 [[tags]]
 color = 'red'
