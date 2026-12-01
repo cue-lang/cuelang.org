@@ -2,4 +2,4 @@
 
 package cmd
 
-const dockerImageTag = "preprocessor:c4f5d642e60fccc61a809affc61cfeebecaedc5694bd1c5ae2b59898949257b4"
+const dockerImageTag = "preprocessor:6c2b17b4471a7df1a60f70f1444b845b9bb5536b3c65607dd1bcefaf4f88d6dc"

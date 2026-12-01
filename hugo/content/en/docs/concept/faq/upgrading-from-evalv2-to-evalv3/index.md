@@ -68,7 +68,7 @@ we encourage you to upgrade to the latest CUE version to use it:
 
 ````text { title="TERMINAL" type="terminal" codeToCopy="Y3VlIHZlcnNpb24=" }
 $ cue version
-cue version v0.17.0
+cue version v0.19.0-0.dev.0.20261201140553-807589727185
 ...
 ````
 
