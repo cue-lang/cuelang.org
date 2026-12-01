@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"cue schema": "9bD5KecbHc0PeID2cfHLzPFQaJdpSOSqS6ztipZ6h7E="
-								"good data":  "3Ylw3cYYaLhRIztoPz7CRkvh6vvFpD626ocev0L+IP8="
-								"bad data":   "kosk+vMeKpXYUbAT0tKUcFia72NlWP6ZwHiHB5IVYCo="
-								"main go":    "95tFj/3MMDkGJePJlsFWcKoYNFdqHD61lZ1uBNqVK1M="
+								"cue schema": "WPuNnGFatwlbETtFN8FN84zwct3QxCHlnhm+xG2FzQU="
+								"good data":  "gasID/xz/GpL1k6ufPDXvwv3XsaaBcYjHsQExMzsvz4="
+								"bad data":   "OfpQ7LNdDfM0UunI+B73UKk8fiv+pXsnReu9zOcnuQ0="
+								"main go":    "rL5TuLKWp6HzMJ3UjQ5ny/iDmLC4zodA2r8ANxUQMiI="
 							}
 							multi_step: {
-								hash:       "1JPN9HNLQP4KFO251T19C3AF4O9EH52P3EQ1IDCAGI5CLP9ALS3G===="
-								scriptHash: "35C4B4VLD67EOP3GK07P9OVJ7L4OK6A9TEPPJ9EFFL48LN5QNC90===="
+								hash:       "LH78K0JANEOFKIPUVF0F6123TP04UV297SVP21HJO8D2BFKBR4C0===="
+								scriptHash: "JFIKFDRCNM3SLJBBF3O0VMIP4T7VGMK62B4NC9U21PF7V3KROUC0===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -58,7 +58,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261201140553-807589727185"
 									exitCode: 0
 									output: """
 											...

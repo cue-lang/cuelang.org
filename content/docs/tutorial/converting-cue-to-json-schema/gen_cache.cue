@@ -7,20 +7,20 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema.cue":     "BZLZooVGo7eGfqXvbIUO7kIJxWjGrkj96dtiX7cgtXM="
-								"good.json":      "CDTQjmSYtdcZrrdnmjL9vA0qbAie0YL6B6TKT6+RsgM="
-								"bad.json":       "P/J9R8EfpC9nrhDVIeO/5f0OU5/f8fij9KZ4PCyVFtA="
-								"bad.json fixed": "YI91Xy7AQBTzC1KEJnGWVeeGkM/hAjaM0T/Ocwi964A="
+								"schema.cue":     "2BP3uCjnRG9L2+cvYyRqPJgXkU0nKWwojZ3Vo4YRg3s="
+								"good.json":      "iPhOH4rtQKHxT0MJ/eS+Dz1VL49b0CNzmyH5bKZI438="
+								"bad.json":       "1fsOF/hUAWYz991Y2xZrUCTg2KUlU32uayhT7x/RpNM="
+								"bad.json fixed": "PPpJbZGg2zDWsR1OHxSIUHNmkW4yH6w6sOqolpuC1sQ="
 							}
 							multi_step: {
-								hash:       "O6S2A59SMNDPKB2DDAPTH45488C5DR805PHH99TENPSQCBD3O5S0===="
-								scriptHash: "NR56U4K5GGIOULD3SBG940S9TPIOJT788OQMQ83B35PJ9OR40MPG===="
+								hash:       "EM2U39J7LLRP4JN9AJT14S4I9JRD7LATOEFFTBLS84RHNKC76MR0===="
+								scriptHash: "2A5RA9M3RQ9OQTK27K5KC6L7C2RA3D099T3NB61DA5CV0UGHQDHG===="
 								steps: [{
 									doc:      "#ellipsis 1"
 									cmd:      "cue version"
 									exitCode: 0
 									output: """
-											cue version v0.17.0
+											cue version v0.19.0-0.dev.0.20261201140553-807589727185
 											...
 
 											"""
@@ -37,16 +37,9 @@ package site
 											            "additionalProperties": false,
 											            "properties": {
 											                "duration": {
-											                    "allOf": [
-											                        {
-											                            "type": "number"
-											                        },
-											                        {
-											                            "type": "integer",
-											                            "exclusiveMinimum": 0,
-											                            "maximum": 480
-											                        }
-											                    ]
+											                    "type": "integer",
+											                    "exclusiveMinimum": 0,
+											                    "maximum": 480
 											                },
 											                "speaker": {
 											                    "type": "string"
@@ -96,7 +89,7 @@ package site
 									exitCode: 1
 									output: """
 											sessions.0.duration: invalid value 600 (out of bound <=480):
-											    ./event.schema.json:16:30
+											    ./event.schema.json:11:22
 											    ./bad.json:8:25
 
 											"""

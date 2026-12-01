@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "7LBL3A3RNF0ITV4DJVKKS3PRR0EJ5O6Q0ETCAC3HTME2EAAQONP0===="
-									scriptHash: "PAI404POIKUUM99L8NCDFGN9D02KMNQ7P3GMJ306ECQ5U49VIE3G===="
+									hash:       "LNTEJUPDVNF8B3OVE36FEOIT4MV8T3GKS8SRLTNG6UFH5LS477LG===="
+									scriptHash: "PNQ85LTE3K1M6S1AM14DNV9HBS41R03RR55VM9BAF7MFT8JK0N3G===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261201140553-807589727185:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {

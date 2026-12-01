@@ -7,13 +7,13 @@ package site
 					page: {
 						cache: {
 							code: {
-								"cue-get-k8s":        "pIOAm7pIJjtD80fguEdw7nMzZYBRkzy9O1NRpJ3yGCc="
-								"cue-use-k8s":        "5oUZUjvFL3JH6EyxJGpCpOgiOW9sDMQ1LSJ/BX56B54="
-								"go-embed-cue":       "bfKaYjtyfoDhjVCF6eERipyDZDYDlCwuidJuYd9heMg="
-								"go-validate-values": "b2I7fEPvvuiTwlbu+5PYYKYc6eMeZkLPETew6cHYick="
-								"go-decode-cue":      "tLA2Tch7sUP8UoYDzMHnsIjebyICCWbstKL7wTaKJcQ="
-								"go-modify-cue":      "WiT/B6of+ashZAcnc3vV5LDv9qGvlfU00g/q5cGZlNE="
-								"go-generate-go":     "QZ1cAYJR17IIFP1p9DQ9EDJ08fPCUnbMtBC2WXw+02A="
+								"cue-get-k8s":        "yUWBWuJoQkCYBrMJnfj7TMAbi290VxKkJC85E614gys="
+								"cue-use-k8s":        "FKsJ0QF5X8R+V6JzMjNISx9+YdFvOLKPP73hrsjHNiY="
+								"go-embed-cue":       "83k20SdpL80Emr2t6FjF736/b76bYC4d2dlMwU0dTfw="
+								"go-validate-values": "chW6HE+3JuFgr8d8xSKIjwNgJSnc24jLgfo7a9CM7gc="
+								"go-decode-cue":      "v7N5M/F7w4VRUGDt0zmxATeO8e5EbT+yiu1uoYhGma8="
+								"go-modify-cue":      "zSpxSyvIrPvsS9ecEZM9xYBNDwasiClAS4WBQ/j9TZg="
+								"go-generate-go":     "X4eM2EZYc8iqyBSJujtj4ZtUtBoNg5kgcMF4WGmd6Lk="
 							}
 						}
 					}

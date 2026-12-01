@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							code: {
-								basic:                   "eR+glhhHFOCmEHsHtkk4DkD2/rGo/u2cv3jhqsi+iAA="
-								"one of":                "dgGC8Rt82nOOrtTsluKJwYl9hQ457cgeBNJ7yDe3390="
-								"any of":                "zrg5yOPSnnxT+SpSnTFKFT56H5vNyvYoGVPOoN11hII="
-								"all of":                "uxwtYWAm1hHlKwAzGXPOp/mhKrg7lKtqZhmUCti2CT4="
-								not:                     "UcfbJVDXJmZwI+UXhU4JjFMkvTr0ovV9sgwWXiTwzxw="
-								"all but one":           "ObAYupaMJ6jW0KwCU//KpCTCxnqFaCj3Xk5pMmaOmPk="
-								composite:               "ArWPH2YQpXPtMWk3RQdAPo/m0x4AppA4MIz5qolbVtk="
-								"future: helper fields": "+jqMVEHTs3pafKOmTE/IfX9JulCQyFaW/F68/Z8OLJI="
+								basic:                   "MhlVHNh3PbuPfsw+h75Cokq0dAYpTfV+JNp6P+Xv5A4="
+								"one of":                "68hBRDFteZFjQ/3rdyxmISXqua1d+l6bCXcsFCdMya0="
+								"any of":                "fJpgTZ7JL+xRfIJA5qQCdzBvqYyf+R+wn2FKlA8HRRk="
+								"all of":                "Rk4ciI0zuGmZ0akN97hj6qcCGbD52F7AX4wwqBZDUWE="
+								not:                     "LtlMr/gbRRapXmEW7NmqFcWh8L/aWToCElKDIOwyitk="
+								"all but one":           "3RjJrnXzJf0wnZ+hl9C5X++zGaQM2WKFjHsZRFP6JQA="
+								composite:               "j+KvRgogNxGzw9YUIs1vBUt2MLkJoH0o2wOiEm69Pok="
+								"future: helper fields": "0x7R4j0yX5tiOM1OovMdLwsBbj4fLIFmBF6IYcDfYWU="
 							}
 						}
 					}

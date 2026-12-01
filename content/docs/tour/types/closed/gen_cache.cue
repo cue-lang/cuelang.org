@@ -8,7 +8,7 @@ package site
 						page: {
 							cache: {
 								code: {
-									structs: "WiN6IIv5Q+svbtwxzHIZ2NLQ9pIV/igrFRz81gSjKRE="
+									structs: "4XKEJzYnqj4JiBhyp7McWDu1Z0Wd3Q5Cp3jOicMxL1Y="
 								}
 							}
 						}

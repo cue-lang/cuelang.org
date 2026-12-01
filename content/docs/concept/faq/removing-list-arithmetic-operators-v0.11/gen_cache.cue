@@ -8,14 +8,14 @@ package site
 						page: {
 							cache: {
 								upload: {
-									removed:                 "N6LljhpqmsgHJseby0PXJCkCpCc0Oy+l3iWdXiB79/I="
-									changes:                 "9tPpsoJ1WAFC8TvHJr+3PhCYemJAah5fE9+KyImPuYo="
-									"changes: updated file": "mDprNPzwgqFTeIlIvc6KjjTeRwwRj3wWGanjjiI+o0w="
-									"references: broken":    "dLSpB3VqamQtYSihKhxMN2Pb6Va+nXGbiUZSGyOzk+A="
-									"references: fixed":     "xzMduR8DrIwKk8axaRvHrhuf3ZNDjBRJ/vGOLOnOYNI="
+									removed:                 "BucB3vff7n1OO5DaJwZTnIXYqPRmc037NinFO9SioqA="
+									changes:                 "NNmGrRS9tKugNldTrPRahmXKgKlnpcM0D2qm0XvN5uw="
+									"changes: updated file": "sGkVOOof4TbN2kdimVoshTrHrUSpZ1jl4L5ho9isAoI="
+									"references: broken":    "j87d/gk5cuSCLWOhE62PWHwKBGu5J6iXb2SWrcI3YmA="
+									"references: fixed":     "KR9g81f8GcNTAO7UB4Buvb96D9pUt8rggW5UYBdrRsQ="
 								}
 								multi_step: {
-									hash:       "368FOT69G7L90N5581GHI19UIF45N3LFIVSUB3PKQN3OSDUOG09G===="
+									hash:       "EQTSL0VRQB09I154FNTBT5DO7JPF4K93INQ3JJ3G58NEGE4OS2I0===="
 									scriptHash: "CQLN0JB91J0J500G73ET7JLAEUQ73QC37IB3PEFB4O462O83DV2G===="
 									steps: [{
 										doc:      ""

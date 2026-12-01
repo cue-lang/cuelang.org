@@ -7,13 +7,13 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"basic.proto":            "J1jt6+bjXq/d1x+3YFkLyqzpzHxRoYzMR07QWq2RSiU="
-								"basic.cue":              "BDVyW6VuFjOCknng0tMqUIpNVG+MaE7AlhybhGOypec="
-								"go convert basic.proto": "GYlZdn+CknPPjLazZFXv6T4bbealv8D5xpaGnpA6fSw="
+								"basic.proto":            "D2tbcGn/QDS0V1EpC8ON5dg6cPHFrtA/OMBsQOG2+IM="
+								"basic.cue":              "oFqtg3+B6+N6ytiJoND4y4QVHxp5ouxyvt+zO/LN4IY="
+								"go convert basic.proto": "VGDqOIkyBrzR3NJ1WKQT98xiezlFSodfnQqUgQEbZPU="
 							}
 							multi_step: {
-								hash:       "9GHTC7CIDGF7H04COFURHN7MI6QRS7J772K3G16I538OI242HPA0===="
-								scriptHash: "14RN7OKG2M0TUOTA47V26QMCBCS6DUBN4P81MGAE872NM1MSD89G===="
+								hash:       "DLO7M1S99C639RP5OBFNO3HRHHK9SM402TTDPTKTDPJ448RIM8V0===="
+								scriptHash: "1LPOR0LUI8LOTUT3SB1UIOU3I06TP673R4FQFGKM1OHUUDAK8F10===="
 								steps: [{
 									doc:      ""
 									cmd:      "cue import basic.proto"
@@ -51,7 +51,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261201140553-807589727185"
 									exitCode: 0
 									output: """
 											...

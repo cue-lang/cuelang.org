@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"example module": "lQi6HJEvnNd3DXTrkUchhrx4QwahRW53FcO1xgEtnCE="
+								"example module": "PTWvIm/1T+XA9WDKPHq1z84GYgIa96baZamtbAWdA2w="
 							}
 							code: {
-								a1: "p9wnNyZDc0F9SnHtscbLucc1L7EZK+VDov4jsO+XuvA="
-								a2: "48T5XvFbCQJIBrZyweldGVWAkhhIOr2+/L5VVhQ8/ak="
+								a1: "9qH75VXd+VjMoPsDqgV/7Ma36Qq17NYjoyegEp6BeU0="
+								a2: "sCxutSpLc+cYRoyJd/mz+lvHe46XQF4F7Glqm8+5NJ8="
 							}
 							multi_step: {
-								hash:       "L4QTDN5JRH4OEFDTHF5Q8OLDM9PGL1V7G44BDJ9KEFBEOHM214R0===="
+								hash:       "58QPV2VA9N4HC7BRKKJ1PA3TUCI9B36A8T9E2MGR9E5QONH9K1CG===="
 								scriptHash: "75S3R6NI2BDQPFNHU17CSJJD4CCGUE9ETKOC8F0BOIHJBVI4624G===="
 								steps: []
 							}

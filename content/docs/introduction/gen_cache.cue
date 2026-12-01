@@ -6,14 +6,14 @@ package site
 				page: {
 					cache: {
 						code: {
-							data:               "O8oi1BPDXGIcu6ZorPwde8bjsiChf8xnKSKGuXG6hno="
-							schema:             "UE/30w70AQRVaYw4kez45AZVa4EqfMFIvVjNdVdyaZo="
-							CUE:                "7qXypQuKlR5JDqYh6e8g+hD44UrSTcjnBewU5mdgiHY="
-							json:               "qMXtCOIZ4NEJ8rgfiKBc036lybem5z6jtAL5pqwsQqQ="
-							"cue form of json": "Rlf2TSEk6r9T5DZqOojVyeM5FyNTbf6lQqPrA5aL9Ls="
-							nodes:              "o+wcsjr9v2pzqEZZQEuASF0Jtj3O4+Dwz+FxApgUBF8="
-							"non-dry":          "/6j/FwTfvsihiouL3MVoDfeYDjJBB5M/x3Yf41qg+TM="
-							dry:                "2+FKE4w2eRbTdP21N8GT21fZZ7oemsmBoVJzhcUE5pU="
+							data:               "V0PSh3GIzHxAza3/XK4rl+VPNhzGSvCxvY0QRdm3g3Y="
+							schema:             "RWy20qWMD1QWih+Xy8EnA/CZnLh9lHII1Gmh8aARWHE="
+							CUE:                "0oczsmHl6dFgHnGPAoszNyu90d+hviZFHM3Xv5Um6Y8="
+							json:               "Jq27g1vbE6R8/5tgn9o6d2aCJtPh46rofZH5h4Z4QJI="
+							"cue form of json": "K4u0yCDOfdzd8oniHZP08dcZgAe4Bf+Ww8Qdw/hg0lk="
+							nodes:              "vZYa05u8suLALVkTPzVhd/vl5Ouk7Oi/3pvcGBfZmfU="
+							"non-dry":          "U2cshPGapQ/NIm8Q1Q6Hctrliq/Etdz7SyvzbVWOGiU="
+							dry:                "rXXYgPeYWvsXEq8Sc997e4SBFU8BADajN5J13fP7zi8="
 						}
 					}
 				}
