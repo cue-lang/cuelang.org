@@ -7,8 +7,8 @@ package site
 					page: {
 						cache: {
 							multi_step: {
-								hash:       "AUUOU9P0LON51R7IBLLTCAVTOUQPTB14FS9QI5OI028VFQ79VGT0===="
-								scriptHash: "9IOOM07G1PL8JHO9MKVIG3N5MTPFB6S5VMIO3BOSEKG7K9OCC560===="
+								hash:       "7I1TB6TII86S63O706GJCU5DSE8V5GGG35GV537U7LO0229P07N0===="
+								scriptHash: "D37M5I4CC9UQ54DHIBSQ5TTE5SQT8FQRIFIR5UV0EUS1PEIFG7QG===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -20,25 +20,8 @@ package site
 									exitCode: 0
 									output:   ""
 								}, {
-									doc:      "#ellipsis 1"
-									cmd:      "cue version"
-									exitCode: 0
-									output: """
-											cue version v0.17.0
-											...
-
-											"""
-								}, {
 									doc:      "#ellipsis 0"
 									cmd:      "go install cuelang.org/go/cmd/cue@latest"
-									exitCode: 0
-									output: """
-											...
-
-											"""
-								}, {
-									doc:      "#ellipsis 0"
-									cmd:      "go install cuelang.org/go/cmd/cue@master"
 									exitCode: 0
 									output: """
 											...

@@ -73,7 +73,7 @@ cue version v0.17.0
 ````
 
 If you encounter any unexpected issues, we would also encourage you to try `evalv3` on
-[the development version]({{<relref"docs/introduction/installation#development-version">}})
+[the development version]({{<relref"docs/introduction/installation">}})
 of CUE, as your issue may have already been fixed since the latest release.
 
 ## What might break when I switch to `evalv3`?
@@ -84,7 +84,7 @@ provided by [Unity](https://cuelabs.dev/unity/). Add your project to the
 Unity corpus to ensure it is tested with future language and evaluator changes.
 
 If you encounter a new bug which still happens with
-[the development version]({{<relref"docs/introduction/installation#install-from-source" >}})
+[the development version]({{<relref"docs/introduction/installation" >}})
 of CUE, and it's not already
 [tracked on GitHub](https://github.com/cue-lang/cue/issues?q=is%3Aissue%20state%3Aopen%20label%3Aevalv3),
 please [file a new bug report](https://github.com/cue-lang/cue/issues/new?template=bug_report.md)
