@@ -11,9 +11,9 @@ content = '**CUE v0.17 is now available** -- learn more about its [new features 
 type = 'cue-minor-release-v0.17'
 
 [notification.button]
-icon = 'download'
-link = '/docs/introduction/installation/'
-text = 'Install CUE'
+icon = 'external-link'
+link = 'https://cue.dev/docs/installing-cue/'
+text = 'Get CUE'
 
 [[tags]]
 color = 'red'

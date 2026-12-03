@@ -2,9 +2,9 @@
 
 [[cta]]
 identifier = 'cta'
-name = 'Install'
-post = 'download'
-url = '/docs/introduction/installation/'
+name = 'Get CUE'
+post = 'external-link'
+url = 'https://cue.dev/docs/installing-cue/'
 weight = 300
 
 [[footer]]
@@ -32,9 +32,9 @@ url = 'https://cue.dev/play/'
 weight = 412
 
 [[footer]]
-name = 'Install CUE'
+name = 'Get CUE'
 parent = 'column1'
-url = '/docs/introduction/installation/'
+url = 'https://cue.dev/docs/installing-cue/'
 weight = 413
 
 [[footer]]

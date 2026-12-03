@@ -137,9 +137,9 @@ site: params: {
 		type: "cue-minor-release-\(versions.cue.latest.majorDotMinor)"
 		// Omitting the button field removes the bar's button entirely.
 		button: {
-			link: "/docs/introduction/installation/"
-			icon: "download"
-			text: "Install CUE"
+			link: "https://cue.dev/docs/installing-cue/"
+			icon: "external-link"
+			text: "Get CUE"
 		}
 		// Markdown is permitted in the content field.
 		content: "**CUE \(versions.cue.latest.majorDotMinor) is now available** -- learn more about its [new features and improvements](https://github.com/cue-lang/cue/releases/tag/\(versions.cue.latest.majorDotMinor).0)"
@@ -320,9 +320,9 @@ site: menus: en: {
 	cta: [
 		{
 			identifier: "cta"
-			name:       "Install"
-			url:        "/docs/introduction/installation/"
-			post:       "download"
+			name:       "Get CUE"
+			url:        "https://cue.dev/docs/installing-cue/"
+			post:       "external-link"
 			weight:     300
 		},
 	]
@@ -353,8 +353,8 @@ site: menus: en: {
 		},
 		{
 			parent: "column1"
-			name:   "Install CUE"
-			url:    "/docs/introduction/installation/"
+			name:   "Get CUE"
+			url:    "https://cue.dev/docs/installing-cue/"
 			weight: 413
 		},
 		{

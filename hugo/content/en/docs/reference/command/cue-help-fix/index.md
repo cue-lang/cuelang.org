@@ -7,7 +7,7 @@ tags:
 ---
 {{<info>}}
 The `--exp` flag is only available in a recent CUE
-[pre-release]({{<relref"docs/introduction/installation#download-an-official-cue-binary">}}).
+[pre-release]({{<relref"docs/introduction/installation">}}).
 {{</info>}}
 ````text { title="TERMINAL" type="terminal" codeToCopy="Y3VlIGhlbHAgZml4" }
 $ cue help fix
