@@ -85,6 +85,9 @@ a test of its value.
 This results in an evaluation failure:
 
 {{{with code "en" "failing operators"}}}
+# Logical operators short-circuit from language version v0.19.0.
+exec cue mod init --language-version=v0.17.0 example.com
+
 ! exec cue export
 cmp stderr out
 -- file.cue --
