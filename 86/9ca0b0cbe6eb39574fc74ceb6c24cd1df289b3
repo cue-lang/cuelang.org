@@ -1,0 +1,7 @@
+Code-Review+2: Daniel Martí <mvdan@mvdan.cc>
+TryBot-Result+1: CUEcueckoo <cueckoo@cuelang.org>
+Submitted-by: Daniel Martí <mvdan@mvdan.cc>
+Submitted-at: Mon, 07 Dec 2026 16:38:15 +0000
+Reviewed-on: https://cue.gerrithub.io/c/cue-lang/cuelang.org/+/1264954
+Project: cue-lang/cuelang.org
+Branch: refs/heads/master
