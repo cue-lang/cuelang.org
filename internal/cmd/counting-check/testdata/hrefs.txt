@@ -1,0 +1,35 @@
+# hrefs.txt: links on cuelang.org and what a click on each counts as, as
+# hugo/assets/ts/widgets/counting.ts classifies them. Read by
+# internal/cmd/counting-check's TestHrefs, so that the build check
+# classifies alike.
+#
+# Each line: the page's path, the landmark the link is in (#site-header,
+# #mobile-menu, #site-footer, .notification-bar, or main for none), the
+# href, and the expected result:
+#   none                    not counted
+#   install/<placement>     an install click (or, from the installation
+#                           page to cue.dev, a handover click)
+#   unclassifiable          the check fails on it
+# The site is https://cuelang.org/ and its installation page
+# /docs/introduction/installation/.
+
+# The "Get CUE" links to cue.dev's install page, by placement.
+/docs/                              #site-header        https://cue.dev/docs/installing-cue/                  install/header
+/docs/                              #mobile-menu        https://cue.dev/docs/installing-cue/                  install/header
+/docs/                              #site-footer        https://cue.dev/docs/installing-cue/                  install/footer
+/docs/                              .notification-bar   https://cue.dev/docs/installing-cue/                  install/announcement
+/                                   main                https://cue.dev/docs/installing-cue/                  install/homepage
+/docs/tour/                         main                https://cue.dev/docs/installing-cue/#homebrew         install/body
+# From the installation page, the same link is the handover.
+/docs/introduction/installation/    main                https://cue.dev/docs/installing-cue/                  install/body
+
+# Links to the site's own installation page.
+/docs/tour/                         main                /docs/introduction/installation/                      install/body
+/docs/                              main                ../docs/introduction/installation/                    install/body
+/docs/tour/                         main                https://cuelang.org/docs/introduction/installation/   install/body
+/docs/introduction/installation/    main                /docs/introduction/installation/#homebrew             none
+
+# Other links are not counted.
+/docs/                              main                /docs/tour/                                           none
+/docs/                              main                https://cue.dev/                                      none
+/docs/                              main                https://github.com/cue-lang/cue/releases              none

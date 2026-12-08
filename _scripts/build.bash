@@ -179,3 +179,30 @@ bash _scripts/runPreprocessor.bash execute $readonlycache $nocachevolume $skipca
 cd hugo
 $time npm ci
 $time hugo build --cleanDestinationDir --environment production $minify "$@"
+
+# Check that the site counts its visitors as its analytics need
+# (internal/cmd/counting-check): every page of the public site is counted,
+# no page of any other build is, and every link to an install page can be
+# told apart by the click counting. Hugo's base URL is the one given with
+# --baseURL, if any, and otherwise the configured one.
+cd ..
+base_url="$(go tool cue export --out text -e baseURL hugo/config/_default/config.toml)"
+prev=""
+for arg in "$@"; do
+	case "$prev" in
+	--baseURL) base_url="$arg" ;;
+	esac
+	case "$arg" in
+	--baseURL=*) base_url="${arg#--baseURL=}" ;;
+	esac
+	prev="$arg"
+done
+canonical="$(go tool cue export --out text -e canonicalUrlPrefix hugo/config/_default/params.toml)"
+# The check is a module of its own (its main.go says why), so it runs from
+# its own directory.
+public="$PWD/_public"
+(cd internal/cmd/counting-check && go run . \
+	-base-url "$base_url" \
+	-canonical "$canonical" \
+	-install /docs/introduction/installation/ \
+	"$public")

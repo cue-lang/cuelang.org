@@ -1,6 +1,7 @@
 export * from './base-widget';
 export * from './carousel';
 export * from './copy';
+export * from './counting';
 export * from './dialog';
 export * from './dropdown';
 export * from './drawer';
