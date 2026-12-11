@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"cue schema": "9bD5KecbHc0PeID2cfHLzPFQaJdpSOSqS6ztipZ6h7E="
-								"good data":  "3Ylw3cYYaLhRIztoPz7CRkvh6vvFpD626ocev0L+IP8="
-								"bad data":   "kosk+vMeKpXYUbAT0tKUcFia72NlWP6ZwHiHB5IVYCo="
-								"main go":    "95tFj/3MMDkGJePJlsFWcKoYNFdqHD61lZ1uBNqVK1M="
+								"cue schema": "DKThL7g37RcmhvmmAl/NCC9g9aI383SlN0/P6OLPFGk="
+								"good data":  "DxPFsbNt3LLpZHjQga+9WkZe8apTEsdt4vIc+mxUI0s="
+								"bad data":   "Wl1EMrEt5g4WhQe6RVn1fW0SSR6/bzZ2XZgvp65dRjc="
+								"main go":    "UNd8lQjzSwuONmbrRqq0ajf6YkrYmFccZBZNf4EADWA="
 							}
 							multi_step: {
-								hash:       "1JPN9HNLQP4KFO251T19C3AF4O9EH52P3EQ1IDCAGI5CLP9ALS3G===="
-								scriptHash: "35C4B4VLD67EOP3GK07P9OVJ7L4OK6A9TEPPJ9EFFL48LN5QNC90===="
+								hash:       "CE7V21ULU3QIFHDE1HV1F39B09LSL2GUUTOQ79755LP1M221LRFG===="
+								scriptHash: "4DPM3D03IGQN5QL30RIB1M1FLKRBQJ29OMFAN5RJAT15V35U1Q2G===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -58,7 +58,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261211115340-007e51529974"
 									exitCode: 0
 									output: """
 											...
@@ -86,7 +86,7 @@ package site
 									exitCode: 1
 									output: """
 											❌ JSON: NOT ok
-											#Schema.name: conflicting values string and ["Moby","Dick"] (mismatched types string and list) (and 1 more errors)
+											#Schema.age: conflicting values int and "173" (mismatched types int and string) (and 1 more errors)
 											exit status 1
 
 											"""

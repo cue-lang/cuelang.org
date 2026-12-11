@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "O30K3OOK6COFS8UNGAO4F28TB0JE8UMTFMD69FV97PV255QH5R3G===="
-									scriptHash: "SO4G88TO2QKB0AJ1J9D840S98R8H5H0G7MH9OPVJOPRQK0MLA38G===="
+									hash:       "E3J1L8LUNG2MCNQTULM7395FPM0BDHD55PU9QP82H5SKJEJQUMPG===="
+									scriptHash: "H2K0JR32377U5SBJ9NELAPQIE5B3RSI1G4TITERTHSDAR28R3G3G===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261211115340-007e51529974:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -38,15 +38,14 @@ package site
 												  cue mod publish <version> [flags]
 
 												Flags:
-												  -n, --dry-run      only run simulation
-												      --json         print verbose information in JSON format (implies --dry-run)
-												      --out string   write module contents to specified directory in OCI Image Layout format (implies --dry-run)
+												  -n, --dry-run[=true|false]   only run simulation
+												      --json[=true|false]      print verbose information in JSON format (implies --dry-run)
+												      --out string             write module contents to specified directory in OCI Image Layout format (implies --dry-run)
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

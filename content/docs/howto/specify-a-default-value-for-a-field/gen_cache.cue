@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							code: {
-								basic:              "Pb2lYUabbAyRoh0C0u8PcdeRd2h5T1WFN3gIQ7zQdPo="
-								"unification-1":    "tkl54hjrZ5WPMTHVxDauFxFim1Yvyu/6DUeKXEQgPP4="
-								"unification-2":    "xUkkuvRocdab85X3EOhhJVSBd2YZTwInLfA0W3KvjbQ="
-								"failure-1":        "L26L0ATrjVCu0Sp5MHcBJkPfx4IpLUn1jaJHBeMQe8w="
-								"error-2":          "3f6qnE7Sz2MFYajZQmMiBffOXF5U7TfItgZ0w41GfZs="
-								references:         "/8HvXiu+x6caYljVMefSW4etgb3vxeYba+1a5na9Uls="
-								complex:            "LvxaZ8RREBwXkvSkkGP2MNhcjDsy9tTgSWPZWJSlhY4="
-								"multiple-success": "TAa7Xse/mLNwDDSDDrU6ahWnf8DjZwMDwFRzCgG2OWA="
-								"multiple-failure": "1EJ9yGIlqKr/uvRM59xaYsWa7XS0uMsFgFhegtkOrZs="
+								basic:              "5iyMbsE18fnE1PSFX4DJCNRBRSE1S3/sZhj7JgkmhwE="
+								"unification-1":    "YvyFxYmKDD53FKSSA49jE8snFBpNlKNMFWpVEi7Fo0A="
+								"unification-2":    "wUbc5NhVvLmPp/Ih5feTJgfgBufdMCLVUXxRLC+sY5s="
+								"failure-1":        "WvVZBoQyyeXCt5EDEogpcXjnE9+Cz0hH3lri0f172RM="
+								"error-2":          "kNjOflwFCYjywh25Wx4gyjhjdLEjrfzSHlzB7RNv9aQ="
+								references:         "pt2ISzaKtQCcKFz9wcRpyNFCR7/EdnPWlzLsHHI+n+g="
+								complex:            "sFJOUM+vKFZyAW58V7QHgwWrtSWw+WzzZZzAmNZoOow="
+								"multiple-success": "MJnvCgc7CqfWVuw4pGQ8+p3c1IntLWmPjO4Wwe7Wk6s="
+								"multiple-failure": "PyvY6KTRpI4pUr/krAPECNp7sr23wqv/RuVkqFI6EgA="
 							}
 						}
 					}

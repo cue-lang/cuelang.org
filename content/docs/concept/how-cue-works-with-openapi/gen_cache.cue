@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema.cue":           "MEjfpnNKPMVwtgGxA1wNeoH/R6vBdHdoQ2QauaaAlfI="
-								"api.pet.yaml":         "UbvZag+8ZthnzC2OIG22YSdy2e2n0zYIQ8s796w0ZDg="
-								"api.pet.cue":          "op5fl6RR+QMocgxSn1SQbt7993+s7lg7bCTQqF/TFng="
-								"jonathan.yml":         "/MEBK6hJB83p+r1Hn02zVkkA8MceaVZWXrrJ9F72eYc="
-								"go emit openapi main": "7OM1J101n0VRNQkgeGx/pnmj3MnKbTtkEMGIGAjG5nk="
+								"schema.cue":           "+Aay8nXaPkQ3lJbFYjZDhH9YLmsCV7aqSmRBxdmrUkw="
+								"api.pet.yaml":         "r7gmLtx6zuzaCwYNnlv/KMwozqdHqgp8Ay8w6OOGCb4="
+								"api.pet.cue":          "GLfyHefVq8wmHe6OulDGw9mphX+GlsMtIgPpSolFYsU="
+								"jonathan.yml":         "XUWnGzPHhpvQsFyLYZLhxwwtZx12IH26MisuXs+SrNM="
+								"go emit openapi main": "noemeak7WNUAa79q8Akli5BK+R1g6WbnFAhVcsJ+7Lg="
 							}
 							multi_step: {
-								hash:       "59EV4BFRLAU6OBASTDO20OOVPRUDKK0I76M2OBNU5HTAHIU2NDE0===="
-								scriptHash: "MAUECK46Q5697635LIO5TU655MA7DJAN8MIS9NNEOVGUN31KVLFG===="
+								hash:       "QTIIMGOFQTV4RHJQ3IA3RLEBF48HKRAFH4QN80K4SICTJ51A5200===="
+								scriptHash: "5FKJCPILI9JT48VGDMMQ40MVMFJEVM7VRTUAMA9O0MD8TLA48KRG===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -48,13 +48,15 @@ package site
 									output: """
 											kind: 3 errors in empty disjunction:
 											kind: conflicting values "cat" and "tortoise":
-											    ./api.pet.yaml:11:7
+											    ./api.pet.yaml:12:11
 											    ./api.pet.yaml:26:11
 											    ./jonathan.yml:2:7
 											kind: conflicting values "dog" and "tortoise":
+											    ./api.pet.yaml:13:11
 											    ./api.pet.yaml:26:11
 											    ./jonathan.yml:2:7
 											kind: conflicting values "goldfish" and "tortoise":
+											    ./api.pet.yaml:14:11
 											    ./api.pet.yaml:26:11
 											    ./jonathan.yml:2:7
 
@@ -69,7 +71,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261211115340-007e51529974"
 									exitCode: 0
 									output: """
 											...

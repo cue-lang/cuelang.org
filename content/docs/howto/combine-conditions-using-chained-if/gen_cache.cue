@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							code: {
-								"single condition":    "KwGH3DycXFgVV3kL690KR5PPKK42UN/F0bgSEJqSQTI="
-								"multiple conditions": "1zAXtVO2nftvLutSUYrXPCA/sAQTWI7XUR8k8Fy4g1Y="
-								"failing operators":   "Ti4A2OGyVwIS9LOqMpvxK/bR7kkZV237dH1I9a3FYtY="
-								"passing if guards":   "+qpO+pfNnk/3E2AilwLJ2dx2x1TmJraPsmiAoamaJbw="
-								examples:              "jSlUB4YtrEnfzWlZ30t9H5TZJG8uFxZ1L0mfZyGneEE="
+								"single condition":    "W0tvrlLMKvZ1NkxT09CbqujdKU5bcu90wGyVTCpVEz8="
+								"multiple conditions": "q3G7852a5eoVdCRl/8HR/6ajxrcVOTCk8cUKyjWY3xE="
+								"failing operators":   "qnTyVOMVlo/rdgCMlHEo2ekMAT7thIkS/ICwQRCCMOI="
+								"passing if guards":   "5XK1e2Rq8jxGyT4FxITCGHr2kVm2pauG87Wsgk2bX1o="
+								examples:              "WyYXiJhZ29iVpRgyiEaCK5LDsvLd0B1IzdRK7CoC5X8="
 							}
 						}
 					}

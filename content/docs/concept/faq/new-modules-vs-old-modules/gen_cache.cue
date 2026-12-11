@@ -8,10 +8,10 @@ package site
 						page: {
 							cache: {
 								upload: {
-									"module.cue example": "XB/aG2yeJlHH9oI+xmqO71GH21QRIeHq6O8by4E2bE4="
+									"module.cue example": "VkpHDMDXAzekyovG7wE06DCzdZqjAGgNH4yglVTdCi0="
 								}
 								multi_step: {
-									hash:       "Q25U3ITHOEKTS5D9JJQN765H4LGL2NOVHLL8CR7QTQUTTGVI6GQ0===="
+									hash:       "2MLGI7MS2UKS605USPC508IVVC89A8I8GJF2ALICCV0B95HRHS60===="
 									scriptHash: "2Q0BEPQQI0IQ2R27G3FIQBF4LR0VVDRIN184O07266B10HKNBHV0===="
 									steps: []
 								}

@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "VJ64PV8T4LFBCSA0RO9B4HM1FCQ1IMQ89VVRSIS4QU6ENFAFBCU0===="
-									scriptHash: "AMOQMAHTI8OE7KU6GFFK0CTK03FAOALBOT35JOLQUCRIR6CKK2L0===="
+									hash:       "VMLM71B49VTH5OLHIA5S88F3G619G9BVF15NC3O9MV3SCI3NUD20===="
+									scriptHash: "I8K213IGCHKV67LG3L3MHODHG88STEJF9J5DLQQS7AVO65HVU9KG===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261211115340-007e51529974:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -31,7 +31,7 @@ package site
 
 												Experiments are enabled in CUE files using file-level attributes:
 
-												\t@experiment(structcmp)
+												\t@experiment(try)
 
 												\tpackage mypackage
 
@@ -39,109 +39,154 @@ package site
 
 												Multiple experiments can be enabled:
 
-												\t@experiment(structcmp,aliasv2)
-												\t@experiment(explicitopen)
+												\t@experiment(try,openlists)
+												\t@experiment(functions)
 
 												The behavior of per-file experiments tracks the language version declared in their module,
 												or if none exists, the language version reported by "cue version".
+												An experiment accepted in that language version is active without an attribute;
+												its attribute can be removed with "cue fix".
 
 												Available per-file experiments:
 
 												  structcmp (preview: v0.14.0, stable: v0.15.0)
-												    structcmp enables comparison of structs. This also defines the ==
-												    operator to be defined on all values. For instance, comparing 1 and
-												    "foo" will return false, whereas previously it would return an error.
+												    Enables comparison of structs and defines == on all values. For
+												    instance, 1 == "foo" returns false instead of an error.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/structcmp/
 												    Proposal:      https://cuelang.org/issue/2583
-												    Spec change:   https://cuelang.org/cl/1217013
-												    Spec change:   https://cuelang.org/cl/1217014
 
-												  aliasv2 (preview: v0.15.0)
-												    aliasv2 enables the use of 'self' identifier to refer to the
-												    enclosing struct and enables the postfix alias syntax (~X and ~(K,V)).
-												    The file where this experiment is enabled disallows the use of old prefix
-												    alias syntax (X=).
+												  aliasv2 (preview: v0.15.0, stable: v0.18.0)
+												    Enables self references and postfix aliases (~X and ~(K,V)). Files at
+												    v0.18.0 or later must use the postfix syntax instead of the older prefix
+												    syntax (X=); run cue fix when upgrading.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/aliasv2/
 												    Proposal:      https://cuelang.org/issue/4014
-												    Spec change:   https://cuelang.org/cl/1222377
-												    Requires cue fix when upgrading
 
-												  explicitopen (preview: v0.15.0)
-												    explicitopen enables the postfix ... operator to explicitly open
-												    closed structs, allowing additional fields to be added.
+												  explicitopen (preview: v0.15.0, stable: v0.18.0)
+												    Enables the postfix ... operator to open closed structs so additional
+												    fields can be added. At v0.18.0 or later, struct embedding is strict
+												    unless explicitly opened; run cue fix when upgrading older files.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/explicitopen/
 												    Proposal:      https://cuelang.org/issue/4032
-												    Spec change:   https://cuelang.org/cl/1221642
-												    Requires cue fix when upgrading
 
 												  try (preview: v0.16.0)
-												    try enables the try clause and optional reference markers (?).
-												    The try clause allows conditional field inclusion based on whether
-												    optional references resolve. The ? marker on references (a?, a.b?, a[i]?)
-												    is only valid within a try context.
-												    Proposal:      https://cuelang.org/issue/4019
-												    Spec change:   https://cuelang.org/cl/1231444
+												    Enables try clauses and optional reference markers (?). A try clause
+												    conditionally includes fields when optional references resolve. Markers
+												    such as a?, a.b?, and a[i]? are valid only in a try context.
 
-												  shortcircuit (preview: v0.17.0)
-												    shortcircuit enables short-circuit evaluation for the logical operators
-												    && and ||. When the result is fully determined by the left operand alone
-												    (false && ... or true || ...), the right operand is not evaluated and any
-												    error or incomplete value it carries is suppressed.
-												    This matches the behavior documented in the CUE spec ("The right operand
-												    is evaluated conditionally") and is consistent with all mainstream
-												    languages.
+												    Documentation: https://cue.dev/docs/reference/experiments/try/
+												    Proposal:      https://cuelang.org/issue/4019
+
+												  shortcircuit (preview: v0.17.0, stable: v0.19.0)
+												    Enables short-circuit evaluation for && and ||. When the left operand
+												    determines the result (false && ... or true || ...), the right operand
+												    is not evaluated, so its errors and incomplete values are suppressed.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/shortcircuit/
+
+												  functions (preview: v0.18.0)
+												    Enables experimental function signatures and native CUE function bodies.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/functions/
+												    Proposal:      https://cuelang.org/issue/4484
+
+												  openlists (preview: v0.18.0)
+												    Makes list literals open by default outside definitions. A list is
+												    closed in a definition, by the close builtin, or with #[...]; #[1, 2]
+												    has the old meaning of [1, 2]. The #{...} syntax closes a struct at its
+												    own level, and (#)[i] indexes a definition named #.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/openlists/
+												    Proposal:      https://cuelang.org/issue/1999
+
+												  predicates (preview: v0.19.0)
+												    Enables the predicate builtins exists, isValid, isConcrete, existsN, and
+												    countN for presence, validity, concreteness, and cardinality checks.
+												    They replace the historical != _|_ pattern.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/predicates/
+												    Discussion:    https://cuelang.org/discussion/4386
 
 
 												## Global Experiments
 
 												Global experiments are enabled via the CUE_EXPERIMENT environment variable:
 
-												\texport CUE_EXPERIMENT=cmdreferencepkg,keepvalidators
+												\texport CUE_EXPERIMENT=openapiv2,yamlgoccy
 												\tcue export myfile.cue
 
 												The behavior of global experiments tracks the language version reported by "cue version".
 
 												Available global experiments:
 
-												  cmdreferencepkg (preview: v0.13.0, default: v0.14.0, stable: v0.16.0)
-												    cmdreferencepkg requires referencing an imported tool package to declare tasks.
-												    Otherwise, declaring tasks via "$id" or "kind" string fields is allowed.
+												  modules (preview: v0.8.0, default: v0.9.0, stable: v0.11.0)
+												    Enables module and package management.
 
-												  decodeint64 (preview: v0.11.0, default: v0.12.0, stable: v0.13.0)
-												    decodeint64 changes [cuelang.org/go/cue.Value.Decode] to choose
-												    'int64' rather than 'int' as the default type for CUE integer values
-												    to ensure consistency with 32-bit platforms.
-
-												  embed (preview: v0.10.0, default: v0.12.0, stable: v0.14.0)
-												    embed enables support for embedded data files as described in
-												    https://cuelang.org/discussion/3264.
+												    Documentation: https://cue.dev/docs/reference/experiments/modules/
+												    Discussion:    https://cuelang.org/discussion/2939
 
 												  evalv3 (preview: v0.9.0, default: v0.13.0, stable: v0.15.0)
-												    evalv3 enables the new CUE evaluator, addressing performance issues
-												    and bringing better algorithms for disjunctions, closedness, and cycles.
+												    Enables the newer CUE evaluator with improved algorithms for
+												    disjunctions, closedness, and cycles.
 
-												  formatv2 (preview: v0.18.0)
-												    formatv2 selects the Wadler-Lindig pretty-printer as the
-												    implementation behind "cue fmt" and "cue/format".
-												    It only exists from v0.18.0 onwards; v0.17 knows about it solely so that
-												    CUE_EXPERIMENT=formatv2=0 is accepted across both versions. Enabling it
-												    is rejected, as the implementation is not present.
-
-												  keepvalidators (preview: v0.14.0, default: v0.14.0, stable: v0.15.0)
-												    keepvalidators prevents validators from simplifying into concrete values,
-												    even if their concrete value could be derived, such as '>=1 & <=1' to '1'.
-												    Proposal:     https://cuelang.org/discussion/3775.
-												    Spec change:  https://cuelang.org/cl/1217013
-												    Spec change:  https://cuelang.org/cl/1217014
-
-												  modules (preview: v0.8.0, default: v0.9.0, stable: v0.11.0)
-												    modules enables support for the modules and package management proposal
-												    as described in https://cuelang.org/discussion/2939.
-
-												  toposort (preview: v0.11.0, default: v0.12.0, stable: v0.14.0)
-												    toposort enables topological sorting of struct fields.
-												    Provide feedback via https://cuelang.org/issue/3558.
+												    Documentation: https://cue.dev/docs/reference/experiments/evalv3/
 
 												  yamlv3decoder (preview: v0.9.0, default: v0.9.0, stable: v0.11.0)
-												    yamlv3decoder swaps the old internal/third_party/yaml decoder with the new
-												    decoder implemented in internal/encoding/yaml on top of yaml.v3.
+												    Selects the YAML decoder based on yaml.v3 instead of the former internal
+												    decoder.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/yamlv3decoder/
+
+												  embed (preview: v0.10.0, default: v0.12.0, stable: v0.14.0)
+												    Enables support for embedded data files.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/embed/
+												    Discussion:    https://cuelang.org/discussion/3264
+
+												  decodeint64 (preview: v0.11.0, default: v0.12.0, stable: v0.13.0)
+												    Makes Value.Decode choose int64 rather than int for CUE integers,
+												    including on 32-bit platforms.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/decodeint64/
+
+												  toposort (preview: v0.11.0, default: v0.12.0, stable: v0.14.0)
+												    Enables topological sorting of struct fields.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/toposort/
+												    Discussion:    https://cuelang.org/issue/3558
+
+												  cmdreferencepkg (preview: v0.13.0, default: v0.14.0, stable: v0.16.0)
+												    Requires references to imported tool packages to declare tasks;
+												    declarations through $id or kind are disallowed.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/cmdreferencepkg/
+
+												  keepvalidators (preview: v0.14.0, default: v0.14.0, stable: v0.15.0)
+												    Prevents validators from simplifying into concrete values, even when a
+												    concrete value can be derived.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/keepvalidators/
+												    Discussion:    https://cuelang.org/discussion/3775
+
+												  formatv2 (preview: v0.18.0, default: v0.18.0, stable: v0.19.0)
+												    Selects the Wadler-Lindig pretty-printer behind cue fmt and cue/format.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/formatv2/
+
+												  openapiv2 (preview: v0.18.0)
+												    Selects the whole-document OpenAPI implementation for cue import and cue
+												    export, including complete documents rather than only schemas.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/openapiv2/
+
+												  yamlgoccy (preview: v0.18.0)
+												    Selects the goccy/go-yaml decoder and encoder, retaining more precise
+												    positions and comments than yaml.v3.
+
+												    Documentation: https://cue.dev/docs/reference/experiments/yamlgoccy/
 
 												Each experiment's lifecycle tracks language versions as follows:
 												- preview:   experimental feature that can be enabled

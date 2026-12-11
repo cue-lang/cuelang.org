@@ -7,16 +7,16 @@ package site
 					page: {
 						cache: {
 							code: {
-								"order unaware":          "a7X4sQg3546+sHCivyAD91V98MLxpVUmVN+pWxFnwGM="
-								"new order":              "fvEv5Lv1kyZLMLAV1CgnLxT0L3FoO6eaYKwR4/JDdeA="
-								"allowed values":         "NbMrB9xVHtFYCfNKQRBa4hEIRVi8ddasTyQa+6ccvys="
-								default:                  "Qc2nNChLSS5qDHTPVThkXU/9UaYd1OOy5rL0/iTE2cg="
-								"revisit allowed values": "OwjwLfrs24ucHJ9ZqxvU4VoF+MWuWeSxuFuUnx1NYqg="
-								"revisit default":        "CrDFT+amlR7+7uqC04W1/tqWV4JQ/kjypo5X2Bda2Co="
-								acmeMonitoring:           "fVchF6RdyU15nOE3FkXnRgd0nRSDRmQA+5ySP+xQKVA="
-								cycles:                   "YfpXB9xgBfxwezhucq4oUKnwhOKIFg9j2R2H/heAAGU="
-								sums:                     "HSm2Qoh65AZDU/p/qkn0iPrbzAHsnA8d/GvJswppGAg="
-								"sums answers":           "zg9AnTBF0IJQn4MnWY7/lDgmWC/gIPp7Hmti43Amtf8="
+								"order unaware":          "H4e55qaOHO2BuzPPH95VCbciFT8ZCs++BmAckY6JDYE="
+								"new order":              "hY2/bJN4jucW1hRRNfsEKsYwp/EEEJYNFPZCb2VvxGE="
+								"allowed values":         "6KdHKxaO90QHL7j2oFuEnOjqFr9c77b4vV4l5SCqfJk="
+								default:                  "l8jRl+u3YdeltHevmuV432xjishyV/PgWz2MQ7lhQnA="
+								"revisit allowed values": "aGlhOh3Ai5qGD6rKrmykcRD3tajpQqAgydHzC/mS1vc="
+								"revisit default":        "9wHasJR/CPuOhlcZCgEnAedFIQkAi4yvocywCQPlAXE="
+								acmeMonitoring:           "iUGkMzf9IUsb9vOvFEaO3+vN9mhukbof9Rnz9FE5cbE="
+								cycles:                   "46bvCMOBvQ6K7d+xLH5A0qsfkdBYxwA8TjyFx6RkKwE="
+								sums:                     "XZzW2Z0x0832XJQTloUWGtMhiQUU2qRltp9zMqAjScc="
+								"sums answers":           "x8yLyprAqM1/D0GtNkjiPGWJOCZbbOKMUxvXBFmGcks="
 							}
 						}
 					}

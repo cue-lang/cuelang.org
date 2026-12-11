@@ -8,23 +8,23 @@ package site
 						page: {
 							cache: {
 								code: {
-									"default output":             "iDIg5B/cGz6kv+czCCJosZ0cx9jXNOr+ALyglx58HOk="
-									"stdout yaml":                "WyZXHLCgiHph/ngfto0q+Oq/uJEd/AolRXHTLhauLMY="
-									"yaml:-":                     "a1ylpEPQ70mqGygv6pvnPJY0RoG5e3Sc2d4UJHR2Kvk="
-									"--out cue":                  "XjNtG9uafHsZwRtvgsnQzCQK1Es7OCmetouOY8mPQLs="
-									"--out cue no hidden fields": "Ndp95R/ovqujba0lBloAtLfbMunOuEWxDp0ysQavRpY="
-									"--out cue --package foo":    "RdTkmN6O3HGXRGE7UefWayjTi7fYUBUEaDz4ThtGOvw="
-									"--escape":                   "TGE+B9uy61e5C5Xn6jDxhZ1PF0taRY+jKvwRJywm0os="
+									"default output":             "Ke4TWVy0IeQ1MlJnFFbG09UmzNm9INKZ2/213Z76dG8="
+									"stdout yaml":                "RdKfVDrt2WTkucVE8l4WC8Hphdwb5taxIzMVts9H9yU="
+									"yaml:-":                     "dXz8A/aa5/O4t1Iw5fOH8zYomZB23XTtR1Oa37ymraU="
+									"--out cue":                  "fAY0niEyiZICCQW6YiK8pCYty6o4smssyfPOcrFtJJU="
+									"--out cue no hidden fields": "plQ+/cthb120b1MlT0Snzi8twYIejhsu5rwb/t1UAQ0="
+									"--out cue --package foo":    "vKsjpUfTN/kLahLalJCEwFqEos5NKH+FqyVJmd++3y4="
+									"--escape":                   "pLXdYOXZ+3bFjCra1kFDUgVVZkgBiSZN/q/dSMsYmsU="
 								}
 								upload: {
-									"--outfile data.yml":            "YxgDvJkvVbeXxAjgAOSM909jK2/HMpVrOhacmDxWj3g="
-									"--outfile data.txt":            "lDsDTOTAL4x3wOE/HLRg0x4Wv50nmXxJw/W3dLKiFdM="
-									"--outfile datafile --out json": "lIVvPU3MzQ8Os382BdXDQzhwiMdjARRF8459JS7GpGI="
-									"--outfile json:datafile":       "JNOp5QekWS/H5qpzqC9zGxRMtuTIhrC2+SE+6SkscJY="
+									"--outfile data.yml":            "S3qxYirFpdnCjJpc1QCGSwu/WgqzzJ6a5FizTqe2224="
+									"--outfile data.txt":            "M5DuurezZ0TjxMBSrrkbgRP32tPjz9mEnCpTeWHW6X0="
+									"--outfile datafile --out json": "ikfr1ojkHvPngDwn4kNFIVX+rBCOB/yrOffaxMSPuKw="
+									"--outfile json:datafile":       "ChZjKwxVuoK07/FpHFGcCiVHAxmDRHb1v00blnar16I="
 								}
 								multi_step: {
-									hash:       "G32UVPS1RNFBT0A54KISSA85K61G8H32A1ECA4HVAFJQEP2JE1N0===="
-									scriptHash: "TVTCOHK1K6IF54PI4CB62FSIBJMCMB1BAOO6SNBVQ897AIDDN7UG===="
+									hash:       "JPNI346SB7V7LPN1OICGLFLKO68HNM124AV9NQBAU7KI1DPLGOP0===="
+									scriptHash: "L3L2DKT4LCBOMUFUINT11UNJ16TU1DRUIO6VISUNUVFMT2O7KFM0===="
 									steps: [{
 										doc:      ""
 										cmd:      "cue export --outfile data.yml"
