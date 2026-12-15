@@ -5,7 +5,9 @@ export const scrollToElement = (element: HTMLElement): boolean => {
         return false;
     }
 
-    const targetTop = element.getBoundingClientRect().top + window.scrollY - 80;
+    // Use the same offset as the browser does, so that both end up in the same place
+    const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const targetTop = element.getBoundingClientRect().top + window.scrollY - offset;
     window.scroll({
         top: targetTop,
         behavior: 'smooth',

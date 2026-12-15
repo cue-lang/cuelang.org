@@ -17,4 +17,5 @@
             </button>
         </div>
     </div>
+    {{ with resources.Get "ts/notification-bar.ts" }}<script>{{ ( . | js.Build | minify ).Content | safeJS }}</script>{{ end }}
 {{ end -}}

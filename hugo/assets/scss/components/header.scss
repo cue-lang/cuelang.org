@@ -19,6 +19,7 @@
     // On documentation pages, header is always fixed
     [data-page-type="docs"] & {
         position: fixed;
+        top: var(--notification-bar-offset);
         z-index: 100;
     }
 
@@ -149,6 +150,7 @@
         #{ $self }__container {
             opacity: 0; // Hides flickering
             position: fixed;
+            top: var(--notification-bar-offset);
             transform: translateY(-110px); // more then height because of logo / box shadow
             transition: transform 0.2s;
         }

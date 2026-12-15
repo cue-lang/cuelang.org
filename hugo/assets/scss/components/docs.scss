@@ -14,7 +14,7 @@
 
     &__aside {
         display: none;
-        inset: 0;
+        inset: var(--notification-bar-offset) 0 0;
         position: fixed;
         z-index: 9;
     }
@@ -89,11 +89,11 @@
             background-color: var(--docs-aside-background, $c-blue--lighter);
             display: block;
             grid-area: aside;
-            height: 100%;
+            height: calc(100% - var(--notification-bar-offset));
             inset: auto;
             overflow: auto;
             position: fixed;
-            top: 0;
+            top: var(--notification-bar-offset);
             width: 320px;
             z-index: initial;
         }
