@@ -46,6 +46,11 @@ body {
     min-height: 100%;
 }
 
+html {
+    // Keeps the target of a jump clear of the header and the notification bar
+    scroll-padding-top: calc(80px + var(--notification-bar-offset));
+}
+
 body {
     @include scrollbars;
     @include style-text;

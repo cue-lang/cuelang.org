@@ -1,18 +1,14 @@
 import { BaseWidget } from './base-widget';
-import { StorageService } from '../helpers/storage-service';
+import { isNotificationBarClosed, setNotificationBarClosed, updateNotificationBarHeight } from '../helpers/notification-bar';
 
 export class NotificationBar extends BaseWidget {
     public static readonly NAME = 'notification-bar';
 
-    private readonly identifier: string;
     private readonly closeButton: HTMLButtonElement;
-    private readonly storage: StorageService;
 
     constructor(element: HTMLElement) {
         super(element);
 
-        this.storage = new StorageService();
-        this.identifier = 'notification_' + (element.dataset.notificationBar || 'default');
         this.closeButton = element.querySelector<HTMLButtonElement>('.notification-bar__close');
     }
 
@@ -34,15 +30,18 @@ export class NotificationBar extends BaseWidget {
     }
 
     public init(): void {
-        if (!this.isHiddenBefore()) {
+        if (!isNotificationBarClosed(this.element)) {
             this.closeButton.addEventListener('click', () => { this.onClose(); });
             this.show();
+
+            // The height changes when the text wraps differently, and when the bar is closed
+            new ResizeObserver(() => { updateNotificationBarHeight(this.element); }).observe(this.element);
         }
     }
 
     public onClose(): void {
         this.hide();
-        this.setHiddenBefore();
+        setNotificationBarClosed(this.element);
     }
 
     public show(): void {
@@ -51,14 +50,6 @@ export class NotificationBar extends BaseWidget {
 
     public hide(): void {
         this.element.classList.add('is-hidden');
-    }
-
-    private isHiddenBefore(): boolean {
-        return this.storage.getItem(this.identifier) === 'hide';
-    }
-
-    private setHiddenBefore(): void {
-        this.storage.setItem(this.identifier, 'hide');
     }
 }
 

@@ -3,6 +3,18 @@
 @import '../mixins/container';
 @import '../mixins/screen';
 
+// What the bar takes off the top of the window. On small screens the bar is at
+// the bottom, so that is nothing. On larger screens it is the bar's height,
+// which the script keeps up to date. Anything that is fixed to the top of the
+// window has to start below this offset.
+:root {
+    --notification-bar-offset: 0px;
+
+    @include screen($screen-simple) {
+        --notification-bar-offset: var(--notification-bar-height, 0px);
+    }
+}
+
 .notification-bar {
     $self: &;
 
@@ -44,6 +56,9 @@
     }
 
     @include screen($screen-simple) {
+        bottom: auto;
+        top: 0;
+
         &__container {
             flex-direction: row;
             padding: 0 50px 0 $p-gutter;
