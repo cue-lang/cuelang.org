@@ -10,8 +10,8 @@ $ cue help import
 import converts other formats, like JSON and YAML to CUE files
 
 Files can either be specified explicitly, or inferred from the
-specified packages. Within packages, import only looks for JSON
-and YAML files by default (see the "filetypes" help topic for
+specified packages. Within packages, import only looks for JSON,
+YAML and TOML files by default (see the "filetypes" help topic for
 more info). This behavior can be overridden by specifying one of
 the following modes:
 
@@ -36,6 +36,11 @@ Using the --ext flag in combination with a mode causes matched files to be
 interpreted as the format indicated by the mode, overriding any other meaning
 attributed to that extension.
 
+The --name flag selects which files to import from directories by matching
+a regular expression against their paths, taking precedence over the
+extensions implied by the mode and --ext. Files given explicitly as arguments
+are always imported.
+
 auto mode
 
 In auto mode, data files are interpreted based on some marker
@@ -48,22 +53,22 @@ the info.title and info.version fields.
 
 proto mode
 
-Proto mode converts .proto files containing Prototcol Buffer
+Proto mode converts .proto files containing Protocol Buffer
 definitions to CUE. The -I defines the path for includes. The
 module root is added implicitly if it exists.
 
 The package name for a converted file is derived from the
 go_package option. It can be overridden with the -p flag.
 
-A module root must be specified if a .proto files includes other
-files within the module. Files include from outside the module
+A module root must be specified if a .proto file includes other
+files within the module. Files included from outside the module
 are also imported and stored within the cue.mod directory. The
 import path is defined by either the go_package option or, in the
 absence of this option, the googleapis.com/<proto package>
 convention.
 
 The following command imports all .proto files in all
-subdirectories as well all dependencies.
+subdirectories as well as all dependencies.
 
    cue import proto -I ../include ./...
 
@@ -99,7 +104,7 @@ Examples:
   $ cue import json ./...
 
 The "flags" help topic describes how to assign values to a
-specific path within a CUE namespace. Some examples of that
+specific path within a CUE namespace. Some examples of that:
 
 Examples:
 
@@ -108,26 +113,19 @@ Examples:
   name: booster
   EOF
 
-  # include the parsed file as an emit value:
+  # include the parsed file at the root of the CUE file:
   $ cue import foo.yaml
   $ cat foo.cue
-  {
-      kind: Service
-      name: booster
-  }
+  kind: "Service"
+  name: "booster"
 
-  # include the parsed file at the root of the CUE file:
-  $ cue import -f foo.yaml
-  $ cat foo.cue
-  kind: Service
-  name: booster
-
-  # include the import config at the mystuff path
+  # include the import config at the mystuff path,
+  # using -f to overwrite the existing foo.cue
   $ cue import -f -l '"mystuff"' foo.yaml
   $ cat foo.cue
-  myStuff: {
-      kind: Service
-      name: booster
+  mystuff: {
+      kind: "Service"
+      name: "booster"
   }
 
   # append another object to the input file
@@ -145,6 +143,11 @@ Examples:
       kind: "Service"
       name: "booster"
   }
+  deployment: booster: {
+      kind:     "Deployment"
+      name:     "booster"
+      replicas: 1
+  }
 
   # base the path values on the input and file name
   $ cue import -f --with-context -l 'path.Base(filename)' -l data.kind foo.yaml
@@ -153,10 +156,9 @@ Examples:
       kind: "Service"
       name: "booster"
   }
-
   "foo.yaml": Deployment: {
       kind:     "Deployment"
-      name:     "booster
+      name:     "booster"
       replicas: 1
   }
 
@@ -168,20 +170,20 @@ Examples:
       name: "booster"
   }, {
       kind:     "Deployment"
-      name:     "booster
+      name:     "booster"
       replicas: 1
   }]
 
   # collate files with the same path into a list
-  $ cue import -f -list -l 'strings.ToLower(kind)' foo.yaml
+  $ cue import -f --list -l 'strings.ToLower(kind)' foo.yaml
   $ cat foo.cue
   service: [{
       kind: "Service"
       name: "booster"
-  }
+  }]
   deployment: [{
       kind:     "Deployment"
-      name:     "booster
+      name:     "booster"
       replicas: 1
   }]
 
@@ -197,8 +199,10 @@ It is also possible to recursively hoist data formats:
 
 Example:
   $ cat <<EOF > example.json
-  "a": {
-      "data": '{ "foo": 1, "bar": 2 }',
+  {
+      "a": {
+          "data": "{ \"foo\": 1, \"bar\": 2 }"
+      }
   }
   EOF
 
@@ -207,37 +211,34 @@ Example:
   import "encoding/json"
 
   a: {
-      data: json.Encode(_data),
-      _data = {
-          foo: 1
-          bar: 2
-      }
+      data: json.Marshal(_cue_data)
+      let _cue_data = {foo: 1, bar: 2}
   }
 
 Usage:
   cue import [flags] [mode] [inputs]
 
 Flags:
-      --dry-run                  show what files would be created
-      --ext stringArray          match files with these extensions
-      --files                    split multiple entries into different files
-  -f, --force                    force overwriting existing files
-      --list                     concatenate multiple objects into a list
-      --merge                    merge non-CUE files (default true)
-  -n, --name string              regexp filter for non-CUE file names in directories
-  -o, --outfile string           filename or - for stdout with optional file prefix (run 'cue help filetypes' for more info)
-  -p, --package string           package name for non-CUE files
-  -l, --path stringArray         CUE expression for single path component (see 'cue help flags' for details)
-      --proto_enum string        mode for rendering enums (int|json) (default "int")
-  -I, --proto_path stringArray   paths in which to search for imports
-  -R, --recursive                recursively parse string values
-  -d, --schema string            expression to select schema for evaluating values in non-CUE files
-      --with-context             import as object with contextual data (see 'cue help flags' for details)
+      --dry-run[=true|false]        show what files would be created
+      --ext stringArray             match files with these extensions
+      --files[=true|false]          split multiple entries into different files
+  -f, --force[=true|false]          overwrite existing regular files
+      --language-version string     fallback language version for input outside a module (for example, v0.17.0)
+      --list[=true|false]           concatenate multiple objects into a list
+      --merge[=true|false]          merge non-CUE files (default true)
+  -n, --name string                 regular expression to match the paths of files to import from directories
+  -o, --outfile string              filename or - for stdout with optional file prefix (run 'cue help filetypes' for more info)
+  -p, --package string              package name for non-CUE files and CUE output
+  -l, --path stringArray            CUE expression for single path component (see 'cue help flags' for details)
+      --proto_enum string           mode for rendering enums (int|json) (default "int")
+  -I, --proto_path stringArray      paths in which to search for imports
+  -R, --recursive[=true|false]      recursively parse string values
+  -d, --schema stringArray          expression to select schema for evaluating values in non-CUE files
+      --with-context[=true|false]   import as object with contextual data (see 'cue help flags' for details)
 
 Global Flags:
-  -E, --all-errors     print all available errors
-  -C, --chdir string   change working directory before running command (must be the first flag)
-  -i, --ignore         proceed in the presence of errors
-  -s, --simplify       simplify output
+  -E, --all-errors[=true|false]   print all available errors
+  -C, --chdir string              change working directory before running command (must be the first flag)
+  -i, --ignore[=true|false]       proceed in the presence of errors
 ````
 

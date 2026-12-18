@@ -10,8 +10,9 @@ tags:
 $ cue help mod publish
 Publish the current module to an OCI registry. It consults
 $CUE_REGISTRY to determine where the module should be published (see
-"cue help environment" for details). Also note that this command does
-no dependency or other checks at the moment.
+"cue help environment" for details). The module must be tidy (see
+"cue help mod tidy"), and, unless its source kind is "self", its VCS
+state must be clean.
 
 When the --dry-run flag is specified, nothing will actually be written
 to a registry, but all other checks will take place.
@@ -26,15 +27,14 @@ Usage:
   cue mod publish <version> [flags]
 
 Flags:
-  -n, --dry-run      only run simulation
-      --json         print verbose information in JSON format (implies --dry-run)
-      --out string   write module contents to specified directory in OCI Image Layout format (implies --dry-run)
+  -n, --dry-run[=true|false]   only run simulation
+      --json[=true|false]      print verbose information in JSON format (implies --dry-run)
+      --out string             write module contents to specified directory in OCI Image Layout format (implies --dry-run)
 
 Global Flags:
-  -E, --all-errors     print all available errors
-  -C, --chdir string   change working directory before running command (must be the first flag)
-  -i, --ignore         proceed in the presence of errors
-  -s, --simplify       simplify output
+  -E, --all-errors[=true|false]   print all available errors
+  -C, --chdir string              change working directory before running command (must be the first flag)
+  -i, --ignore[=true|false]       proceed in the presence of errors
 ````
 
 ## Related content

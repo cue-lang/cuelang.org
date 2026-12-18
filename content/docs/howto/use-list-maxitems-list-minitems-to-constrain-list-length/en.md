@@ -68,6 +68,7 @@ f: [1, 2]
 -- out --
 f: incompatible list lengths (2 and 3):
     ./file.cue:6:4
+    ./file.cue:4:4
 {{{end}}}
 
 ## Related content
