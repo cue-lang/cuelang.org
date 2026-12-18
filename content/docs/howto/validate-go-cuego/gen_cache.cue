@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"main.go": "hyPlfjvSj2RF76QhxWAhKK+BeDear2EkFkvOzErIlM0="
+								"main.go": "mGByt/svRz3qLrVqt+ayvKGqN4mudw7XRvPgL8pZfG0="
 							}
 							multi_step: {
-								hash:       "P7NMOSTM6O2VLEE99D7NG1VQ6E68GC8CIJG13K2252AQAKD41QQG===="
-								scriptHash: "39RMOO0LECUGCOSER92FNO15DCN0632IJGGBP4DQCBITQA9GA2DG===="
+								hash:       "KRFP23U918K5NLOSQU4AGNVN0NJAA9BUGKH4VVD5GJSV1DD7JLG0===="
+								scriptHash: "O9FEIG366PDVMIGB5UF78G5NDL7H1O9K3CK9NAHGVRABRKC0465G===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -37,7 +37,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261217235355-c6a22c6c282d"
 									exitCode: 0
 									output: """
 											...

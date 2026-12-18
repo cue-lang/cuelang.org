@@ -7,16 +7,16 @@ package site
 					page: {
 						cache: {
 							code: {
-								"order unaware":          "a7X4sQg3546+sHCivyAD91V98MLxpVUmVN+pWxFnwGM="
-								"new order":              "fvEv5Lv1kyZLMLAV1CgnLxT0L3FoO6eaYKwR4/JDdeA="
-								"allowed values":         "NbMrB9xVHtFYCfNKQRBa4hEIRVi8ddasTyQa+6ccvys="
-								default:                  "Qc2nNChLSS5qDHTPVThkXU/9UaYd1OOy5rL0/iTE2cg="
-								"revisit allowed values": "OwjwLfrs24ucHJ9ZqxvU4VoF+MWuWeSxuFuUnx1NYqg="
-								"revisit default":        "CrDFT+amlR7+7uqC04W1/tqWV4JQ/kjypo5X2Bda2Co="
-								acmeMonitoring:           "fVchF6RdyU15nOE3FkXnRgd0nRSDRmQA+5ySP+xQKVA="
-								cycles:                   "YfpXB9xgBfxwezhucq4oUKnwhOKIFg9j2R2H/heAAGU="
-								sums:                     "HSm2Qoh65AZDU/p/qkn0iPrbzAHsnA8d/GvJswppGAg="
-								"sums answers":           "zg9AnTBF0IJQn4MnWY7/lDgmWC/gIPp7Hmti43Amtf8="
+								"order unaware":          "fpa2yrIF9bnsL2pS9BMnJ9vmPFHJbfxpoJ2aImzDj9o="
+								"new order":              "7lMu4gxCkvE/rCcZCLuWJDmVOMSdlL1aTfz2RF78OXE="
+								"allowed values":         "RAVC/iXj8CNo80l8y4slS6nC/ShajXQXOGEZqHsul8I="
+								default:                  "gMTaVPxXKnNXG9nhwOmLrni9XdQmYBQddRAlofX7GLM="
+								"revisit allowed values": "DtnaVtYcNoRABDMqgiWZMj2bKKXeqgz/kvMYb4KlB0I="
+								"revisit default":        "R4IMihFFh0BCFcvqQmzZmi8+j5mZX2zAQmoOhfMco80="
+								acmeMonitoring:           "jXYRX8yXYHycXUqqhk18KZHkf2QhkJPwcgjHly0YLVY="
+								cycles:                   "Q0DqTYtc4kw7QjOEDtWgDOOjTNslXG1qmxHM5V8lB/I="
+								sums:                     "jgkqIi99sJGcSfsanewQ99/XP+/xnEy6bH1Pp3+DjsU="
+								"sums answers":           "A0+ppcPucUPem+k7nnZWz9VWMU/QYkMzrfDn2fn4mR8="
 							}
 						}
 					}

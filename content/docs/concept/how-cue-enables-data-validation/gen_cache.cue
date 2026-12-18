@@ -7,29 +7,29 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"data: alex":                    "UA6NaZKKWEQWSIsQDE80N7KNGYG1JVJ1XMvvr/nEevE="
-								"data: bryn (broken)":           "u0O153x5txwBcZVouPFXUNSc2cml7MKW8tXP3D4feq8="
-								"data: charlie":                 "my2c6CTGUR1OcDnYFWXRe4Tj/Z0namBroNMwR35nAuQ="
-								"schema: CUE":                   "mXcT/SVyAeig5L4TevKfTEFtQ6zfAQXCQrBdIdyREYY="
-								"data: bryn (fixed)":            "nV+iGDCT7UvhnGRNpZqFzGS01+ce63DKlQY+X6JMzBg="
-								"data: alex (reminder)":         "yrTVW064dyaZjPlyCgY1Y/+mz58p6nzUrXYnE30WmZI="
-								"data: bryn (reminder)":         "kpYLA/Q+lAuroZixHFyrdWdiKvtIG/GE8kSFnt/RPS4="
-								"data: charlie (reminder)":      "Wjf9ALhivqf/VRUACkvN43v9ckHqDyxsnl+N3hOjuZU="
-								"schema: CUE (reminder)":        "qQgeP9BlcHB2NwH06LFyT9guv3fazuWqfDljshLPYGw="
-								"policy: CUE (too restrictive)": "d0iqgeaAcIIhLwjO99G0IwOOA1Ev5P1EbMjz6mJtKjw="
-								"policy: CUE (correct)":         "m7nni78lCukE3WzNVMnczZOo2gG8NAC9TtY/fP3RbTE="
-								"schema.proto":                  "HJ9aJnQtIxstN4aD/Snat26QzjSS6qiYd/DpNXTxZ/k="
-								"schema.json":                   "4qe3QkQ/SQBlxM0xw1ReIPUmldUccYRxaKBNOa7eA7E="
-								"policy.cue":                    "u9H8tCfvTkNPUmiioByhDnoFa5fcFyTbq8w/lszduW8="
-								"data.yml (broken)":             "k+YAtNwz6RWukuywfO9JHmptyAENNwB2MDNdR8l2m1s="
-								"data.yml (fixed)":              "hU6fQXp7tYaXxEOax0cO21vwYL1pzucPwEkLw65Y68w="
+								"data: alex":                    "cRRO2LkhGZpW6pZKoXUw8H251eQjS3UqGakTbxyrS0A="
+								"data: bryn (broken)":           "P5PROgMotEd+WTYH6eFs2TEGqpod0CodFftnlc2KENA="
+								"data: charlie":                 "lUddFAOrRD7Af+ib8vZkOsx1DXa5iP0tWGwinrE8Ez0="
+								"schema: CUE":                   "u3KKEM1m4fYcDV708NI+LxwdpAtsXJs+dBl2hPpGQvg="
+								"data: bryn (fixed)":            "91ULDczWsrlSLOlpwDT8IUtOD/MaQwPVgi7dDbYhSoc="
+								"data: alex (reminder)":         "M9sQhYd3eJ5u+jNl7PuTCpvBnn7gFtaLRwqN6OjysFQ="
+								"data: bryn (reminder)":         "5/fVzIXN7REBj8KqVuDdobYG4fnIbURRhpec3hgAcVk="
+								"data: charlie (reminder)":      "LEZgjmrGYxjcr9eKvCKyujqnKajBjweAhNaK+bqvqLM="
+								"schema: CUE (reminder)":        "2Tu5Ek+mKBvVGLlGgpHZ94AXatkFd8kbqFglJedMkp4="
+								"policy: CUE (too restrictive)": "HPJA/FTSWUOIQFL8pOVHabGg38jY6fkUiQmo99kqwho="
+								"policy: CUE (correct)":         "MUdsrTqGprNOYfpPtncC8O4sODFg8erfRSoNtPTrcTE="
+								"schema.proto":                  "z9VtPANw8PJ9+oPTpR3/wL4vIXFAyhROJmx7jiAtRCs="
+								"schema.json":                   "GNqFI6uNZSWJ4K+n/Qopk8Nu+8bNtFvrznJHfcqqgbU="
+								"policy.cue":                    "cn/U6Z9bBww74L55CzzGBXZSlZv1m3Cn7mMU7ia/8l0="
+								"data.yml (broken)":             "czWmn8O3jb1AkliyN1PrI2PIBNUou35EAHyx6UtXHFo="
+								"data.yml (fixed)":              "01cgidrbMbNE2aWHddlw50H/01dIj9D/qZcJW2z/2iE="
 							}
 							code: {
-								constraints: "4a2rFmM4C2Az6Mh7oAmCs8DvMRbi7yJru0endTeS27k="
-								definition:  "ZptQCBvH9wcoEZf2MqIarkRU6MzwsYRPGl5SOQ7K69g="
+								constraints: "6Cp9SFi5ZzofZk9Uj8d0Z/m+f5j6uihEE+1IwioTVko="
+								definition:  "c1ol0a5E4YPsHqm2wetulMa7kzqBQd+MgrsiD00EmJY="
 							}
 							multi_step: {
-								hash:       "SKOT27HC0OGGS80OL6SAO76F2K8F5BQCAAPDHRSTHMP5EK1TRFTG===="
+								hash:       "7BKJE38G77TMLL6MKC46DCDJ45N836LECRTUBS62IQ3F0DFNUOF0===="
 								scriptHash: "I810RVUS4KMU003KOBIBKJ0OSCMTLPSLOID2M86CFKAO5BUPA5GG===="
 								steps: [{
 									doc:      ""

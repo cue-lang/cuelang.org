@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema-v0.0.1": "eTQxnK5tgwz6MPCpl5Kd9vRwOQg8ec6jkHMX2roz3VQ="
-								"config.cue":    "aoRS2VSGO8M2IdmSm/JFGgOqlrtKF4ARqbdNe+jGp8E="
+								"schema-v0.0.1": "XpmJyxiNgZTZf6y7TBB5+27C6AloKJHc3ZTWe1mAUuQ="
+								"config.cue":    "2wPE+M+VxFsP5KIRpv6vEasYjEi0zmfSVXKTpWRnIlU="
 							}
 							multi_step: {
-								hash:       "BFL31TJO0NML2OUS434VN0NG1PNKN9S37DARL5J7LLC4HQ8GG5F0===="
+								hash:       "VBF79IVFRDVR895CTFBSFQ2E4PA9A8KI7TUJIBREECMP02JM094G===="
 								scriptHash: "JHP3LU89JJU18OTK4RDNQ1EAJVDUO2E7GM3JNCB653S5V0GOT6NG===="
 								steps: [{
 									doc:      "# Git config."
@@ -42,7 +42,7 @@ package site
 									cmd:      "cue version"
 									exitCode: 0
 									output: """
-											cue version v0.17.0
+											cue version v0.19.0-0.dev.0.20261217235355-c6a22c6c282d
 											...
 
 											"""
@@ -120,17 +120,9 @@ package site
 									exitCode: 0
 									output: """
 											module: "github.com/cueckoo/frostyapp@v0"
-											language: {
-											\tversion: "v0.17.0"
-											}
-											source: {
-											\tkind: "git"
-											}
-											deps: {
-											\t"github.com/cueckoo/frostyconfig@v0": {
-											\t\tv: "v0.0.1"
-											\t}
-											}
+											language: version: "v0.19.0"
+											source: kind:      "git"
+											deps: "github.com/cueckoo/frostyconfig@v0": v: "v0.0.1"
 
 											"""
 								}, {

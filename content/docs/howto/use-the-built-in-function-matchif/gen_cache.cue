@@ -7,8 +7,8 @@ package site
 					page: {
 						cache: {
 							code: {
-								example:                 "G8b67/QWB2ooDjbNXTkA1GTqgVC1eqiy9cBgEAOOtYQ="
-								"future: helper fields": "eX4xwEVMbRpEor3fbjOcFcPmkDnhH/irbdH3r9k+fCE="
+								example:                 "he+CEbXxfQYy9FBUdcOvFRQOG3x71TuKEBgTIOUztac="
+								"future: helper fields": "eBesMKOzoXzJKVh0VZevH8JftSeM7agLHa1rThA9b4s="
 							}
 						}
 					}

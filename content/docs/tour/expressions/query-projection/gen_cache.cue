@@ -8,7 +8,7 @@ package site
 						page: {
 							cache: {
 								code: {
-									tour: "YMWTEB/tJT6BkhHM4iTKdfPotUqRnILpShqlUg7zUuc="
+									tour: "JUWlwoe501ACnWtFK5aa5n6PxY78OtCqUuDf+5VpbVM="
 								}
 							}
 						}

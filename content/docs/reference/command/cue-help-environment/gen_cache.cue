@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "DJP01T7U0412AF14I1A9KH2QLOC1ME5OMOAULMI2OLTBQ7PLC6J0===="
-									scriptHash: "65F0PGS3V92J83NQ2EKFRNJ696N2RQGDMQ8TCIARAE10A7SH5FR0===="
+									hash:       "769J361UEHI4A2KMOAQ9H152VIGRRFEKSR2RRF9MMQ8L9563P2MG===="
+									scriptHash: "VNABKDKCM1KTFV5L3M5TPKUQ0PUUI5C18SC514BEU5VOILM3T3M0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261217235355-c6a22c6c282d:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -21,11 +21,12 @@ package site
 										exitCode: 0
 										output: """
 												The cue command consults environment variables for configuration.
-												If an environment variable is unset or empty, sensible default setting is used.
+												If an environment variable is unset or empty, a sensible default is used.
 
 												\tCUE_CACHE_DIR
 												\t\tA directory structure to hold files which are reused between operations.
-												\t\tIt defaults to a directory for user-specific temporary data, such as:
+												\t\tIt must be an absolute path, and it defaults to a directory for
+												\t\tuser-specific temporary data, such as:
 
 												\t\t- "$XDG_CACHE_HOME/cue" or "$HOME/.cache/cue" on Linux
 												\t\t- "$HOME/Library/Caches/cue" on MacOS
@@ -38,7 +39,8 @@ package site
 
 												\tCUE_CONFIG_DIR
 												\t\tA directory to hold configuration and long-lived state files.
-												\t\tIt defaults to a directory for user-specific persistent data, such as:
+												\t\tIt must be an absolute path, and it defaults to a directory for
+												\t\tuser-specific persistent data, such as:
 
 												\t\t- "$XDG_CONFIG_HOME/cue" or "$HOME/.config/cue" on Linux
 												\t\t- "$HOME/Library/Application Support/cue" on MacOS
@@ -56,14 +58,26 @@ package site
 												\t\tComma-separated list of debug flags to enable or disable, such as:
 
 												\t\thttp
-												\t\t\tLog a JSON message per HTTP request and response made
+												\t\t\tEnables JSON logging per HTTP request and response made
 												\t\t\twhen interacting with module registries.
+												\t\tstrict
+												\t\t\tSets whether extra aggressive checking should be done.
+												\t\tlogeval
+												\t\t\tSets the log level for the evaluator.
+												\t\t\tThere are currently only two levels:
+												\t\t\t0: no logging
+												\t\t\t1: logging
+												\t\tsharing
+												\t\t\tEnables structure sharing.
 												\t\tsortfields
-												\t\t\tForce fields in stucts to be sorted lexicographically.
+												\t\t\tForces fields in a struct to be sorted
+												\t\t\tlexicographically.
+												\t\topendef
+												\t\t\tDisables the check for closedness of definitions.
 												\t\ttoolsflow
-												\t\t\tPrint task dependency mermaid graphs in 'cue cmd'.
+												\t\t\tCauses cuelang.org/go/tools/flow to print a task dependency mermaid graph.
 												\t\tparsertrace
-												\t\t\tPrint a trace of parsed CUE productions.
+												\t\t\tCauses cuelang.org/go/cue/parser to print a trace of parsed productions.
 
 												CUE_EXPERIMENT and CUE_DEBUG are comma-separated lists of key-value strings,
 												where the value is a boolean "true" or "1" if omitted. For example:

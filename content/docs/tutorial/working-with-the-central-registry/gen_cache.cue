@@ -7,10 +7,10 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"initial config.cue": "8USkjqJv3mSfK0M3dtvbSjARyBUw5SXRC+hvY0hPejY="
+								"initial config.cue": "xxPTs5oxJMaQ5zDNLK3Uh7ZKiprmmr9tNgF3pOmOlcE="
 							}
 							multi_step: {
-								hash:       "BAJROENUJ9VULL749ATOFLMLBUUA8OK8PSPVRFG5IHEJJD8D7470===="
+								hash:       "N6D2CKQ25HBLEROERN6LE9U3FG25VEK22G1G27TK2D4V1VBM4TUG===="
 								scriptHash: "GJ54NFDKNIU9S4SES5TA4K59P6HGVANA0UVCIEM5TFOR2ORO15RG===="
 								steps: [{
 									doc:      ""
@@ -42,14 +42,8 @@ package site
 									exitCode: 0
 									output: """
 											module: "glacial-tech.example/frostyapp@v0"
-											language: {
-											\tversion: "v0.17.0"
-											}
-											deps: {
-											\t"github.com/cue-labs/examples/frostyconfig@v0": {
-											\t\tv: "v0.0.1"
-											\t}
-											}
+											language: version: "v0.19.0"
+											deps: "github.com/cue-labs/examples/frostyconfig@v0": v: "v0.0.1"
 
 											"""
 								}, {

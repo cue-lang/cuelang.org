@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "6CBBLME66US7D06NT52S21IQHVAHLPJJRUC21H8B3D9OSLSC7QBG===="
-									scriptHash: "OIQA82ENIIBCM6O0Q2094SP9J7OF5HEA37MGQKAT1TK28TTHFAFG===="
+									hash:       "Q53SIRMDFQPSRTB4ISV9P69531ACQGDJOKLO2GPUS0JCACD45PM0===="
+									scriptHash: "OGE9BGFTRGKBLQJQCC3GLP57BK0R8IUE2ME20A8BKFNK86EGTT50===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261217235355-c6a22c6c282d:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -44,13 +44,12 @@ package site
 												  cue mod resolve [<modulepath>[@<version>] ...] [flags]
 
 												Flags:
-												      --deps   resolve all dependencies in the current module
+												      --deps[=true|false]   resolve all dependencies in the current module
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

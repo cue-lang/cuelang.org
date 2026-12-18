@@ -7,29 +7,29 @@ package site
 					page: {
 						cache: {
 							code: {
-								"intro: references": "5GWibfhqejP9D5JCavKs0UjkNSj5M2XHL9Dx8JZ4/2Y="
+								"intro: references": "13hP0AHf/k9Le0Y1iYOorhdJDXZn1Xg+5k0YeD9jXKI="
 							}
 							upload: {
-								"baseline input":   "Y3bney8PxMl7C2Df6kQNYIbfwsLjfPB8xWH3W6xzblE="
-								"baseline output":  "gujUSWGWT7fzdJC1bSDl8NO0z8UjXKlCKECf7sioKkQ="
-								schema:             "CGZ1yto2peAzBTsUYZLB7w8VaUtGisd5hdy6PA+jmek="
-								"schema reupload":  "HNdujOTgIPV7KY2AjR6S5/CDuEGrAdKJlybOmnGniU0="
-								"schema output":    "Ty4GqtrayZn52jhT3nBsJMyoMU7SmQ70aJkLYzlw9DA="
-								defaults:           "0WiXm5yUm9lpGfwWuf/R1JyqdhJbvd/sxan/MInRgmQ="
-								"defaults output":  "IkD3lKjSHsN2k9p9sQOWGYT9MQRLA3WARVhnQgwzj2k="
-								name:               "yMIvdGwSmBDqmNfMadJrZ95vWn7/jmbgVfRPJJg1cdU="
-								"name output":      "Hvi7gVfLDy/bnf7IO1rifTm+lB1doShZpeYfysWkjBU="
-								"extra app":        "hezwWJbPvI12j7lzksONXAYnGLG54VBdaxKViR3MwfA="
-								"extra app output": "MI/I/ypQN1rwicnToQfbgm+Lay8E2pasd3bs+9lmAbU="
-								"pre-trim source":  "Pies9OoxgGIw0n1gx5Dre0D2g+gT495eN4wyRycUlE0="
-								"post-trim alpha":  "OHjlZ3xgcgAiNBUHJ+gTUTCOuXXmX2C8hEXgYdpO2A8="
-								"post-trim beta":   "IVKOJlxQhDHOilgtv7ptNg7YZyKtCkF0rOKkMOUd4ZU="
-								"post-trim gamma":  "T1sZNYYmM/IeB9Pq9vfqhEE6kj4xTtQo2wneRlzqfuM="
-								"post-trim output": "P7qdela9hnQ5klpeHRTQAEikGEdnwVfjRKJP6HudVU8="
+								"baseline input":   "lXHwClLDG78ARKXLp4k+EuCu6R4+ksK7LqWkR6JS2OU="
+								"baseline output":  "DPQUvTMBjmMMWjv5Y8WGOON5QXpkz6o8zJmnhdR9Yvw="
+								schema:             "GxwjQ1JLBzggEcTKEuLHr+lB+IJJ3wf3ValayOOhNJw="
+								"schema reupload":  "FecjpY6GSntwgUZjBxQ4AZDpBsnaTVfj9+8/kVG8CF0="
+								"schema output":    "SlNySGv5Hr0f+Iym1YXGY2NvIyXA5V/IN4oFVDvq3hM="
+								defaults:           "CKpnP0XT9rQzfhlhs/cWY04BC7eL8o4+hgjpvie6KEE="
+								"defaults output":  "ukvW4Bdk27Bnfqq7cmwOn0LtjlWw2FkAgmdmRI0tsrM="
+								name:               "i1o3bloSIfVHzuH46Jz++QN6YfmnHRvhJy6y2nPkU3w="
+								"name output":      "vd1Qe8JbAr/qJjz1d7BkJZdWSPpLzTvVuGUOQreerTA="
+								"extra app":        "2jMvjEPW+tuGw8qq2+QR8lFf9tJrKK221UGBaTQByyc="
+								"extra app output": "17HfZuMIka8t18pZREAtwj7RnHQv/qmehyuS9S1nEok="
+								"pre-trim source":  "yZirjXgsZPeTQN/C+iAdSoQzToPXfTXC1Ph6q5iAwoo="
+								"post-trim alpha":  "W2XpbKM6Yx0M6Z9qofzQE76SbLXnLrKy3SugcYqa+r8="
+								"post-trim beta":   "71Qv/OabpNWOoSE43fwd6hTccmQEmm37JMfmWggCMCc="
+								"post-trim gamma":  "3SQa4mGhnZ9olyiW06EP+OQ4UiDtThZNXDGeQj5R2Uo="
+								"post-trim output": "bJM/2IDrsk3Ws5HwHVuc2vQzJM3ymm7VaT9BPktl0LM="
 							}
 							multi_step: {
-								hash:       "9U8NI3P4CMPPE53CO1CNE8Q73DC5T802HSB7UUC318QTRT0TADAG===="
-								scriptHash: "KOHOSQ50PPFAKGQVSRD4I3Q7TU957F05QL50M7RAI9OC7ASE4J9G===="
+								hash:       "3IIR0NRQOLMUFAP3A6EUN322EGTDMEP670U0FBIHF029KKNTK9H0===="
+								scriptHash: "JIPADP79TIMUIMVVO8STGAUSB5BK8PD9HO8VR1AGQAL09MO36AU0===="
 								steps: [{
 									doc:      ""
 									cmd:      "cue export -o configuration.yml"

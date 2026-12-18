@@ -7,7 +7,7 @@ package site
 					page: {
 						cache: {
 							code: {
-								emit: "TFDI9QBgfxITW5rzDPMuoZHmISu3ocvV7QY2uZo0LdQ="
+								emit: "tC1Cy6UmaconQK17/RmTMfM75NMiNBSk8HRTyWIG008="
 							}
 						}
 					}

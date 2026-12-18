@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "6LPDCO71EMG5RKF3MPGALNBBF2F8QT5N2N5RKJJHVAUN9IQC4SCG===="
-									scriptHash: "IN9SCF46U7EQOJK93Q3QS1QK500OPCSP35HEKILVH8AF01OGTKN0===="
+									hash:       "7LQ5Q3D4346N40483KPA0H94TDO94UP5BCBR8LVPI7KJIPGBVM2G===="
+									scriptHash: "5EMGN5E4NIPIN3A537MOR2M7HVPLKFD39NJC5JOHSVMJ4VPEI140===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261217235355-c6a22c6c282d:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -21,7 +21,7 @@ package site
 										exitCode: 0
 										output: """
 												Get downloads packages or modules for non-CUE languages
-												to include them in the module's pkg directory.
+												to include them in the module's cue.mod/gen directory.
 
 												Get requires an additional language field to determine for which
 												language definitions should be fetched. Definitions are extracted
@@ -42,10 +42,9 @@ package site
 												  go          add Go dependencies to the current module
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												Use "cue get [command] --help" for more information about a command.
 

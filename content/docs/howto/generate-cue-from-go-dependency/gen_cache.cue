@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"deps.go":     "4GUWf6VKvwmQQBoE0Tj/xgXgLd0i1YJYvGKKKkIuCrs="
-								"example.cue": "zKzMVJ4iebsmY7QflLYmYTj111rkwMShjCovYMau0SM="
+								"deps.go":     "CuokE4sUDYVudprxymzj6jCx8yE/DW8j5EwOeamO5+g="
+								"example.cue": "1dcfY6O6X78mhgkH1Gp3igZ8TkSgeDjnEFB7sAVkYjA="
 							}
 							multi_step: {
-								hash:       "1RVF7DREN1I1EQNHPITKACVG3TFIRR2ODQR0H13B700M563EKDQG===="
+								hash:       "HV5FHO28Q0NIDFL2P9JE3NVRVRN0R24PNRCJF2DDNSMTDRBDK1N0===="
 								scriptHash: "PF5DBCV9CI4E6HNDIBT29BMQD0R0SV7HNUUMU6JE3O5GC6KAUL20===="
 								steps: [{
 									doc:      ""

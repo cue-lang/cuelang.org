@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "KE8UK2GTU8OLVDIGDIVC6I2B444FSMAVT4GR08QDK0MVQKV673U0===="
-									scriptHash: "RUHTI34P83HOOE6T3OH2UDOESFKK7FEKJLGAFIVM3L29EA412MF0===="
+									hash:       "OJQC3BI5H1VUPGIH677I9DSEGDC2TK0NM2T1IGSSSBT70IVCI0KG===="
+									scriptHash: "6F6ERE3JJ73BCOE24LBCL8TG9NQMCVFPD26DJKMVNCP3T17AB8UG===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261217235355-c6a22c6c282d:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -36,14 +36,13 @@ package site
 												  cue mod tidy [flags]
 
 												Flags:
-												      --check        check for tidiness after fetching dependencies; fail if module.cue would be updated
-												      --local-only   only update cue.mod/local-module.cue, leaving cue.mod/module.cue unchanged
+												      --check[=true|false]        check for tidiness after fetching dependencies; fail if module.cue would be updated
+												      --local-only[=true|false]   only update cue.mod/local-module.cue, leaving cue.mod/module.cue unchanged
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

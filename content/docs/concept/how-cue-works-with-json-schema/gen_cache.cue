@@ -7,19 +7,19 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema.json":         "Ji9jpJ0eV3rcee/EDXciSuq6J37IxmqHlqdgvbCJ/p4="
-								"schema.cue":          "TMbI1++Nnlkf5ernIhMm4giCMWcQOxmBwJfAWfNOIYM="
-								good:                  "80cknNEXUWiaVSmxTxE3pJfksC8YNfdO317uy8onL4s="
-								bad:                   "pPjVRN4b8B+hQGd82co6hZBzRBhH4E8bXrgLvTLfbHI="
-								"main go program":     "9uof5LzAZev9mnURVBbpYNzOFjTEGmHn8lj0w6g1smc="
-								"generate schema.cue": "/y7vVsFTRwNOQ2Yt5efgtpEG3EI12B0/2r32PxsdVIw="
-								"open.cue":            "RfrVMlN2EdJrFrwq+lT6PSvsYKFlf1yXXBIZClz4Xig="
-								"defs.cue":            "9nog5JJyo8i6s4w+eSFNqK9Ngs0TXa3aw3YIpg6B++I="
-								"gen main.go":         "j8p3jpTlcsSxcITHREXYYkzOXJsfj5FJ1oB9is+mrbI="
+								"schema.json":         "NLeSYBrXx8at+HjQ2+e39mLUp3DL+Ep0FYqjEaIO5fI="
+								"schema.cue":          "8UzLs058raQgdFMEMnZtZ3MF+VwdDluFuA8k8pq1+HM="
+								good:                  "15UWQy/ii2P0BPf6XP/0wOJK1JdIxoKP3I9swCobv1w="
+								bad:                   "nuWt+SJHrOi6BSVmZQ1dHnRhu3w75JN8YQ8eYdX6cHA="
+								"main go program":     "nXYrICLOkvVepT1HSq5eP2grWNOPE/TbkuBbkRfL3js="
+								"generate schema.cue": "JBM9u9laEYONTp4hYFQV0k0/lp6rhOSvfzbIsbJAQCg="
+								"open.cue":            "jnDmbDAwCpU3pTC/K79IICXHovHLyQ5sWpcH27GKHGY="
+								"defs.cue":            "Ovi73x5owvlZ7ziSZW1ONy1xm1gGXs+7abvfyquL4ew="
+								"gen main.go":         "6NV5R8bMr1WgooJ6BcmmKswUeIKFrKfrgw7soBtGEJs="
 							}
 							multi_step: {
-								hash:       "SFMTEL0I7U4LK6QSIT5BI25FN6N2GSLT40R2SITBPQ0NAKVUVFVG===="
-								scriptHash: "0PTHB4U1JU8EUTIUOUBDMRBDEJ5ABVNPNFTO40LSQ325RUONMJ90===="
+								hash:       "QIDC9PMU1UQKFRL1QIFHD0UNG9NK4G3BGM34HE6PA338PB4PFFKG===="
+								scriptHash: "JKPU95S0CK1CJ0QVNULPBDFDBB4PM21O1T1NAS43QVP1SPUUP3RG===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -82,7 +82,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261217235355-c6a22c6c282d"
 									exitCode: 0
 									output: """
 											...
@@ -285,6 +285,7 @@ package site
 									exitCode: 0
 									output: """
 											{
+											    "Hash": {},
 											    "Lbrace": {},
 											    "Elts": [
 											        {
@@ -293,7 +294,6 @@ package site
 											                "Name": "$schema",
 											                "Scope": null,
 											                "Node": null
-											            },
 											...
 
 											"""
