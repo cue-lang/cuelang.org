@@ -122,12 +122,6 @@ workflows: trybot: _repo.bashWorkflow & {
 				name: "Regenerate"
 			},
 
-			// Go generate steps in playground
-			_goGenerate & {
-				name:                "Regenerate Playground"
-				"working-directory": "playground"
-			},
-
 			// Early check on clean repo
 			_repo.checkGitClean,
 
@@ -161,23 +155,9 @@ workflows: trybot: _repo.bashWorkflow & {
 				name: "Test"
 			},
 
-			// Go test steps in playground
-			_goTest & {
-				name:                "Test Playground"
-				"working-directory": "playground"
-			},
-
 			_repo.staticcheck,
-			_repo.staticcheck & {
-				// We only want to track tool dependencies once.
-				#in: modfile: "../go.mod"
-				"working-directory": "playground"
-			},
 
 			_repo.goChecks,
-			_repo.goChecks & {
-				"working-directory": "playground"
-			},
 
 			// A number of pages that are part of cuelang.org require interacting
 			// with the Central Registry. These pages require users with slightly
@@ -212,15 +192,6 @@ workflows: trybot: _repo.bashWorkflow & {
 
 			// Check on clean repo prior to deploy
 			_repo.checkGitClean,
-
-			// Now that we are generated, tested, and the repo is confirmed
-			// as clean, verify that the playground CUE version matches the
-			// site default
-			{
-				run: """
-					./playground/_scripts/checkCUEVersion.bash
-					"""
-			},
 
 			// Now the frontend build has happened, ensure that linters pass
 			{
@@ -444,7 +415,6 @@ _setupCaches: _repo.setupCaches & {
 	#in: additionalCachePaths: [
 		"~/.cache/node-gyp",
 		"~/.npm",
-		"${{ github.workspace }}/playground/.webpack_cache",
 	]
 
 	_
