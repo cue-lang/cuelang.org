@@ -53,7 +53,7 @@ excluded from the result. "..." is not currently supported in external
 import paths.
 
 Directory and file names that begin with "." or "_" are ignored,
-unless explicitly listed as inputs. File with names ending "_tool.cue"
+unless explicitly listed as inputs. Files with names ending "_tool.cue"
 are ignored unless running "cue cmd" and they are in packages
 explicitly mentioned on the command line. Files with names ending
 "_test.cue" are ignored for the time being; they are reserved for
@@ -82,7 +82,7 @@ For JSON Schema the -d flag specifies a schema defined in
 "definitions". In all other cases, the -d flag is a CUE
 expression that is evaluated within the package.
 
-Examples (also see also "flags" and "filetypes" help topics):
+Examples (see also "flags" and "filetypes" help topics):
 
 # Show the definition of each package named foo for each
 # directory dir under path.
