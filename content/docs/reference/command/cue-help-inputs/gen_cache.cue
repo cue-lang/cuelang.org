@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "7LBL3A3RNF0ITV4DJVKKS3PRR0EJ5O6Q0ETCAC3HTME2EAAQONP0===="
-									scriptHash: "PAI404POIKUUM99L8NCDFGN9D02KMNQ7P3GMJ306ECQ5U49VIE3G===="
+									hash:       "T12NSH4OP043QSVU19CFVPG8CHUS49R9CE4A4NT1V3EA1I71FA30===="
+									scriptHash: "6M96J8OB6BMD4SGIQOQVT3VKU9KBRTM9KQD83G02KSVT2I0OHMAG===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261225232148-95018159ac01:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -66,7 +66,7 @@ package site
 												import paths.
 
 												Directory and file names that begin with "." or "_" are ignored,
-												unless explicitly listed as inputs. File with names ending "_tool.cue"
+												unless explicitly listed as inputs. Files with names ending "_tool.cue"
 												are ignored unless running "cue cmd" and they are in packages
 												explicitly mentioned on the command line. Files with names ending
 												"_test.cue" are ignored for the time being; they are reserved for
@@ -95,7 +95,7 @@ package site
 												"definitions". In all other cases, the -d flag is a CUE
 												expression that is evaluated within the package.
 
-												Examples (also see also "flags" and "filetypes" help topics):
+												Examples (see also "flags" and "filetypes" help topics):
 
 												# Show the definition of each package named foo for each
 												# directory dir under path.

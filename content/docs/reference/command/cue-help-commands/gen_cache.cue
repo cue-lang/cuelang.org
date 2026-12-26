@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "94I32P10M9C9HV5A3C3STBQ301RL8QO42PDNMAFEK3JRTUCM0JK0===="
-									scriptHash: "AOLNV6M19ICQ5TIHJEDHLPFGQVVL7RJUO0TFHCS8BJKAM9IB0D4G===="
+									hash:       "2PN54AJSF78K1OOTOL24GGN77QOPDN39LVOBMP095FNQ6QC7CDUG===="
+									scriptHash: "VVK70PM1UFEDKQ4S56DVBAKSP5A22QJN6904HMBK7QQ1T4BB1A6G===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261225232148-95018159ac01:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -37,9 +37,8 @@ package site
 												excluding hidden fields and definitions. Note that regular fields
 												may be produced by comprehensions or from the result of other tasks,
 												which can result in discovering more tasks.
-												To avoid this, set the CUE_EXPERIMENT=cmdreferencepkg experiment flag.
 
-												Inputs of tasks my refer to outputs of other tasks. The cue tool
+												Inputs of tasks may refer to outputs of other tasks. The cue tool
 												does a static analysis of the configuration and only starts tasks
 												that are fully specified. Upon completion of each task, cue
 												rewrites the instance, filling in the completed task, and
@@ -54,7 +53,7 @@ package site
 
 												In this simple example, we define a workflow command called
 												"hello", which declares a single task called "print" which uses
-												"tool/exec.Run" to execute a shell command that echos output to
+												"tool/exec.Run" to execute a shell command that echoes output to
 												the terminal:
 
 												\t$ cat <<EOF > hello_tool.cue
@@ -82,12 +81,12 @@ package site
 												\tHello Jan! Welcome to Amsterdam.
 
 
-												In this example we declare the "prompted" workflow command which
+												In this example we declare the "prompter" workflow command which
 												has four tasks. The first task prompts the user for a string
-												input. The second task depends on the first, and echos the
+												input. The second task depends on the first, and echoes the
 												response back to the user with a friendly message. The third task
 												pipes the output from the second to a file. The fourth task pipes
-												the output from the second to standard output (i.e. it echos it
+												the output from the second to standard output (i.e. it echoes it
 												again).
 
 												\tpackage foo
@@ -150,18 +149,18 @@ package site
 												\t\t//     mycmd [-n] names
 												\t\t$usage?: string
 
-												\t\t// $short is short description of what the command does.
+												\t\t// $short is a short description of what the command does.
 												\t\t$short?: string
 
 												\t\t// $long is a longer description that spans multiple lines and
-												\t\t// likely contain examples of usage of the command.
+												\t\t// likely contains examples of usage of the command.
 												\t\t$long?: string
 												\t}
 
 												\t// Tasks defines a hierarchy of tasks. A command completes if all
 												\t// tasks have run to completion.
 												\tTasks: Task | {
-												\t\t[name=Name]: Tasks
+												\t\t[Name]: Tasks
 												\t}
 
 												\t// Name defines a valid task or command name.

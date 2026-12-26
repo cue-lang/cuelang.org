@@ -7,19 +7,19 @@ package site
 					page: {
 						cache: {
 							code: {
-								"cue-module-directory":               "BQF7rAXo24ivnuXLsW7KFhZDZLxxk8lRCf0zsUjAELo="
-								"cmd-cue-eval-directory":             "tt6mJ/kitNQjd0gPvLc5Y3KlfXi7e4T/Zzj+YVJ2IOA="
-								"cmd-cue-eval-directory-and-package": "8jFBCE3RQQe/4znMgRybyQNvtsCAoCvPw0ruKNjmf2Q="
-								"import-path-explicit-package-name":  "+cAaODdqRtnNZkakCHX0q4QHJ8WHCOHAlQEc3YL6Bss="
-								"import-path-implicit-package-name":  "I9mL7ozgwk9DtXsW97SCziqVHlm9GJWW3LwZKxIrNaM="
-								"general-module-import-path":         "1YB5TqfWd6oCk7o2ZhspvSK9Ai1eCq7PFoND+5HmzZc="
-								"example-module-import-path":         "OwYasl97QJv5S5Af73J2tQloHRWGL0oRaC9zp7yS6/k="
-								"module-root-directory-contents":     "FzZ//MPs2si0M2CN0Vozeao503D9Hq5AUCFWSclRjK8="
-								"cue-import-example":                 "tedMwRt/QEwvHTKpuxe5hX0EobvFTBzXAsCUl2Wyijs="
-								"stdlib-import-example":              "AIJryeADuT9lxQdvPKku2gEcXxbFkX12ZIkbB4Zp85M="
+								"cue-module-directory":               "/Krl5bphG48kC1614lwCQU1uAbUopUNQZam1wgb8QgQ="
+								"cmd-cue-eval-directory":             "Xz/vLP9aWlwUaBzdhfAB5jZfHg3aQL+tb+OUDc6d2Uw="
+								"cmd-cue-eval-directory-and-package": "IxMQiAZqcUx6kXknqNzaijuP9KvjhMiK+WoVfcT6iaA="
+								"import-path-explicit-package-name":  "DemX0dqlrXsdCO7WJXbC06sHELgbdY4AwGp2oScwsNo="
+								"import-path-implicit-package-name":  "IIMfR6ZVrxhQsJ4bRtvC0hlRqsWh5ExdolebfONmMJU="
+								"general-module-import-path":         "7CjA7llO1IXf9iNU3ojocsGeyQk1Cw31yTtEh2RMkaE="
+								"example-module-import-path":         "v5wjJbiowkhBOxm/SCife1EPH8uLf/8W6OSNasSzZfs="
+								"module-root-directory-contents":     "VQJNZYHp620VFoFTwAX74Gua4HcVCrDbHi9BNA3PGDY="
+								"cue-import-example":                 "yrC/+2TvdubRbLPTUWyR6x5UcXhfggYO204kyLm15X4="
+								"stdlib-import-example":              "OYs7fgghb/TFrw+Tnd2iY9huDmAZtUm0MTGaV59u19c="
 							}
 							multi_step: {
-								hash:       "7U3BF1D0MM9LOQO4OJ4UD5UI6M5EL4SI2EIG1I6FPBL8E5NH8KE0===="
+								hash:       "KTVQGMTJNLEHOL2609CQIPR7QARPQMH2TMOS1NBMD0342HOG731G===="
 								scriptHash: "33TKFARPDRS0K4SESKA9PSPQMK0NJGIBVF6IBCMSIHOEUFBKUQHG===="
 								steps: [{
 									doc:      ""

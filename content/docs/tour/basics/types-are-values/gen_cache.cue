@@ -8,9 +8,9 @@ package site
 						page: {
 							cache: {
 								code: {
-									schema:     "6vEWmwZJVg3W40i2Cf5LfzyrUmervN5+phaT5QPd8vc="
-									constraint: "LemMkTJsIOhlkeiajxAXW91+JOXgh91FGjbsRe+4I5E="
-									data:       "wrQnrbPx6pgfVmfvtxuuiOQMeg50Y0Nbf9YVhBSD7vA="
+									schema:     "aud4bECHbI6JRlLuPjDj8UqYeeA0oVCC5pr70KP7mA0="
+									constraint: "ftsQKdAzrz/debzteBVG80hA1qO8IWaJZaiCemvzJus="
+									data:       "/mPYY3AZdo4QAlCqKSDm02MkOV9UlltSdEcXnu2eG3A="
 								}
 							}
 						}

@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							code: {
-								basic:              "Pb2lYUabbAyRoh0C0u8PcdeRd2h5T1WFN3gIQ7zQdPo="
-								"unification-1":    "tkl54hjrZ5WPMTHVxDauFxFim1Yvyu/6DUeKXEQgPP4="
-								"unification-2":    "xUkkuvRocdab85X3EOhhJVSBd2YZTwInLfA0W3KvjbQ="
-								"failure-1":        "L26L0ATrjVCu0Sp5MHcBJkPfx4IpLUn1jaJHBeMQe8w="
-								"error-2":          "3f6qnE7Sz2MFYajZQmMiBffOXF5U7TfItgZ0w41GfZs="
-								references:         "/8HvXiu+x6caYljVMefSW4etgb3vxeYba+1a5na9Uls="
-								complex:            "LvxaZ8RREBwXkvSkkGP2MNhcjDsy9tTgSWPZWJSlhY4="
-								"multiple-success": "TAa7Xse/mLNwDDSDDrU6ahWnf8DjZwMDwFRzCgG2OWA="
-								"multiple-failure": "1EJ9yGIlqKr/uvRM59xaYsWa7XS0uMsFgFhegtkOrZs="
+								basic:              "UpzB32CN2AAnDdP0EMBYn651oD1omBX7pG/pQ4sJZhI="
+								"unification-1":    "s7XmbDLxJC8jWuCkPHTdS/B5BdAGnNI1S/DKH8m4AQU="
+								"unification-2":    "aL2AJLxHgFtEWiin3n3G3uK5r10vgf/jy6j1ksl5rUs="
+								"failure-1":        "bet/jn39ipQ4dbXuDgtGw2ootD/8Kz22IMI9bc0QDEE="
+								"error-2":          "zVyzZDV5SHB+FMFiMUxdjonisW6skLcxZsMC1MTdZ3Y="
+								references:         "7ZJ8egFOU04HHG/+JrMKztcdPJp9YnjsY60bDj3eEt4="
+								complex:            "R4YEQhjyK2O6jX192VBHKxB7Uc2Vp+E4d9H/4F2VmYs="
+								"multiple-success": "sPWkFpxW6jSsA6CbAcExqNHTiTwW1nZtNo/chqIj0B4="
+								"multiple-failure": "SS47RMAmfeDmjgvPu6lSsWKYqcwqZPMaaO+uVlYjSr0="
 							}
 						}
 					}

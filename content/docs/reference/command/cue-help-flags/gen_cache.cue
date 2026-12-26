@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "KJFOB86I4A31QUR2H2CQ1GS60D4B46CCIJ1P1RDGIAAK95E12C6G===="
-									scriptHash: "PO058O934B5UCO465DRJ29SHB0K7855D36AAR73V9B3GQSTRA3BG===="
+									hash:       "JKTASVOI38N76K6GD897TA57QHGC2BOIFS0PS2K4SBCOM3C58JP0===="
+									scriptHash: "G9SCC8N2TBDNKD4SKGOQ419BPFM8ST8QUE75P50KEAA32IJ9LII0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261225232148-95018159ac01:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -21,13 +21,13 @@ package site
 										exitCode: 0
 										output: """
 												Non-CUE files are merged at their roots by default.
-												The can be combined differently or treated as different files
+												They can be combined differently or treated as different files
 												by using a combination of the following flags.
 
 
 												Individual files
 
-												To treat non-cue files as individual files, use --no-merge flag.
+												To treat non-cue files as individual files, use the --merge=false flag.
 												This is the default for vet. This flag only applies to data files
 												when used in combination with the --schema/-d flag.
 
@@ -78,6 +78,28 @@ package site
 												combination with the import command.
 
 
+												Choosing the language version
+
+												The --language-version flag selects a fallback language version
+												for CUE that belongs to no module, such as files outside any
+												module, standard input, and the --expression and --schema flags.
+												It accepts a canonical semantic version, such as v0.17.0.
+
+												The flag is only a fallback. The files of a module that declares a
+												language version keep that version, and a file's @version attribute
+												takes precedence. It is not an error if the flag applies to no
+												input, so the same command can be repeated while files move into
+												modules or gain @version attributes. The CUE written by cue import,
+												cue get crd, and cue get go targets the module it lands in, and the
+												flag only outside any module.
+
+												A file outside any module may declare its own version with a
+												@version(v0.17.0) file attribute. It must be the file's first
+												attribute, before the package clause and any @experiment attribute.
+												In a file of a module that declares a language version, it is an
+												error.
+
+
 												Examples:
 
 												# Put a value at a path based on its "kind" and "name" fields.
@@ -88,6 +110,9 @@ package site
 
 												# Base the path values on its kind and file name.
 												$ cue eval --with-context -l 'path.Base(filename)' -l data.kind foo.yaml
+
+												# Evaluate a file outside any module as written for v0.17.0.
+												$ cue eval --language-version v0.17.0 report.cue
 
 
 												"""

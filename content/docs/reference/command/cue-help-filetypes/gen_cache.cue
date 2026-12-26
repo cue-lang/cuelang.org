@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "G0R16QJQQ52SMEKAFM6MSI35DHPOSDASLBRDRFFQLL1BBHRO1B00===="
-									scriptHash: "JOUUK6CUJNVJAFJCVQRT65O38BR9F2NOHSI38M2NHLVL59A7MHD0===="
+									hash:       "OE24PHIV0NOVQ7I7B0ISS0AOE47ES47A6J46M184U7TK96BNJNH0===="
+									scriptHash: "FMG0R5CK20CLA5Q7MK0CL4R5ESIF0FE17FKORSGRLC3O72DSV500===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261225232148-95018159ac01:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -27,6 +27,7 @@ package site
 												    json        .json           JSON files.
 												    yaml        .yaml/.yml      YAML files.
 												    toml        .toml           TOML files
+												    ini         .ini            INI files.
 												    jsonl       .jsonl/.ndjson  Line-separated JSON values.
 												    jsonschema                  JSON Schema.
 												    openapi                     OpenAPI schema.
@@ -40,9 +41,12 @@ package site
 												                                must be of type string or bytes.
 
 												OpenAPI, JSON Schema and Protocol Buffer definitions are
-												always interpreted as schema. YAML and JSON are always
-												interpreted as data. CUE and Go are interpreted as schema by
-												default, but may be selected to operate in data mode.
+												always interpreted as schema. CUE and Go are interpreted as
+												schema by default, but may be selected to operate in data mode.
+												JSON, YAML and TOML are interpreted as data, except for files
+												marked as JSON Schema or OpenAPI; see "auto mode" in
+												"cue help import". Use a qualifier like "json:" or "data:" to
+												always read data.
 
 												The cue tool will infer a file's type from its extension by
 												default. The user may override this behavior by using qualifiers.
@@ -61,8 +65,8 @@ package site
 												\tcue def jsonschema: bar.cue foo.yaml openapi+yaml: baz.def
 
 												interprets the files bar.cue and foo.yaml as data in the
-												respective formats encoding an JSON Schema, while 'baz.def' is
-												defined to be a YAML file which contents encode OpenAPI
+												respective formats encoding a JSON Schema, while 'baz.def' is
+												defined to be a YAML file whose contents encode OpenAPI
 												definitions.
 
 												A qualifier applies to all files following it on the command line
@@ -85,20 +89,36 @@ package site
 												and influence the functioning of the codec. The tag they are
 												valid with is mentioned in parentheses at the end.
 
-												    strictFeatures\treport errors for lossy mappings. (jsonschema)
-												    strictKeywords\treport errors for unknown keywords (jsonschema)
-												    strict\t\t\treport errors for either of the above (jsonschema)
+												    strictFeatures  report errors for lossy mappings. (jsonschema)
+												    strictKeywords  report errors for unknown keywords (jsonschema)
+												    strict          report errors for either of the above (jsonschema)
 												    openOnlyWhenExplicit
-												    \t\t\t\trequire a schema to be explicitly opened before a
-												    \t\t\t\t... will be added to a struct (jsonschema)
+												                    require a schema to be explicitly opened before a
+												                    ... will be added to a struct (jsonschema)
+
+												    allSchemas      emit an entry under components.schemas for every
+												                    top-level schema, even when unreferenced (openapi)
+
+												    indentSequences
+												                    indent sequence elements relative to their
+												                    enclosing mapping key; true by default (yaml)
+
+												    flavor=<name>   read or write INI as the named tool does: git
+												                    for git-config, python for Python's configparser,
+												                    systemd for systemd unit files, or windows for
+												                    the Windows profile API (ini)
 
 												Many commands also support the --out and --outfile/-o flags.
 												The --out flag specifies the output type using a qualifier
 												(without the ':'). The -o flag specifies an output file
 												possibly prefixed with a qualifier.
 
-												Note that jsonschema is currently experimental as an output type: the
-												form of generated schemas may change from release to release.
+												Note that the jsonschema output type may produce different schemas from
+												release to release as generation improves.
+
+												Note that ini is currently experimental: its flavors, the CUE it
+												decodes to, and the INI it encodes to may change from release to
+												release.
 
 												Examples:
 

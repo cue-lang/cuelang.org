@@ -7,13 +7,13 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"example 1":              "wCmIY2TTz3IBuUVXlmRBQkhALA6o1uY0QeVpKM2kz1o="
-								"cue_types_gen.go 1":     "AMAYn1BzJV6INLaA09PHYdmMe/nOvVpHsxXNpxh/GrU="
-								"example 2":              "WiUdFNtmiPDgDqMn45woC3/07UthO1cUTg/EUy0tsZ4="
-								"cue_types_pet_gen.go 2": "6juZ0bLHtZDEuUqfUaBq+63o7cCbpkBgogdfNOnibrw="
+								"example 1":              "WMa/aIPdNIoO7I+TOesfnmVo9bgUwLtSSx8pXhoFTPM="
+								"cue_types_gen.go 1":     "RwWpceQmJckLmuXXDSkmVUfMSBKDMhT72DAlSqIk0rM="
+								"example 2":              "iWx5a224P3ElbXccrKKWhvbjhZYNP9792WVtt+YzE8c="
+								"cue_types_pet_gen.go 2": "BuOC6opH3QEr1BmgDEZeuDXDBEojN4PtHMrsvV7jK48="
 							}
 							multi_step: {
-								hash:       "GDG9OR6H1LMJCTGIPAGK3GPUORNQ2C6E373RE6FLCR3Q4FF3LT50===="
+								hash:       "T7N050R0LH2GJHVEUEFH7HL1C6BGBTM97158EKDKQGFLJM8K80DG===="
 								scriptHash: "ENTKF17DD7DNV7030J6UPAS40QU1DIO156V282TQ7OB9E272PPE0===="
 								steps: [{
 									doc:      ""

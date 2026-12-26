@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "TR6T7T935T3I2JSO2FA6UIUIA6S6F3ANI9VGTHEUPR4QOR7SAKJG===="
-									scriptHash: "PQT1FHOPQUP2UURCTT72IURSO1L4JPFGRL17A3L3P0574P3UOJJ0===="
+									hash:       "DHPV531OHKFG07K27OM77Q81L6UHOS4US14P6RONMD2LNVCFRO7G===="
+									scriptHash: "GUI91BVK71OPTLSEKDGH0JD3VQVCIJ2539QCS35AP9Q8TA60VTF0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261225232148-95018159ac01:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -23,9 +23,9 @@ package site
 												The registry configuration determines how CUE maps modules to their locations in
 												OCI registries.
 
-												Given a particular registry configuration, it's possible to work what registry a
-												given module is stored in, and what repository within that registry, without
-												making any network calls.
+												Given a particular registry configuration, it's possible to work out what
+												registry a given module is stored in, and what repository within that registry,
+												without making any network calls.
 
 												If no explicit registry configuration is present, a default Central Registry
 												(registry.cue.works) is used for all modules.
@@ -132,7 +132,7 @@ package site
 												\t\tmoduleRegistries?: [#modulePath]: #registry
 
 												\t\t// defaultRegistry specifies a fallback registry to be used if no
-												\t\t// prefix from moduleRegistry matches.
+												\t\t// prefix from moduleRegistries matches.
 												\t\t// If it's not present, a system default will be used.
 												\t\tdefaultRegistry?: #registry
 												\t}
@@ -172,7 +172,7 @@ package site
 												\t\t// Possible values are:
 												\t\t// - "path": the repository is used as a prefix to the unencoded
 												\t\t// module path. The version of the module is used as a tag.
-												\t\t// - "hashAsPath": the hex-encoded SHA256 hash of the path is
+												\t\t// - "hashAsRepo": the hex-encoded SHA256 hash of the path is
 												\t\t// used as a suffix to the above repository value. The version
 												\t\t// of the module is used as a tag.
 												\t\t// - "hashAsTag": the repository is used as is: the hex-encoded
