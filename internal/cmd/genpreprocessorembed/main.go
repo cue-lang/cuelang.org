@@ -25,7 +25,6 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
-	"strings"
 )
 
 const target = "gen_preprocessembed.go"
@@ -47,7 +46,6 @@ func main() {
 
 	const thisModulePath = "github.com/cue-lang/cuelang.org"
 	const preprocessorPath = thisModulePath + "/internal/cmd/preprocessor"
-	const serverlessFunctionsPrefix = thisModulePath + "/internal/functions/"
 
 	// Verify we are in the right module!
 	if mainMod.Path != thisModulePath {
@@ -91,17 +89,12 @@ func main() {
 		if p.Module == nil || p.Module.Path != thisModulePath {
 			continue
 		}
-		// Ignore certain packages when it comes to computing the hash of the
-		// preprocessor.
+		// Ignore the module path itself, which is the target package of this
+		// generation, when computing the hash of the preprocessor.
 		//
-		// TODO: ignoring of the module path (which is the target package of this
-		// generation) is something we cannot avoid (we could be more precise in
-		// only ignoring the file that is the target of the generation). Ignoring
-		// the snippets dependency is a bit hacky however. We could think about a
-		// different way of doing that, either by moving the serving of snippets out
-		// of the scope of the preprocessor, using build tags for the non-core bits
-		// of preprocessor...
-		if p.ImportPath == thisModulePath || strings.HasPrefix(p.ImportPath, serverlessFunctionsPrefix) {
+		// TODO: we could be more precise and only ignore the file that is the
+		// target of the generation.
+		if p.ImportPath == thisModulePath {
 			continue
 		}
 		relPath, err := filepath.Rel(mainMod.Dir, p.Dir)

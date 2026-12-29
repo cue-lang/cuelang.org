@@ -284,12 +284,12 @@ package site
 			page: {
 				cache: {
 					upload: {
-						"hidden file":     "nwjZULE/Qc0jf5M4KhR66kCb21mGqmZNj5xaX3zdVRk="
-						"upload-some-cue": "PnTSOsyoGvRoKxRJO0Z3+fK9wh/fcRfdZnXCAxNOt1Y="
-						"in-subdir":       "U5oRlI7twVGfaG3pKOz4+gSn7DAUHdPf30kH9iilp48="
+						"hidden file":     "K6sdKxOZ72sloIAYiMGlllkJfM3V2ewe8TFxCKk71vA="
+						"upload-some-cue": "ZZLdKtnPrMLwrQP7vZ8A52kW0wdd0WElXRP9zPqGlB8="
+						"in-subdir":       "nVDS7T/B1l0D6z+h4rglLMy6p9JW8oLcikHpLV1jJnk="
 					}
 					multi_step: {
-						hash:       "1G094U8QE4UD73VDQKGBAB6U0139UK4JD896L3LU448JTV1SJ780===="
+						hash:       "3QFHAFJ3UGN2H0C913004VL25NEEVE9LOHL9EFISA5OOO0TSDIC0===="
 						scriptHash: "4R7CKCD6U3F6M7HMDOORM6L5LARG5T2HN3S7TGFFUFAJ61CAS8LG===="
 						steps: [{
 							doc:      ""

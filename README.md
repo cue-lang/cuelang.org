@@ -50,8 +50,6 @@ In addition to the `hugo` requirements listed above:
 
 - `content`: the unprocessed website content
 - `hugo`: hugo-specific content, likely generated from the `content` directory by the preprocessor
-- `playground`: the app code for the cue-playground (`/play`)
-- `functions`: cloud functions
 - `internal`: internal stuff that can be ignored
 - `cue.mod`/`go.mod`/`go.sum`: can be ignored
 
@@ -107,7 +105,6 @@ formatted and output emitted by `cuelang.org/go@master`, and the site is
 re-built and re-deployed when any commit is added to `master` on
 `cue-lang/cuelang.org` (this repo) or
 [`cue-lang/cue`](https://github.com/cue-lang/cue).
-Tip includes the CUE Playground running `cuelang.org/go@master`.
 
 Serving multi-versioned documentation (e.g. current stable release; previous
 stable release; etc) is tracked in https://cuelang.org/issues/2538.
