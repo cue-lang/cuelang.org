@@ -189,7 +189,7 @@ Because step 4 commits whatever the build produces, the patch only needs
 the source changes that make pages build: rewritten CUE, `#nofmt` tags,
 hidden `_script_` steps and the like. It never needs regenerated outputs,
 `gen_cache.cue` files, `hugo/content`, or generated files such as
-`tip.cue`, `playground/go.mod` or the Dockerfile.
+`tip.cue` or the Dockerfile.
 
 ### Reproducing a failure locally
 
@@ -201,10 +201,10 @@ tree:
 ```bash
 _scripts/tipPatchApply.bash
 _scripts/tipUseAlternativeCUE.bash "$(git ls-remote https://github.com/cue-lang/cue refs/heads/master | cut -f1)"
-go generate ./... && (cd playground && go generate ./...)
+go generate ./...
 _scripts/buildDockerImage.bash
 CUE_UPDATE=1 go test -run TestScripts/execute_multistagescript ./internal/cmd/preprocessor/cmd
-go test ./... && (cd playground && go test ./...)
+go test ./...
 _scripts/runPreprocessor.bash execute --update
 _scripts/runPreprocessor.bash execute
 ```

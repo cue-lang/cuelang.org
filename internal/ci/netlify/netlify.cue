@@ -25,7 +25,6 @@ import (
 
 #config: {
 	build: {
-		functions?: string
 		publish?:   string
 		command?:   string
 		ignore?:    string
@@ -55,7 +54,6 @@ import (
 
 config: #config & {
 	build: {
-		functions: "functions"
 		publish:   "_public"
 		command:   "bash _scripts/netlify.bash _scripts/build.bash"
 		ignore:    "bash _scripts/netlify.bash _scripts/ignoreBuild.bash"

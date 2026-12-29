@@ -20,7 +20,6 @@ import (
 	"errors"
 	"fmt"
 	"io"
-	"net/http"
 	"os"
 	"os/exec"
 	"os/signal"
@@ -29,7 +28,6 @@ import (
 	"time"
 
 	"github.com/cue-lang/cuelang.org/internal/fsnotify"
-	"github.com/cue-lang/cuelang.org/internal/functions/snippets"
 )
 
 var (
@@ -120,23 +118,7 @@ func (e *executor) serve() error {
 
 	go sc.watcherEventLoop()
 
-	// Run local versions of the serverless functions
-	go runLocalServerlessFunctions(errs)
-
 	return <-sc.errs
-}
-
-func runLocalServerlessFunctions(errs chan error) {
-	m := http.NewServeMux()
-	m.HandleFunc("/.netlify/functions/snippets", snippets.Function{DevelopmentMode: true}.ServeHTTP)
-
-	// In development mode, the playground TypeScript application knows
-	// to query localhost:8081 for the /.netlify/functions/snippets endpoint
-	s := &http.Server{
-		Addr:    ":8081",
-		Handler: m,
-	}
-	errs <- s.ListenAndServe()
 }
 
 func (sc *serveContext) startHugo(ctx context.Context) error {

@@ -9,7 +9,7 @@ set -x # 2024-09-18: increase verbosity to help debug CI failures.
 # cuelang.org/go@$CUE_COMMIT_REF and overrides the site configuration so that
 # this version takes the place of all named CUEs (currently only "latest" and
 # "prerelease" are directly overridden, with their versions transitively
-# dictating those used by "tip", "default", and "playground"). CUE_COMMIT_REF
+# dictating those used by "tip" and "default"). CUE_COMMIT_REF
 # defaults to "master", so that invoking the script with no arguments will use
 # the tip of cue-lang/cue.
 

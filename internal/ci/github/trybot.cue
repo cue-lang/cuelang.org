@@ -405,7 +405,7 @@ _netlifyDeploy: githubactions.#Step & {
 
 	name: string
 	run:  """
-		netlify deploy \(alias) -f \(nc.build.functions) -d \(nc.build.publish) -m \(strconv.Quote(name)) -s \(#site.id) --debug \(prod)
+		netlify deploy \(alias) -d \(nc.build.publish) -m \(strconv.Quote(name)) -s \(#site.id) --debug \(prod)
 		"""
 	env: NETLIFY_AUTH_TOKEN: "${{ secrets.NETLIFY_AUTH_TOKEN_\(uSiteName)}}"
 }

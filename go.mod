@@ -4,8 +4,6 @@ go 1.27.0
 
 require (
 	cuelang.org/go v0.17.0
-	github.com/apex/gateway v1.1.2
-	github.com/aws/aws-lambda-go v1.32.1
 	github.com/fsnotify/fsnotify v1.6.0
 	github.com/go-quicktest/qt v1.102.0
 	github.com/rogpeppe/go-internal v1.15.0
@@ -34,7 +32,6 @@ require (
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
 	github.com/pelletier/go-toml/v2 v2.3.1 // indirect
-	github.com/pkg/errors v0.9.1 // indirect
 	github.com/protocolbuffers/txtpbfmt v0.0.0-20260420112717-c39628bde8b5 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/tetratelabs/wazero v1.12.0 // indirect

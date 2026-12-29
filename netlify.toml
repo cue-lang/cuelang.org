@@ -2,7 +2,6 @@
 
 [build]
 command = 'bash _scripts/netlify.bash _scripts/build.bash'
-functions = 'functions'
 ignore = 'bash _scripts/netlify.bash _scripts/ignoreBuild.bash'
 publish = '_public'
 
