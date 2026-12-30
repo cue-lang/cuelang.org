@@ -7,13 +7,13 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema.cue":     "BZLZooVGo7eGfqXvbIUO7kIJxWjGrkj96dtiX7cgtXM="
-								"good.json":      "CDTQjmSYtdcZrrdnmjL9vA0qbAie0YL6B6TKT6+RsgM="
-								"bad.json":       "P/J9R8EfpC9nrhDVIeO/5f0OU5/f8fij9KZ4PCyVFtA="
-								"bad.json fixed": "YI91Xy7AQBTzC1KEJnGWVeeGkM/hAjaM0T/Ocwi964A="
+								"schema.cue":     "IIJ5VI9z9GjLdqMPN0fA/alPGkZ5u4cgbEoS/1lwbZk="
+								"good.json":      "6N5/bgO2oQoO/KfgXLOpoBHI9D6p50yemflwOcODjwk="
+								"bad.json":       "HatlAHg3bi8tIYFNgCiKT86w6BMiKf8hJofJOPuJvQE="
+								"bad.json fixed": "pzRC4fKqBoiRE6aotqE0GOGKTw44+d5CdtGOMGGIa3o="
 							}
 							multi_step: {
-								hash:       "O6S2A59SMNDPKB2DDAPTH45488C5DR805PHH99TENPSQCBD3O5S0===="
+								hash:       "DBDI0H4A71KNANBMJ6P6DHT0K1VSAT0M12KGAF60BFNFE9564G6G===="
 								scriptHash: "NR56U4K5GGIOULD3SBG940S9TPIOJT788OQMQ83B35PJ9OR40MPG===="
 								steps: [{
 									doc:      "#ellipsis 1"

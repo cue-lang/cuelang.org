@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"initial cue code": "Ic19yPkQhylXZLjYynsGgsHj5uok+R8Fw44yGKKimpI="
-								"initial go code":  "VTR2yZl6Zo2ylvRGfhfDKivKTSWxquj1ZtswpMAq3n4="
+								"initial cue code": "Fo8+/LAhwtGXMVFzWWVacYrYo/D/CoH9xvk6MxbxJlM="
+								"initial go code":  "OvwGxOTbYEHfzR2QKA/lTV4EahbsT8+Qifw3r8wq4xc="
 							}
 							multi_step: {
-								hash:       "EH2HT4GU7FT5CVDARHC9RPA8CVK0HF6O1ME2DJTMNEP9VK7R19NG===="
+								hash:       "IELM3SPDKG0GSTE7SEJ3JN904RVOK55KEN7DD89NMSMUPC1MD9IG===="
 								scriptHash: "3JGJ64P6MSC240N5H8I6292IIP4UDA8JFRLT7MFJ42GRD3EP0NN0===="
 								steps: [{
 									doc:      ""

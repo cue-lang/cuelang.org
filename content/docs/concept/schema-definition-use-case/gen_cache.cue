@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"api-cue": "7t/wGW4hL0L7LHkvBoz61aq9OBm8r6B8VIgo/BDHx+c="
-								"api-go":  "p4k478qpL0QeONWuTCn/lfrnzEVBpF36TzLYhgzowCc="
+								"api-cue": "pG4LK34F5T3jHuknjUy3wIsPlu+kMngyxfELmmojrRM="
+								"api-go":  "YBoYiTub+SyJUoy8GaFiPmifFdbu6dxWn5AN8wRe6DE="
 							}
 							code: {
-								"openapi-comparison": "SGuVOH2lFrWLVIrMHaPtJjH/Wxt8OPR4G3Wv9x1HSRM="
+								"openapi-comparison": "2/L7rPkch4UCK+BNpGs0k6MPfkqFcsmAK2r53FUwqG4="
 							}
 							multi_step: {
-								hash:       "QJIEG3K64K77N0EFK2L98PQGQCNUC4S7G32NMSEBH154LAT8UHOG===="
+								hash:       "L6C7AQ8U9IJ2OGODQ3HNOKLUA0TJEKVPOIQ5UA091Q1EM358P8V0===="
 								scriptHash: "GA59K7QMA2VIBPRUAPUQK95S4SISDK4R0TP1LCEV9AKUR78VFRMG===="
 								steps: [{
 									doc:      ""

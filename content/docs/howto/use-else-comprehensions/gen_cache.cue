@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							code: {
-								"if-else before and after": "nbMEKBjDnLnbzjo/ckAKyt+i9WrxNYP01QGfMieBhbY="
-								"for-fallback":             "mnHGUQXz+Gub0W1VvZb6ice5+PySvePE37EF3thbB1g="
+								"if-else before and after": "vQGNRKcAxim+CaHY3y9IqTiereuT6fqaBw59oKmIpvE="
+								"for-fallback":             "ooRoHlTqmtWpzCPtr94I3dkkkL7lISjC8jtD/GVstDU="
 							}
 							multi_step: {
-								hash:       "19D0RH91GGLQ6PKST9I3JF9DE44HFGKBQ3VKVNR0PDSS9OD6JBNG===="
+								hash:       "5FU14ELKC51VGR4IC0PDL2FV0VQ7QIG6SQ7TISLL7KC1FC31HBB0===="
 								scriptHash: "6QSED1UMQU6F0F95R42V8SCR7I126EM72GJCTQKOKB8VIIBLGP3G===="
 								steps: [{
 									doc:      ""

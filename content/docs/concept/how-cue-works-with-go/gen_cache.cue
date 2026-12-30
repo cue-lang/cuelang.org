@@ -7,16 +7,16 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"cue get go - main cue":      "QBPetSvYOMxE9oSmfglU34QBtlApzh5BmXjqLB/Mb+o="
-								"load cue - cue data":        "A18nJ6o6spaAcPflB9caGMKtNCUwfh7IkNGWUzacfZY="
-								"load cue - main.go":         "slUv6sDr9I9ZFfr/IOC3XOWMmhW3WwV7bqyWPJAgRkI="
-								"load non-cue - main.go":     "nq3X+Z53Giyg0uQ/VOC4FmfnYlHRhaGkvMZbJE+lzyk="
-								"load non-cue - yaml file":   "b4yejly/hmneOEb0G0rPhcrUNl8DYU8jvH2xcOMcCfA="
-								"check go data - cue schema": "nd7FW9jHD2lnqLF6TNePaluNccCoN6mgLSZRoB0ZT5A="
-								"check go data - main.go":    "k5u5TOmSrtDxsI9Br2ZoSnQBTzyglcgjC0KloAErX7s="
+								"cue get go - main cue":      "oTb2xVB9eoRIlfJSkzEck+Pq9pOw3wfcMjGm1wTf1w4="
+								"load cue - cue data":        "wUCbOA00D2p2y5sZUsA+hipirXWMQoB3lcUeK41odcs="
+								"load cue - main.go":         "QYWJx6qyQb7DwHzGuCnRwS1MKOD7wlfSisp7VjqNXuQ="
+								"load non-cue - main.go":     "icVhQZEWSket7BEYz4AF5HDE5g/UdAVor9nzfn3BQHQ="
+								"load non-cue - yaml file":   "GH7ILgHNmva594B6K6Ip809FYKd5LqKR4Ov33xyvmws="
+								"check go data - cue schema": "nifueQdGiU99yQHktwU28ZyzKAPBrT8MMboUlqYMZpI="
+								"check go data - main.go":    "kjmAyGOMpdLG7HwaRrthbGZp0wf+//+zWkACo5BIkOE="
 							}
 							multi_step: {
-								hash:       "KUES2LKVERDFEU6OPFRF24324NFVTRRMJV3FT2NMJ0OTG4T72IOG===="
+								hash:       "ELUBT1R8QLFCCLITG2F2344SSH2EAFK34K95OH0SIHCB21VCAPV0===="
 								scriptHash: "QCMBPTOP3P7OTHLH271I7SHDQT0DMOE4IHMHHG72CS434JH7F4R0===="
 								steps: [{
 									doc:      ""

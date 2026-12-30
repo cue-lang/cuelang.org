@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema-v0.0.1": "eTQxnK5tgwz6MPCpl5Kd9vRwOQg8ec6jkHMX2roz3VQ="
-								"config.cue":    "aoRS2VSGO8M2IdmSm/JFGgOqlrtKF4ARqbdNe+jGp8E="
+								"schema-v0.0.1": "DhLa42njV1snBNxInMLjDYQTV4ttrW7blBcTfFhk7vc="
+								"config.cue":    "1zd7uK6PeySL7X128UwyeTdKEfqkqA2dgmkAgX/p3hU="
 							}
 							multi_step: {
-								hash:       "BFL31TJO0NML2OUS434VN0NG1PNKN9S37DARL5J7LLC4HQ8GG5F0===="
+								hash:       "PQTMNTDFNUCD27BE2GE541GEAJAV90CC5D2GSVRTI0DRE2OHCAQ0===="
 								scriptHash: "JHP3LU89JJU18OTK4RDNQ1EAJVDUO2E7GM3JNCB653S5V0GOT6NG===="
 								steps: [{
 									doc:      "# Git config."

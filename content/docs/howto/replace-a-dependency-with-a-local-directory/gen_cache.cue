@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"create hello module":            "oqbYnk7yNTfcMatHIhx1b/v6R+7hYuS+k1aktGi5FU4="
-								"create local greeting checkout": "30gsEYdH4gbV4KKWva68WaOlNpakMBbaZdXXoYq/KHc="
+								"create hello module":            "XUm/GK/ZrloaHEZ539SK1hqYoo6zu46e/tQ8Do/RPLU="
+								"create local greeting checkout": "IiS58iVdhbqH/joopiziDIYuDJBn+cefVx7ujqZGbFc="
 							}
 							multi_step: {
-								hash:       "ER9TSQHDQO3PFMOK1OMQEDD6K7VT3ANB7HBVGPKI2HIP539RHEG0===="
+								hash:       "A5PSMKEOIFU0991UQJHUGR3J92AVM73EVR6JNSNS6G4CQGJIV56G===="
 								scriptHash: "CVC494O8AA2L13V32DG3ND957I2BJG6V1ACGHD6G7RQFHHNSL2CG===="
 								steps: [{
 									doc:      ""

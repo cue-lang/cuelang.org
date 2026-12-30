@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								json: "Pujw65B44b8BauAoVFMQ12ss4qix2vdBFsfYh646BHM="
-								yaml: "xW6l62iaBolKQoa/IOk5CXdU8RijmsJ8QMIkqtYZQYY="
+								json: "ctUfjIaPo+MsQImPiccaLLyPoX6r57nIs5MzRNNUaWc="
+								yaml: "7To08gontMJD2knk5trej2KbqoTfnxP8fFfjKxCJyUM="
 							}
 							multi_step: {
-								hash:       "00ID3FUQG8G9TAKGQGA6IPSVUU62MTA37GNJK9SP92OALDDVETN0===="
+								hash:       "ORS8JLMMNTLH5TGVDTR3ONE3635F4UM5JJ7P2PO942L1RH41B6FG===="
 								scriptHash: "NBDCPULNRD3R08PD54O4HRS8CFC39I0KHVEB4PRGRRQAUR3M26JG===="
 								steps: [{
 									doc:      ""

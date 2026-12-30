@@ -8,7 +8,7 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "7DMGKP85D9F6EJ9F1OPP3ASIECF9OF9225ILA11T0F4AI5AM8B80===="
+									hash:       "362IIM7MVDS0MHP233S8F5CR1TK29A8JCKH44FETUBCSSUVJ01E0===="
 									scriptHash: "5AGS0RG3IDQFHPV1HJILRQUIBJTIVJ4D7BQQK9NV8NRL2T7PHD0G===="
 									steps: [{
 										doc:      ""

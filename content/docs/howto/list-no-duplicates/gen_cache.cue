@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							code: {
-								strings:           "i2O3GR78/x+V09JzfJawcdBPG0bX0ZUN0uwYyZpxutM="
-								ints:              "xJdhklvTqcasBxSM1m/0b7mAPX+kqweXUvGxxdflXMc="
-								"struct from map": "7gUXQhy7+Zg6iRp5UW7oym8jbOvWVE7RXT4xdqgvkk0="
-								"auxiliary field": "QOL32qnv37HyvZRm9IVa+usE9JnT4fBOdRx2LWLz2sA="
-								"multiple keys":   "WkTBpvzohjcvY+c6wrG5n5T+Uh2JlVKRS3jT8++e73Q="
+								strings:           "3q1OUg4eWYZuhS9cjXs/9dNeXL2dClmQSpcBJ7rsEWU="
+								ints:              "FjZ4A0xGuSQJrI8wDm8G3PBD3OazUrhNQdDcMdgBLjw="
+								"struct from map": "fGh9vOU3LIxal6E795JFHaFGcMQys0cXMilWpPdTEIo="
+								"auxiliary field": "rrWTT37AQB/VhMoAyqHYz/wLrQcrflQN1C61gCjrLrA="
+								"multiple keys":   "zA7yDBy00QPwfobu/fmF1DDShRIpUIiY8Or3oQelM1k="
 							}
 						}
 					}

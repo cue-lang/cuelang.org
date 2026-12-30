@@ -7,7 +7,7 @@ package site
 					page: {
 						cache: {
 							code: {
-								example: "RGXnnGMrJlqENc00IVhxbTlVVFzW/t2DZyOmujMcC40="
+								example: "qmm/QCXIgmi0L6DXG4dZPjbhN9nACaX0iNFMR3FkyNw="
 							}
 						}
 					}

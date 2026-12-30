@@ -7,9 +7,9 @@ package site
 					page: {
 						cache: {
 							code: {
-								"proto-1": "qQUXc2tndSIIccjOp1ZTy9xlIFM9PMbA6RvDdW+tBKA="
-								go:        "7RKn64yxBY3hge3Y968V6G1Q5LmyoArSUXRxbqg6Wqw="
-								"proto-2": "3lbvqyz9/hWTbnZZQINv77zpx0huwd6joroo9uD9f7I="
+								"proto-1": "MGjnFn6ow5MOnBliJRUCy9ns3444BVgUMMXnBpbkYtk="
+								go:        "WdmOtK8pDUfdvrZ/6ieCsFZZZLM89PzA4QK8YQ/eTz8="
+								"proto-2": "oao1SD2Svlaf9cOc/I+NWzu9TZJkP0QsZipeqy1P0VU="
 							}
 						}
 					}
