@@ -20,9 +20,9 @@
                             <a class="nav__link"
                                href="{{ with .Page }}{{ .RelPermalink }}{{ else }}{{ .URL | relLangURL }}{{ end }}"
                                {{- if ne $url.Host $baseUrl.Host }} target="_blank"{{ end }}>
-                                {{- with .Pre }}{{ partial "icon.html" (dict "icon" .) }}{{ end -}}
+                                {{- with .Pre }}{{ partial "icon.html" (dict "class" "nav__icon" "icon" .) }}{{ end -}}
                                 <span class="nav__text">{{ .Name }}</span>
-                                {{- with .Post }}{{ partial "icon.html" (dict "icon" .) }}{{ end -}}
+                                {{- with .Post }}{{ partial "icon.html" (dict "class" "nav__icon" "icon" .) }}{{ end -}}
                             </a>
                         </li>
                     {{ end }}

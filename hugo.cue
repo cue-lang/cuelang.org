@@ -285,6 +285,7 @@ site: menus: en: {
 			identifier: "play"
 			name:       "Play"
 			url:        "https://cue.dev/play/"
+			post:       "external-link"
 			weight:     101
 		},
 		{
