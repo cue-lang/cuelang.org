@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema-v0.0.1":            "eTQxnK5tgwz6MPCpl5Kd9vRwOQg8ec6jkHMX2roz3VQ="
-								"config.cue":               "3s/QFFSbjYgFG1c7K+btkm/4Ynfbs2OsFnMv4t3ATQU="
-								"second-module-to-publish": "ZPrpIhhB+XFI5PVO/QWre3UXpkxEalH+TlnONS13Ny0="
-								"update-frostyapp":         "3ulxSeCI7HtObHQ0EAJsz1PyGrS15prH3WwPapauMFY="
-								"schema-v0.1.0":            "R6IbxSHjaR18Hn+qQEwBFlJawUVJbtFUOtyLb6U6j0E="
+								"schema-v0.0.1":            "DhLa42njV1snBNxInMLjDYQTV4ttrW7blBcTfFhk7vc="
+								"config.cue":               "8UfG4xPB8IzouoAxuwP7MLMxSgXSAd1xbSnwnm9SzBY="
+								"second-module-to-publish": "K0aFl5DuAs3bR+u7AFDCjVjcGAnBeuyYc17HGOFeklY="
+								"update-frostyapp":         "HGDydenurFnippa8JfBYB979h2cEDXH3jb+AW7LAInk="
+								"schema-v0.1.0":            "cLqHJ+tAT1zO3WfmQxoSgFv0qIfMSiLjbfxm4AKdom0="
 							}
 							multi_step: {
-								hash:       "AON16GEIQHUFRQO6DLTQPIIHPI0GP9FV2BUV28E9F256QECQO3U0===="
+								hash:       "V4HQASFOVFSS7BJUMEPJ0TJUNPEFK7MKJR6BV0M4S892LMNUS620===="
 								scriptHash: "MHNUU8GT0EEGLQCV7OVKG62H1EG7POGJ8ANFSN43U1OTV4QH2F3G===="
 								steps: [{
 									doc:      ""

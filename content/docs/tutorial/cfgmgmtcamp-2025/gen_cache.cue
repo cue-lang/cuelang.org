@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"docker-compose.yml broken":          "B7/H5x+fNyXJY/bxZpfw5F7RCF2GjCrqSIVCwy1NYmU="
-								schema:                               "/1IWjyjnkceYQlz6U8y720q6i9FrgAGv9MxtVPUihnE="
-								"docker-compose.yaml fixed":          "DPcHmZFWLwTer6Z+CaTIPPgG1NXePkwn00bblgYBIdM="
-								"moreschema.cue":                     "IV6o6KjsdO8x1A9asL6JZ36Sou483jvTsbgRf8EOpDg="
-								"docker-compose.yaml really fixed":   "dlQyHL5QH1TJiHN9N3GbPvsQ6zIxUnfvSsFxm6Vc04Y="
-								"link splotpolicy and splotservice1": "K8ZVg9RbbJXVTIpX+AEScT+rZbZ4Ssib6y0EkR3ax1U="
+								"docker-compose.yml broken":          "I//l8IdHHr53NGvpNT6k5gShw8FTzHTDMJA2qgo84/Q="
+								schema:                               "hwew3seYHppGUFaahVQOEtvqLUvnbzS7fZgv9Ee7APg="
+								"docker-compose.yaml fixed":          "6zYPZYQxbTvQLay2M6tKbwPt1iIDfns3SCkg/I5oC/0="
+								"moreschema.cue":                     "fX0gNtSEkvOftatVeESyl4z/Q3WXFe4Ttq2eWEGIf1M="
+								"docker-compose.yaml really fixed":   "EsZsJJ3ytSC4S4WPlL9kF7p+5jlcCjraJLddCBY0PtM="
+								"link splotpolicy and splotservice1": "wX9tAGyW4+TbJ2fifoapm3xrZJX7I+tMad4I6zUOzak="
 							}
 							multi_step: {
-								hash:       "44LR6IF2U5DB62PNJ4IBAHDP7M33MSEAU62EI7PCCL8F0MGJTT1G===="
+								hash:       "E4VJ57TQU3AT6QV7V6VP10M1ACG0Q048GE3RKRN96F23J6CQNPC0===="
 								scriptHash: "D400CN0SES1U7PK9SLC4NJT5DJ9RNFL9M51DT6ONBCC5N2KGFOP0===="
 								steps: [{
 									doc:      ""

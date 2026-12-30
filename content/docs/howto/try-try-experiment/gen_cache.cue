@@ -7,12 +7,12 @@ package site
 					page: {
 						cache: {
 							code: {
-								"if-else before and after": "o9BVy8VZfr7yWB/ff4v2O9j5zJklYPg9zT9P7xV1pKE="
-								"try-bind":                 "/lzzYm44MKkQwnY/BcmdeQvhHYsR7kWwOzKDVeSxOjo="
-								"try-else":                 "UzzvyK+hiGby6hQXQKAgWXIQoD/b1+SsaZEpTA8xKHk="
+								"if-else before and after": "JQXpOqg79w/CZ/HHSTQ4cPiFKL2RPtebyeIdoyXdbg0="
+								"try-bind":                 "DrPA34kVi7dM00i/tX+78UQcMCPZNBvyGCBc0xmnigg="
+								"try-else":                 "bJdqeQVpKQcjFIbWOKD+LmS/CcJmUyH731IxXe4sWu4="
 							}
 							multi_step: {
-								hash:       "19D0RH91GGLQ6PKST9I3JF9DE44HFGKBQ3VKVNR0PDSS9OD6JBNG===="
+								hash:       "5FU14ELKC51VGR4IC0PDL2FV0VQ7QIG6SQ7TISLL7KC1FC31HBB0===="
 								scriptHash: "6QSED1UMQU6F0F95R42V8SCR7I126EM72GJCTQKOKB8VIIBLGP3G===="
 								steps: [{
 									doc:      ""

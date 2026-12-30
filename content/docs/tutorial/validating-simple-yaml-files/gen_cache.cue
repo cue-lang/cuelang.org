@@ -7,13 +7,13 @@ package site
 					page: {
 						cache: {
 							upload: {
-								yamlBroken: "W5GkZlGkDOak5YPt4M4E53oomyhgGj631M8Do1/bDo8="
-								"pets.cue": "Y6GdGgWIELXxsLEDuKD9BsHhiZ4ZFf6BmmBKmzyZmXA="
-								yamlFixed:  "CC/93V02fXOGjbmX4ETEQLyrhkae8AjJqtobdpYDA0c="
-								yaml2:      "Ny1fGTBwbHB/6BJd37zGfHKvHDr2qzJSfKlynD3SmjU="
+								yamlBroken: "c7/6E3KsHqqOpLBJa+ljUy2QU7RnHNVjXDU133gWfJI="
+								"pets.cue": "oc7boLVqetFWjhHqLWvdwhzjSyPBmGs4RZGbDy2Wf1A="
+								yamlFixed:  "ffoBxAtFHAILTwUQ6MFq72W7NglRUidAe1qScbhuInc="
+								yaml2:      "YBhvMdpekOqrS/V0duvGP6qMl8LHePcAOgp84NON6zs="
 							}
 							multi_step: {
-								hash:       "TFGMPHHCB07E3QK2LUS1C1HIL7O1HNM6T129AKKC65LUQDDQVTT0===="
+								hash:       "05NJNSNPQKTUUHF9HMC60LFH6QO8M8GGV61UA83NH2GQE3FLLQSG===="
 								scriptHash: "1E9PKU732954L3NDO39VSV45AFEOJLKHIDRR2D3QBEIE988955M0===="
 								steps: [{
 									doc:      ""

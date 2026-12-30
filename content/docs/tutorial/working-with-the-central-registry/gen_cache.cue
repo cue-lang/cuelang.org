@@ -7,10 +7,10 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"initial config.cue": "8USkjqJv3mSfK0M3dtvbSjARyBUw5SXRC+hvY0hPejY="
+								"initial config.cue": "69+OdyVi7JZqz0RwA7hiTYOdfl/drtF7pj2ntLJXunI="
 							}
 							multi_step: {
-								hash:       "BAJROENUJ9VULL749ATOFLMLBUUA8OK8PSPVRFG5IHEJJD8D7470===="
+								hash:       "0PKB07FD9MMKCFGMUVDEIOIE5S858R8DE863DT6A8LPJ3RCK6QLG===="
 								scriptHash: "GJ54NFDKNIU9S4SES5TA4K59P6HGVANA0UVCIEM5TFOR2ORO15RG===="
 								steps: [{
 									doc:      ""

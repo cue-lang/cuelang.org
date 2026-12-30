@@ -7,18 +7,18 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema.json":         "Ji9jpJ0eV3rcee/EDXciSuq6J37IxmqHlqdgvbCJ/p4="
-								"schema.cue":          "TMbI1++Nnlkf5ernIhMm4giCMWcQOxmBwJfAWfNOIYM="
-								good:                  "80cknNEXUWiaVSmxTxE3pJfksC8YNfdO317uy8onL4s="
-								bad:                   "pPjVRN4b8B+hQGd82co6hZBzRBhH4E8bXrgLvTLfbHI="
-								"main go program":     "9uof5LzAZev9mnURVBbpYNzOFjTEGmHn8lj0w6g1smc="
-								"generate schema.cue": "/y7vVsFTRwNOQ2Yt5efgtpEG3EI12B0/2r32PxsdVIw="
-								"open.cue":            "RfrVMlN2EdJrFrwq+lT6PSvsYKFlf1yXXBIZClz4Xig="
-								"defs.cue":            "9nog5JJyo8i6s4w+eSFNqK9Ngs0TXa3aw3YIpg6B++I="
-								"gen main.go":         "j8p3jpTlcsSxcITHREXYYkzOXJsfj5FJ1oB9is+mrbI="
+								"schema.json":         "gRgKQuQ01p09ttbweEM1u8D+yuom7r5BAq2gHy5egB0="
+								"schema.cue":          "HOvK0PrNGS+5V/CEmMbbuDJPIgIm/ZlWrhnFHb083Cc="
+								good:                  "uBZIFF9fVs2aE51IaTtGkLJtYZY7FHNB18nKOngYLak="
+								bad:                   "7xqRcdN5XQqBChmGYMA+NGoBxizQM0Kjk4h7zBvj+oY="
+								"main go program":     "0BYkQcTvaEFzeGvf+sMYh3Rv9HnZYVYAPB4JajepHw4="
+								"generate schema.cue": "TqOrXaf02sN3qRUM5W9GF6F5Zdz6HtGkO9o9OW4KExw="
+								"open.cue":            "OHa2O7sPs7VRMu6ENiOjbaoiEvLMExSyrx/Il2aM9aQ="
+								"defs.cue":            "VbJByPA5UzomXob5FT7jXB1v8W3yDo9aM09Ipt+fH3Q="
+								"gen main.go":         "78LxUIJ4ehveZmub6eOZNfiVdqF5p2ne7Ot4No34gU4="
 							}
 							multi_step: {
-								hash:       "SFMTEL0I7U4LK6QSIT5BI25FN6N2GSLT40R2SITBPQ0NAKVUVFVG===="
+								hash:       "MI9478TQSVNPVQ9AM0RMRJSKTB1PLOVL52CF56HK95O1TBN8MQ5G===="
 								scriptHash: "0PTHB4U1JU8EUTIUOUBDMRBDEJ5ABVNPNFTO40LSQ325RUONMJ90===="
 								steps: [{
 									doc:      ""

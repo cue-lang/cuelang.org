@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								upload: {
-									"main.go":                 "Xoc8sz7pRY1QEOsGX1LvgpV6TxvRA5GkCPXuZdqbH/s="
-									"HIDDEN: required output": "G744ItT4XU+YurKiTNauJLZ1kNRsKuIbZHD8VFBr9kQ="
+									"main.go":                 "YuW4whZ9gJMG42wuMrBOv1c3pm9TcBxKQzfMrZTRwRw="
+									"HIDDEN: required output": "3QuAP2ppoJ1/XVkSx8UZK/ZUtPmhQCyga53tIgXjM+g="
 								}
 								multi_step: {
-									hash:       "GUOJINOIM0697EL758VUB712ARVVOPKKI9P15RDI1KHJA3A198V0===="
+									hash:       "DQ867E1FELI01S4R38LE88MCPC5EPB2250K2IIVDVKATUSPHPIP0===="
 									scriptHash: "R3592TOIRF8E83T86OPE9JL2LO00QI4FB0FQN7VAHQG7A25EKNIG===="
 									steps: [{
 										doc:      ""

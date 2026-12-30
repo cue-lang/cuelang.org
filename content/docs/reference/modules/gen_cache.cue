@@ -7,9 +7,9 @@ package site
 					page: {
 						cache: {
 							code: {
-								"module.cue schema":        "7+SLlAqw1CQphvmfgQo89NHAXceEWEXlg7SUhfPusGA="
-								"module.cue example":       "bIagnEgd6TdSAF+mbyIgzkVv5YOUkWJFUTObJmbcZTU="
-								"local-module.cue example": "iUn7C3JWxNUPNxPzlfnkGdWMGaLt8aAKAYQkXPedDIQ="
+								"module.cue schema":        "u4kBB2h3v/o9aPdMOuVYzpTyEr8VBRyjeK1SvGAdQjw="
+								"module.cue example":       "mSHzV+7MeHevv6mWC+Wln1TYZMKiKnUNm9dDf1TIh4k="
+								"local-module.cue example": "H2GhXYQb4eahFGe3lmk6NKDQguyH42H5uJU4b+rgOCI="
 							}
 						}
 					}

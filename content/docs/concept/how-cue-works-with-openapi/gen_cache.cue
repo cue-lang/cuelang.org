@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema.cue":           "MEjfpnNKPMVwtgGxA1wNeoH/R6vBdHdoQ2QauaaAlfI="
-								"api.pet.yaml":         "UbvZag+8ZthnzC2OIG22YSdy2e2n0zYIQ8s796w0ZDg="
-								"api.pet.cue":          "op5fl6RR+QMocgxSn1SQbt7993+s7lg7bCTQqF/TFng="
-								"jonathan.yml":         "/MEBK6hJB83p+r1Hn02zVkkA8MceaVZWXrrJ9F72eYc="
-								"go emit openapi main": "7OM1J101n0VRNQkgeGx/pnmj3MnKbTtkEMGIGAjG5nk="
+								"schema.cue":           "vCbJJrTmpoHGNob1KgPAG3Go8syncIf/BweE0YO6vKM="
+								"api.pet.yaml":         "g0kkrF4cbhKIM8FWdLJdk9ppYIt8M7jzbHo+tHmqq/M="
+								"api.pet.cue":          "2dYAGsHsSOU+FhvNQsA+MBF+dCgoEeTw8WQlm/cvO6Y="
+								"jonathan.yml":         "dfJ2lHCX2tVi1jhqgzUSiQej1JGiTsn1x5RFzFDht+U="
+								"go emit openapi main": "EET2s08SDygq6mR+R0Gdn0YLxskzEjuPmLWVG8AiTbc="
 							}
 							multi_step: {
-								hash:       "59EV4BFRLAU6OBASTDO20OOVPRUDKK0I76M2OBNU5HTAHIU2NDE0===="
+								hash:       "JRKBKFCOGM3SI0OBCKG99B71CTUTU9F917KRE4JHETK43K6JO5F0===="
 								scriptHash: "MAUECK46Q5697635LIO5TU655MA7DJAN8MIS9NNEOVGUN31KVLFG===="
 								steps: [{
 									doc:      ""

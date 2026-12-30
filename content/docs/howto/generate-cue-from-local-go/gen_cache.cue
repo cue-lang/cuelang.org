@@ -7,12 +7,12 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"main.go":       "TwSK3I2zefIuRofuWTuXexOk0dkoazYRLh5oISXFf5g="
-								"config.json":   "eCxKbVfuWSEVr0BaUU5t/VrfOTcwFcMiNh5SU2AoDF0="
-								"generated cue": "oJIOBBkrPQR7wbTZWeO4XCjzWxKGYdmjsqHUkThXgWw="
+								"main.go":       "zVMoxC3reGgRSLOKLH3WLaPA5FHSQIt8D3NORT3pSFw="
+								"config.json":   "VOpMmhJXTi67ZVr9eIaEGK3BzFP2KN9RV/fT0hSgHIo="
+								"generated cue": "+f/PVLLSxR42ZSChoBFkcphFku+ra9QRgqvOiwuseEc="
 							}
 							multi_step: {
-								hash:       "06AK0899RACGOIIFVEL9RH613IPN8BVR6PETLQEL9UN8URG4IIM0===="
+								hash:       "IDA6QHAVCLVOBGISH05T8LJN2UQ4J9HO4U3PPE8R6MHNHEKM6C80===="
 								scriptHash: "0RQ8RVSNQUNNNMA2NE0MC219CD0QGKAAQ601JTFASE94NQCDRNJG===="
 								steps: [{
 									doc:      ""

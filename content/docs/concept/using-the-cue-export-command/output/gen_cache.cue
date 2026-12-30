@@ -8,22 +8,22 @@ package site
 						page: {
 							cache: {
 								code: {
-									"default output":             "iDIg5B/cGz6kv+czCCJosZ0cx9jXNOr+ALyglx58HOk="
-									"stdout yaml":                "WyZXHLCgiHph/ngfto0q+Oq/uJEd/AolRXHTLhauLMY="
-									"yaml:-":                     "a1ylpEPQ70mqGygv6pvnPJY0RoG5e3Sc2d4UJHR2Kvk="
-									"--out cue":                  "XjNtG9uafHsZwRtvgsnQzCQK1Es7OCmetouOY8mPQLs="
-									"--out cue no hidden fields": "Ndp95R/ovqujba0lBloAtLfbMunOuEWxDp0ysQavRpY="
-									"--out cue --package foo":    "RdTkmN6O3HGXRGE7UefWayjTi7fYUBUEaDz4ThtGOvw="
-									"--escape":                   "TGE+B9uy61e5C5Xn6jDxhZ1PF0taRY+jKvwRJywm0os="
+									"default output":             "cbVmPpZCfNx+DslWTQq3loVXu0jk0o2UkIdajXUV7Vc="
+									"stdout yaml":                "PkCgR2K/GpkFQi4MgY62L+JG6TLO2BNoPi4RyvvIenQ="
+									"yaml:-":                     "8EykkekEKaA+HsdKTsMbldAabgr/NSDGRU+muMJV2Vw="
+									"--out cue":                  "316XrbDPNP6yU0kJSL2KlR90TLdkOZ4sXvhrWFY+Coc="
+									"--out cue no hidden fields": "0xFzBIQafaVFdGNgsusJeX6xOs8zpOhC+P/T6u1r7fQ="
+									"--out cue --package foo":    "zUX4ZoLWwSWpRxXp1KXH4iNjxpZtFipPxgjwfHbCq0s="
+									"--escape":                   "15II3OmrDEFtEAQrT62AFPg6HcWv1qktCeC5XWRZjmI="
 								}
 								upload: {
-									"--outfile data.yml":            "YxgDvJkvVbeXxAjgAOSM909jK2/HMpVrOhacmDxWj3g="
-									"--outfile data.txt":            "lDsDTOTAL4x3wOE/HLRg0x4Wv50nmXxJw/W3dLKiFdM="
-									"--outfile datafile --out json": "lIVvPU3MzQ8Os382BdXDQzhwiMdjARRF8459JS7GpGI="
-									"--outfile json:datafile":       "JNOp5QekWS/H5qpzqC9zGxRMtuTIhrC2+SE+6SkscJY="
+									"--outfile data.yml":            "1LKUyfDrkTMckwN0D27tgfN93WHOzQR08kH/Pqd+4fk="
+									"--outfile data.txt":            "ytU5tk0BPIqDB0tqBYAd5aTngjVpD7ExQgKpAaZo6sQ="
+									"--outfile datafile --out json": "4SptGdM6K4kqQkyXfX56xhU0vfZ9Tg6kjsmB/TyJTMg="
+									"--outfile json:datafile":       "A53jFbG66xifrT5rM8AWXhQ9Kg7DcIFVqqZQI/AfRhQ="
 								}
 								multi_step: {
-									hash:       "G32UVPS1RNFBT0A54KISSA85K61G8H32A1ECA4HVAFJQEP2JE1N0===="
+									hash:       "MR4HKHA0D9LJHQQCBTQ1RAK0DOMAA8UQ72Q8LLOU3HHF6C6C2G40===="
 									scriptHash: "TVTCOHK1K6IF54PI4CB62FSIBJMCMB1BAOO6SNBVQ897AIDDN7UG===="
 									steps: [{
 										doc:      ""

@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"json schema":        "DQq0G+1rScTvEM2D8R80NDx01p6j/3NnPfWk3xsS1Sg="
-								"schema.cue":         "OVImWKdrYzerr0Ax1KYFb5w/7s0ESD/8ZoEf1za+GUw="
-								"split_pea.yml":      "QG0vLkrNJaNJd39ypeh8zEMlEMo0hKgEP2A1kTFXI0w="
-								"pomodoro.yml":       "VHAapZdhYgfufp9dEPrmdTwTVNa/3IwaAi+9bPuIsNc="
-								"pomodoro.yml fixed": "MAt9EvafuOY9kJBdmlCUHYAHPpj3wE8tvoJ07tZPdUg="
+								"json schema":        "K5aTTtRMMR5fZSh0wQ1hyyeIXrk74ejWVeQKa2qaSfc="
+								"schema.cue":         "j3N/6wA1K3L9TGtkwhmBBHaV9ge9mPCvMw/JHxgSZW8="
+								"split_pea.yml":      "MKRTr97AsFTVMe6Fys196bt5/+BetH+J8Jlm55Jz4xg="
+								"pomodoro.yml":       "yqa5C4qweHfmrBX7Rz8cZdp/p3aO75qMTpvcj344GHU="
+								"pomodoro.yml fixed": "gvWiLiIRtRykKqL8O1Mu+5a2izBGy/C0MxjMgxQ5QIQ="
 							}
 							multi_step: {
-								hash:       "ITIMTP659QSG0EF9E11LR7K8CS3A4A7VQLQDD9H3V21DFJ8R1LIG===="
+								hash:       "5K2HDH5DB0DU1I9U8F20V9VUAI2LFBMI15LD7LRUA4SLBLT8PU2G===="
 								scriptHash: "G1P78LAGG4P0LTVP123AUGTEBMR9LFCQE6P9P3HR8DBT7BUG71SG===="
 								steps: [{
 									doc:      "#ellipsis 1"
