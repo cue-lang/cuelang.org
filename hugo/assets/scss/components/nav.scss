@@ -109,6 +109,21 @@
         #{ $self }__text {
             line-height: 28px;
         }
+
+        #{ $self }__icon {
+            display: inline-block;
+            height: 18px;
+            vertical-align: -3px;
+            width: 18px;
+
+            &:first-child {
+                margin-right: 0.2em;
+            }
+
+            &:last-child {
+                margin-left: 0.2em;
+            }
+        }
     }
 
     &--footer,
