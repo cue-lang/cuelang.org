@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"create hello module":            "XUm/GK/ZrloaHEZ539SK1hqYoo6zu46e/tQ8Do/RPLU="
-								"create local greeting checkout": "IiS58iVdhbqH/joopiziDIYuDJBn+cefVx7ujqZGbFc="
+								"create hello module":            "8+j324hWcyg8WSlgIrpLXUB2yzcq6jkyyz3/u/2KzgY="
+								"create local greeting checkout": "rrN1gm4F0VyXBxE3cYuLzzNbrjuKKNRjwsKHNZ1NdeY="
 							}
 							multi_step: {
-								hash:       "A5PSMKEOIFU0991UQJHUGR3J92AVM73EVR6JNSNS6G4CQGJIV56G===="
-								scriptHash: "CVC494O8AA2L13V32DG3ND957I2BJG6V1ACGHD6G7RQFHHNSL2CG===="
+								hash:       "DROEL2QRSHS82JK3S85UP28IQP8GTL7R2KJB9FPD9IMJJNV3MT1G===="
+								scriptHash: "IQOE92EFG7T7DRKUQK8L4AHP6BEOO3NA5298ENPI6QTFHQ6877U0===="
 								steps: [{
 									doc:      ""
-									cmd:      "export PATH=/cues/v0.17.0:$PATH"
+									cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 									exitCode: 0
 									output:   ""
 								}, {
@@ -28,11 +28,7 @@ package site
 									cmd:      "cat cue.mod/local-module.cue"
 									exitCode: 0
 									output: """
-											deps: {
-											\t"example.com/greeting@v0": {
-											\t\treplaceWith: "./greeting"
-											\t}
-											}
+											deps: "example.com/greeting@v0": replaceWith: "./greeting"
 
 											"""
 								}, {
@@ -41,9 +37,7 @@ package site
 									exitCode: 0
 									output: """
 											module: "app.example/hello@v0"
-											language: {
-											\tversion: "v0.17.0"
-											}
+											language: version: "v0.17.0"
 											deps: {
 											\t"example.com/greeting@v0": {
 											\t\tv: "v0.1.0"

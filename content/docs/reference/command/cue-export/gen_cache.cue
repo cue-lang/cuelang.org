@@ -8,7 +8,7 @@ package site
 						page: {
 							cache: {
 								code: {
-									"cue export": "6lFErZXt7mbypMIrjFeuttJWKCxloPLY3FuWs+h0Bcw="
+									"cue export": "za6T+LeJjjTuZIgvQLqOuG6K3UFq2fAoarOEuEdwFGw="
 								}
 							}
 						}

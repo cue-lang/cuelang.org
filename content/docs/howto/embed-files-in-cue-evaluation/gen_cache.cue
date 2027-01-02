@@ -7,10 +7,10 @@ package site
 					page: {
 						cache: {
 							upload: {
-								files: "PMQ595Or+DutLrIgoP9Wl3DD4p735aDyzdkHR9JXXyU="
+								files: "RPnGICEx5s1HE0glSMvy4FOWb4cEQFIXDvv9bbssZss="
 							}
 							multi_step: {
-								hash:       "KUQG2S6MEQ5FRTB15A6MGV0H0JE6P2SHINLIVLD1IKT51ICIU620===="
+								hash:       "LFDF18SAJT6JAL4VQO9IFUTEOLB2NCJ9F95CEFT9T9VBA8C0DPK0===="
 								scriptHash: "46C19A4QR7I96R3DF7DEPHBOKVCKDJ2IGM7TQ4OHU0TVBFTRHKO0===="
 								steps: [{
 									doc:      ""

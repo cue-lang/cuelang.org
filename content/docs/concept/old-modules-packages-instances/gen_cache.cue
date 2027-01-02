@@ -7,17 +7,17 @@ package site
 					page: {
 						cache: {
 							code: {
-								"cmd-cue-mod-init":                   "SfHDs7M2j8uE553EvoWMsr1GAOhxB4bD2AhNf2bEfsU="
-								"cue-module-directory":               "FSbJnM9zWJq2XyZqHbZsV3ucsM9/KzQ/J5gFNfx16iU="
-								"cmd-cue-eval-directory":             "ob6e9A8V6fZmpTNoseH2qBJpvDS/zxlHWkrH0FMPUVY="
-								"cmd-cue-eval-directory-and-package": "KGmXbBDD8tSrQF7dOoKhuahdvl+iQOWJBXtoxhgyFFM="
-								"import-path-explicit-package-name":  "6jd/BSdXjDGHm7RQPyDUenwxjy+SYM28iTlnEDoO9L4="
-								"import-path-implicit-package-name":  "JeQZrwvzovxGZjeEEcaOM9EWfrTRzoro1QPrvgXpHm0="
-								"general-module-import-path":         "PwPuijURJg2ixnWPc8KUEnQnIUgJE0iGW3/QR8a4P8Q="
-								"example-module-import-path":         "vCXEeyeWWSD4GEWxnMPcM685d/Kpk6SE2X4iN5e36fc="
-								"module-root-directory-contents":     "YRoi9EWO1/sb+DW4OfYQut1PSJZF6DxioH596wHQeYc="
-								"cue-import-example":                 "IKvM6FACCcvVnTcYcbCevhSG9rOUSJeK2lN/4MEN/8E="
-								"regexp-import-example":              "y2otVw083LevMOeH91jpB9RhTzIjPxB7wI5LXLiflUc="
+								"cmd-cue-mod-init":                   "7acgpkqDbaRmGiLFMVgET5ZN7jeI6kSB7bpzy8TxsMw="
+								"cue-module-directory":               "OBDosInI3FBllsHxVMYNjqIx/wSn6Zwc0Rq2HusqMtM="
+								"cmd-cue-eval-directory":             "plpgJuMk7J4UZhdPimMFXXvHesJahH/0SSFn842ZwvI="
+								"cmd-cue-eval-directory-and-package": "wivyQ/zoBQ/v9wIM139Zjzw77LzBwR2uDTDE3QykfIM="
+								"import-path-explicit-package-name":  "bcFFYHAYM/bXE3WyLQBtfcE/Jx6TUluB2iMQ06tiO0w="
+								"import-path-implicit-package-name":  "DZ/+z1zp6lbwZ9TRkFNXVxfq3R11xTbLxT2s4cD1mXE="
+								"general-module-import-path":         "MDrmmWrqh0ia6UFoOG5pLptuYZcnow0qvU5mRi/8TW4="
+								"example-module-import-path":         "NenuKPfaI4vl8SIk2/w8sRIL8yrEXaO/Nis+8CPus5o="
+								"module-root-directory-contents":     "Xrwh9CrVs5RKXBgElngyE6MhewKB2ZOxZSp5Jzq/Ks0="
+								"cue-import-example":                 "nXAY9oEkWGW0lMW/QPaPS12s3P26sAt48sF+PUJql0U="
+								"regexp-import-example":              "Ny+DSCWSyfYCcaW91eLZrdTl4d1M9/8pUgqbE6Ctph4="
 							}
 						}
 					}

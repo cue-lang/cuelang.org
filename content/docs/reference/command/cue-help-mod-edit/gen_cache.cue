@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "NRD1SKB0O19CQMHBTJ3485GEREV7AAKLHT20KDE94AEEFTADTLT0===="
-									scriptHash: "CIIIK09RG1M0TI798VOGHGT6JTQR39PBB4A8T92DFFT4V8PQBPVG===="
+									hash:       "NIKJTNH8S499UHEK957S4FSKKMDAO3KKTKN2U5DEQ34S9ABOLEN0===="
+									scriptHash: "0DI8PDPR5BMDIJJT1DR1BD2NAOTF9ICTIM391NO58N3P7C930M1G===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -41,27 +41,32 @@ package site
 												cue.mod/local-module.cue rather than cue.mod/module.cue.
 
 												The --module flag changes the module's path (the module.cue file's module field).
-												The --source flag changes the module's declared source.
-												The --drop-source flag removes the source field.
+												The --source flag sets the module's source, which determines the files that
+												'cue mod publish' includes in the module:
+
+												\tself  all files in the module directory
+												\tgit   only the files in the module directory tracked by git
+
+												The --drop-source flag removes the source field. For details on sources, see
+												https://cuelang.org/docs/reference/modules/#determining-zip-file-contents
 
 												Usage:
 												  cue mod edit [flags]
 
 												Flags:
-												      --drop-replace string       remove a module replace from local-module.cue
-												      --drop-require string       remove a requirement
-												      --drop-source               remove the source field
-												      --language-version string   set language.version ('current' means current language version)
-												      --module string             set the module path
-												      --replace string            add a module replace (path@majorversion=replacement) to local-module.cue
-												      --require string            add a required module@version
-												      --source string             set the source field
+												      --drop-replace string        remove a module replace from local-module.cue
+												      --drop-require string        remove a requirement
+												      --drop-source[=true|false]   remove the source field
+												      --language-version string    set language.version ('current' means current language version)
+												      --module string              set the module path
+												      --replace string             add a module replace (path@majorversion=replacement) to local-module.cue
+												      --require string             add a required module@version
+												      --source string              set the source field ("self" or "git")
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

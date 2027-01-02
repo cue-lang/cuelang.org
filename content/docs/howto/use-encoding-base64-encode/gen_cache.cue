@@ -7,7 +7,7 @@ package site
 					page: {
 						cache: {
 							code: {
-								cc: "m1m6DL1lvEQm8NVNEdyjeCwCzuFeOd877mJsEGWn2CQ="
+								cc: "hEvQ+6GAmg9ogaA0jKRlXKupmEJmhb+RA2zFwXSB5PU="
 							}
 						}
 					}

@@ -7,7 +7,7 @@ package site
 					page: {
 						cache: {
 							multi_step: {
-								hash:       "6QHIST1KE4Q4NKVA36E34LIRTND4BPAEPV1QU9O4JOEUBUEQ3V4G===="
+								hash:       "SMBRP8UAPS857LT30UDSL9C6NDF9UNF6S86FBN1NVTK6DKT4QH7G===="
 								scriptHash: "37BT6DTJCA8615QVE576M4H53K8E2ND7B9JSB91BS547LKR9TFQ0===="
 								steps: [{
 									doc:      "# Access to Central Registry."

@@ -8,8 +8,8 @@ package site
 						page: {
 							cache: {
 								code: {
-									identifiers: "x1l2dcTLiObsPIuPYpE1AbwKZgEekUYHQrzvtZBkEAk="
-									tour:        "WWvWFjirQPfUYfR0yhe9+D8rxEr/rBxg1UVKMYv7Dhc="
+									identifiers: "V9Q1Bnd1thupDU1zJU3VSp//tMeZgFib9tchNh/6nak="
+									tour:        "9cLZ7WNUiCkEG5jkWfvi3mH3K6e60SgbW5LgcuaUlhI="
 								}
 							}
 						}

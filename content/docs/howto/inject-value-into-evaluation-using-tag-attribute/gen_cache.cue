@@ -7,10 +7,10 @@ package site
 					page: {
 						cache: {
 							code: {
-								string:  "6fHMu65VVOABbeVPilofugcwtlA/D8jsKfi7BtBzHTc="
-								number:  "CQ/DhvldHSAjasuoyF8ENwTOWDzKw4gEwDNcAeoWS8Q="
-								boolean: "lzKIBba7KvbSUjvJvWHOksrsL4vPsuvnOW+8pTrHUT8="
-								list:    "TUmXB7VNmdqvy6sVnS7sy/VbFG1bmyvuilC+LRygV98="
+								string:  "5tVmisvJ7yPDYpjhCI++zfYnx485clZQMdkeBfSUcr8="
+								number:  "mKdu5Yf+Q55LHvPSIvzP5J3L7hSD4XDcbjBmgUNUwoU="
+								boolean: "vM3KraNUsD0R3dTbQVrR9U4Zxqectll71kJuM/SKG+I="
+								list:    "0TONjqFW5DQcyEsFz13p2BY/8OuCuoi/ozacQoyzQJk="
 							}
 						}
 					}

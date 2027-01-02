@@ -7,16 +7,16 @@ package site
 					page: {
 						cache: {
 							code: {
-								"if-else before and after": "JQXpOqg79w/CZ/HHSTQ4cPiFKL2RPtebyeIdoyXdbg0="
-								"try-bind":                 "DrPA34kVi7dM00i/tX+78UQcMCPZNBvyGCBc0xmnigg="
-								"try-else":                 "bJdqeQVpKQcjFIbWOKD+LmS/CcJmUyH731IxXe4sWu4="
+								"if-else before and after": "UotaChQgz9w5dk5j3BUBLeJVDB6EgPDm4XBSnLugFxU="
+								"try-bind":                 "OzOdNkGIF17ESN9d/K7WygLzgNX7XCEucSshLtZsR+I="
+								"try-else":                 "X4rfuOiSdOmTJ8a2JCoc021dYdSXsOZiWglpbtgpQ7U="
 							}
 							multi_step: {
-								hash:       "5FU14ELKC51VGR4IC0PDL2FV0VQ7QIG6SQ7TISLL7KC1FC31HBB0===="
-								scriptHash: "6QSED1UMQU6F0F95R42V8SCR7I126EM72GJCTQKOKB8VIIBLGP3G===="
+								hash:       "1PU0VU6GAPE3GK6JBUEAN9UECQR0BB4TQU8BS1SF1AAMDFHH6FK0===="
+								scriptHash: "E3HL357J546AMBM8TKU3IB7V5NUCIFHHFCC23F23ID463IAF38JG===="
 								steps: [{
 									doc:      ""
-									cmd:      "export PATH=/cues/v0.17.0:$PATH"
+									cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 									exitCode: 0
 									output:   ""
 								}, {

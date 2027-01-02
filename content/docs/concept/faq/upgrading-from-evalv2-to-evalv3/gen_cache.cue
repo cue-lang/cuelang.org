@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								upload: {
-									"main.go":                 "YuW4whZ9gJMG42wuMrBOv1c3pm9TcBxKQzfMrZTRwRw="
-									"HIDDEN: required output": "3QuAP2ppoJ1/XVkSx8UZK/ZUtPmhQCyga53tIgXjM+g="
+									"main.go":                 "ZXOIJxfFXPeU8SR9EYchyTdlW3rM6NJ3domliXktLwM="
+									"HIDDEN: required output": "ufRvGAlQG3WNRYtGVHUzSx5CMfzdVRIGXD6Cdf+GUvk="
 								}
 								multi_step: {
-									hash:       "DQ867E1FELI01S4R38LE88MCPC5EPB2250K2IIVDVKATUSPHPIP0===="
+									hash:       "F2NOJKDLE61UPFOR15D9C17JJ9QAFPPLMV2H5K6RVP84BMVK7SA0===="
 									scriptHash: "R3592TOIRF8E83T86OPE9JL2LO00QI4FB0FQN7VAHQG7A25EKNIG===="
 									steps: [{
 										doc:      ""
@@ -60,7 +60,7 @@ package site
 										cmd:      "cue version"
 										exitCode: 0
 										output: """
-												cue version v0.17.0
+												cue version v0.19.0-0.dev.0.20261231170329-e9dfd72e6650
 												...
 
 												"""

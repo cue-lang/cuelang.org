@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "ACV8UDVREM5NFATNOF35RRUN19CBRCLH3NGR8SEBICJHCU8U0N20===="
-									scriptHash: "SO4G88TO2QKB0AJ1J9D840S98R8H5H0G7MH9OPVJOPRQK0MLA38G===="
+									hash:       "PAI8JTE1GMARJD4UTTVLJ67HO9QCCSESTNQCFABEG217LHQCCI10===="
+									scriptHash: "98HJTRCT5O41Q2FNKP10U95QP394TFUBK2I0Q37EBCTF9VMAJL40===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -22,8 +22,11 @@ package site
 										output: """
 												Publish the current module to an OCI registry. It consults
 												$CUE_REGISTRY to determine where the module should be published (see
-												"cue help environment" for details). Also note that this command does
-												no dependency or other checks at the moment.
+												"cue help environment" for details). The module must be tidy (see
+												"cue help mod tidy"), and, unless its source kind is "self", its VCS
+												state must be clean.
+
+												Symbolic links are not published; a warning lists any left out.
 
 												When the --dry-run flag is specified, nothing will actually be written
 												to a registry, but all other checks will take place.
@@ -38,15 +41,14 @@ package site
 												  cue mod publish <version> [flags]
 
 												Flags:
-												  -n, --dry-run      only run simulation
-												      --json         print verbose information in JSON format (implies --dry-run)
-												      --out string   write module contents to specified directory in OCI Image Layout format (implies --dry-run)
+												  -n, --dry-run[=true|false]   only run simulation
+												      --json[=true|false]      print verbose information in JSON format (implies --dry-run)
+												      --out string             write module contents to specified directory in OCI Image Layout format (implies --dry-run)
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

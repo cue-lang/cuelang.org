@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"api-cue": "pG4LK34F5T3jHuknjUy3wIsPlu+kMngyxfELmmojrRM="
-								"api-go":  "YBoYiTub+SyJUoy8GaFiPmifFdbu6dxWn5AN8wRe6DE="
+								"api-cue": "tYvxqDS6stVKglbYgu4sp/hkaeaXwih9g8VXLKrvGek="
+								"api-go":  "1VWfsgyTrDcMBkaq9HBBbJySBheS8nnnIL5DnmUeCcA="
 							}
 							code: {
-								"openapi-comparison": "2/L7rPkch4UCK+BNpGs0k6MPfkqFcsmAK2r53FUwqG4="
+								"openapi-comparison": "XrVOi5ORyC/EEl//vI8ijbT7hQ+A3D+n0iueTZPEtQg="
 							}
 							multi_step: {
-								hash:       "L6C7AQ8U9IJ2OGODQ3HNOKLUA0TJEKVPOIQ5UA091Q1EM358P8V0===="
-								scriptHash: "GA59K7QMA2VIBPRUAPUQK95S4SISDK4R0TP1LCEV9AKUR78VFRMG===="
+								hash:       "P8CVUAC5GSOCVKM990S1UVO5RAAVFMFAFB1DR3BTV9DOI7FEM8RG===="
+								scriptHash: "15AOJ2UHJOHOB3OVJPTKRR129SNEADV1QN35NHMS5UABIJSBNFBG===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -43,7 +43,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261231170329-e9dfd72e6650"
 									exitCode: 0
 									output: """
 											...

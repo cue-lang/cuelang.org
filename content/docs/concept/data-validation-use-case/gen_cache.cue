@@ -7,8 +7,8 @@ package site
 					page: {
 						cache: {
 							code: {
-								"client-side-validation": "xw1xdsaup81QF/ctqtn7j96cZFeKd6sVd6BOEaidCAc="
-								jsonschema:               "PFyGDxOsOqsyJBX5Yn8rjpS6BAy7/I3r9Ismx0xsa4g="
+								"client-side-validation": "RdpiKfUlUuYwEuhFX4pX7fLcCUk5l4GjxKPnLMfxASg="
+								jsonschema:               "pHe6hU5pQ81vBepvI5PINlrn80apivmRRUd9vS/HMJw="
 							}
 						}
 					}

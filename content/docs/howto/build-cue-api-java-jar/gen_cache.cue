@@ -7,11 +7,11 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"HIDDEN: configure Maven download cache": "WlOzkQZhDoLl2hpjffMPipPu0JSIOWgr7Kjyzqp8xFg="
-								"test load":                              "wt+u7L2Rr+SatTytFrIFo7PG5m/x6dCkawSaIPh1DTA="
+								"HIDDEN: configure Maven download cache": "zAWbIMiEf4aZIWkul4BL4zvCh4K6T6MCt04F+8P7neM="
+								"test load":                              "8l5F1hOyXTha6quyehUWi8kER8Tkd50QNgWmmDMK1UA="
 							}
 							multi_step: {
-								hash:       "KNAI1SROP00F9LEU3HS5DIKCKM5UBF6AOE7S5TOM8K0186V3RFL0===="
+								hash:       "F78BMGU1RRP1F6DJ38LRLNEDR98U1QI08TLISTQ2TN08LH818DD0===="
 								scriptHash: "D3P3UH58SHI11V1TRCCG8IUA6R9GR7J8MAFOVUOVTVDEO8T6MKEG===="
 								steps: [{
 									doc:      ""

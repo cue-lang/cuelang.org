@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "0KAGOTHR0TNOMFLDCM4P6ECLF07472GPSRA939CDSU1D95J5E24G===="
-									scriptHash: "HUG5MHNMAHQVHHF1BFM2NMADL0PK5KN5AD207C64FOQMDI4J3F20===="
+									hash:       "C2971685DESN7HN4A0PDR0F1KQ8CS3V8TMA1IFI41F1K24MQ43M0===="
+									scriptHash: "3BR4U5LMGJOJA6CDJN5IF5I8UKO44DEEL7QTPKVL5VK510VHE0KG===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -30,14 +30,14 @@ package site
 												  cue exp [command]
 
 												Available Commands:
+												  ast           inspect and manipulate CUE syntax trees
 												  gengotypes    generate Go types from CUE definitions
 												  writefs       remove and create files in bulk
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												Use "cue exp [command] --help" for more information about a command.
 

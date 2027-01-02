@@ -7,17 +7,17 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"cue get go - main cue":      "oTb2xVB9eoRIlfJSkzEck+Pq9pOw3wfcMjGm1wTf1w4="
-								"load cue - cue data":        "wUCbOA00D2p2y5sZUsA+hipirXWMQoB3lcUeK41odcs="
-								"load cue - main.go":         "QYWJx6qyQb7DwHzGuCnRwS1MKOD7wlfSisp7VjqNXuQ="
-								"load non-cue - main.go":     "icVhQZEWSket7BEYz4AF5HDE5g/UdAVor9nzfn3BQHQ="
-								"load non-cue - yaml file":   "GH7ILgHNmva594B6K6Ip809FYKd5LqKR4Ov33xyvmws="
-								"check go data - cue schema": "nifueQdGiU99yQHktwU28ZyzKAPBrT8MMboUlqYMZpI="
-								"check go data - main.go":    "kjmAyGOMpdLG7HwaRrthbGZp0wf+//+zWkACo5BIkOE="
+								"cue get go - main cue":      "YPA8pDvbVSBQkUUyteOlEOh90oCKfM5TCEIEmKaIhP4="
+								"load cue - cue data":        "6+0i8dCS3B7RK5+bYgQKq1XZz3twlPIo6P1Exow9gVw="
+								"load cue - main.go":         "OLU0fPtvfymr3/D8EcMYDXghf/rw8c1Z3x+3/lbhO+M="
+								"load non-cue - main.go":     "W5Kqpn4g+bMKSoBFZE+GVhqVXX30H34a7X8FHhP13w4="
+								"load non-cue - yaml file":   "WaqLFmJ0hAGZe67WPy3kFUD4MSgn6wyHYHMu1SUNb9w="
+								"check go data - cue schema": "7HSf9Kf3wnyA8/6DFIsYUiIkMeepH/zP5cjzxUa9j5Y="
+								"check go data - main.go":    "+mKo7l0Wuc5KF6zbs4tLxQy3WTzIpd1mPR6nyUVl+3w="
 							}
 							multi_step: {
-								hash:       "ELUBT1R8QLFCCLITG2F2344SSH2EAFK34K95OH0SIHCB21VCAPV0===="
-								scriptHash: "QCMBPTOP3P7OTHLH271I7SHDQT0DMOE4IHMHHG72CS434JH7F4R0===="
+								hash:       "ABMF54OAL2JCO5RQE3NFCKD2CSF360D2FHGTIHQPPS3RJJ5U7NV0===="
+								scriptHash: "3N7LK7QA08TG5LDP9LAVL6MV059FDEIQ2OA25FHFS1JCGHTHPPH0===="
 								steps: [{
 									doc:      ""
 									cmd:      "export LC_ALL=C"
@@ -97,9 +97,9 @@ package site
 									cmd:      "cue eval"
 									exitCode: 0
 									output: """
-											service: {}
-											deployment: {}
-											daemonSet: {}
+											service:     {}
+											deployment:  {}
+											daemonSet:   {}
 											statefulSet: {}
 
 											"""
@@ -118,7 +118,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261231170329-e9dfd72e6650"
 									exitCode: 0
 									output: """
 											...
@@ -140,9 +140,7 @@ package site
 											{
 											\tl: [1, 2, 3]
 											\tv: "hello"
-											\tmessage: {
-											\t\thello: "world!"
-											\t}
+											\tmessage: hello: "world!"
 											}
 
 											"""
@@ -174,7 +172,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261231170329-e9dfd72e6650"
 									exitCode: 0
 									output: """
 											...
@@ -224,7 +222,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261231170329-e9dfd72e6650"
 									exitCode: 0
 									output: """
 											...
@@ -244,7 +242,7 @@ package site
 									exitCode: 1
 									output: """
 											❌ Person: NOT ok
-											#Person.age: invalid value 999 (out of bound <=150)
+											2027/01/02 09:04:00 #Person.age: invalid value 999 (out of bound <=150)
 											exit status 1
 
 											"""

@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"initial x.yaml": "PBtlAv+sIOQ3do/7iqQyLaUNY2OsWzR95Bpd95aOpOI="
-								"initial x.cue":  "Tnc9xqfyCgdorJvY1h4mjsT74pqbFeD6yUmf2C9DHAA="
-								"another person": "VYG5/QSs3U9NbX4X146AJYeolfRx6eFqXa/CV474P+Y="
-								"fixed yaml":     "6nK3IsU4gYN9K83QFNg1RcqnL+rnkcecUBVbtgAmj9c="
+								"initial x.yaml": "ap1h7pRifTI4DU6qPeUASpWkSVPifAGpiEa4fAPtswk="
+								"initial x.cue":  "8iK6se+CQ3mGiRNWwf05cy3Ivxgfv5zlUDsQgEDv5wo="
+								"another person": "/mztAdMyRKGVLDpJkse4TmNIlSPgnOIk/Xuw5FMgIzE="
+								"fixed yaml":     "vTno9O8rFM8+c7BX06Vg0sidC6o8C8cwT5G0UJEHdz0="
 							}
 							multi_step: {
-								hash:       "8H0J85J55VQG9B2A2VTS53IP582PTBORV64FACPE5C7UL9ELTU30===="
-								scriptHash: "C4EFM89Q7KNVBA7IOJ3DV94IERP38E0P6JP82M64M56U8OD3P5B0===="
+								hash:       "EEBVK76TEKT0D2AJRGJFRMSSQ3P7NSQKJ7EHPPG04HLGAPHIIONG===="
+								scriptHash: "FCVR3RQM9KMC4K4253KBPI107J84GMJJJ8ULKG41E4AVUBFH6UUG===="
 								steps: [{
 									doc:      ""
 									cmd:      "cue vet -c x.cue x.yaml"
@@ -27,7 +27,7 @@ package site
 									output: """
 											people.Rob.age: conflicting values 42.2 and int (mismatched types float and int):
 											    ./x.cue:3:11
-											    ./x.cue:7:21
+											    ./x.cue:7:25
 											    ./x.yaml:12:10
 
 											"""

@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "SA09PDL798IC9UT27VEVDE1UAVG38LS3GER7N7DNNGCFQH11J53G===="
-									scriptHash: "BVHFO83ETPQSQM2GFRNPUOUC660TQKUVQVUD4504UAQDCFUG4QCG===="
+									hash:       "LJJSOE7D137NTTAKS1FQ5LPLS58FNT365MB2PHFNDIAVCC09H6KG===="
+									scriptHash: "17FN57M19U4IAOD3M1DSG4KHAP5T53U2SKN9BTI34GFP3MA6G4H0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -61,9 +61,10 @@ package site
 												Injecting values
 
 												The injection mechanism allows values to be injected into fields
-												that are not defined within the scope of a comprehension, list, or
-												optional field and that are marked with a "tag" attribute. For any
-												field of the form
+												that are marked with a "tag" attribute, that are labeled with an
+												identifier or a double-quoted string, and that are not defined
+												within a comprehension, list, pattern constraint, dynamic field,
+												optional field, or required field. For any field of the form
 
 												\tfield: x @tag(key)
 
@@ -130,6 +131,8 @@ package site
 												   cwd        working directory
 												   username   current username
 												   hostname   current hostname
+												   env        environment variables as a {[string]: string};
+												              use a hidden field to not export sensitive values
 												   rand       a random 128-bit integer
 
 

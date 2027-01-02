@@ -7,13 +7,13 @@ package site
 					page: {
 						cache: {
 							upload: {
-								cue:  "Nnx9lV+fc1ga0+TmLYBgqslkNHUP46HywRL8EIhwPLA="
-								data: "KyLp9l325RJlBUm1eD5VmvClJ2v/wAHjHbI+IVOnfoA="
-								go:   "eGyBSZDevnVI2YD8iRnR1ufNwa6I0VGHY4lb8fClcQY="
+								cue:  "MdjDccdPPUO86prL2B4+ebNgmlbznNeqx0BKmz0hiHU="
+								data: "NkO+DUvEwaWCqTlNuBEYWNZdfpQ+hWZI80074TdiPm0="
+								go:   "19fiGiK8MtFJNwGLpBzjmBUP91re1J94YvOw4r1Q8yo="
 							}
 							multi_step: {
-								hash:       "BQ7A2PB786RHBILFDH0J7QNLI4D1C3I9FEUORKPD9JREFH9VH840===="
-								scriptHash: "52IED33S0HBGE286PEQK68MFQ1HEC27CELAFIKARB5HSFESGB1TG===="
+								hash:       "CH1C9P0JQKBJJR4CJGFMTBLVSKO463I0JQF0M19553QPRQHAH2J0===="
+								scriptHash: "TP7UENSVVH34N8CUQNAOHR4LG65NLBM6NRELQQE9MQ8MM2T604AG===="
 								steps: [{
 									doc:      ""
 									cmd:      "export GOMODCACHE=/caches/gomodcache"
@@ -89,7 +89,7 @@ package site
 											"""
 								}, {
 									doc:      "#ellipsis 0"
-									cmd:      "go get cuelang.org/go@v0.17.0"
+									cmd:      "go get cuelang.org/go@v0.19.0-0.dev.0.20261231170329-e9dfd72e6650"
 									exitCode: 0
 									output: """
 											...
@@ -117,9 +117,7 @@ package site
 											\tdatabase:         "transactions"
 											\tpassword:         string
 											}
-											step2: {
-											\tpassword: "Ch^ngeMeBef0r3GoL!ve"
-											}
+											step2: {password: "Ch^ngeMeBef0r3GoL!ve"}
 											result: {
 											\tconnectionString: "postgres://alex:Ch^ngeMeBef0r3GoL!ve@prod.db.example.com:5432/transactions"
 											\tsystem:           "postgres"

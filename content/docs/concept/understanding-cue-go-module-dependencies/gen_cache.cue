@@ -7,8 +7,8 @@ package site
 					page: {
 						cache: {
 							code: {
-								"cuelang.org/go/cue/cuecontext": "9DneU9cRp5EcgUpJXGWScWLInV92RnS79e/6bayfbug="
-								"cuelang.org/go/cue/load":       "vB3AMWeBGtgDeEQB4bgDjbHkPljr8+5QcstOUzom7Lc="
+								"cuelang.org/go/cue/cuecontext": "MmnnTJw1PSMrwlRxRevSVi/6d5PKq0qOnVzD3NatJG4="
+								"cuelang.org/go/cue/load":       "TTfyfJBUbwvqMNl4nWbV67OgpBcA+Oc6aVZPQjmp6s8="
 							}
 						}
 					}

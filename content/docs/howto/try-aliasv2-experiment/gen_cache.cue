@@ -7,18 +7,18 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"1 old": "qF50AQVDYILTf5verQG7b+pgHdUydAtGneMwFE0++9A="
-								"1 new": "IMOeY7tQ6lGYr1Ih0OuilnvNcicwwpnGRfTCdZIJFX4="
+								"1 old": "oU2YpoouBmiDfRk+Z4eAglA0NQJ7uAR6RIgN7qblIR0="
+								"1 new": "De4M9i5qVGyWm3ijdZ2IebWVa9J97E1aJgJLz5rT2cw="
 							}
 							code: {
-								"2 new": "7goET82aahbs+91FdVKTtLPGINJLpup8s6fBx9sjXiY="
+								"2 new": "FlYxrugJFWzLwYwGRXQHERrvEESb20zC3J1EkJu4FDI="
 							}
 							multi_step: {
-								hash:       "OOBO09SS30RNF16MOAT6L6GC3JN99NQF9SAVRR7M3N5AOH6JENIG===="
-								scriptHash: "RJ1B2CE69SEF4HI418EN62U0DQVCBRGHOA49VF5D8CN5QSC1LUQ0===="
+								hash:       "JUONNCNCFKHRJHRJ7PI7S73CNUV0RGB1ERB65OIKRIV1FTEA514G===="
+								scriptHash: "93VP63LMALNU1VA6KF56OFICD174E2T33R103B7MLPM6QIR3QGVG===="
 								steps: [{
 									doc:      ""
-									cmd:      "export PATH=/cues/v0.17.0:$PATH"
+									cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 									exitCode: 0
 									output:   ""
 								}, {

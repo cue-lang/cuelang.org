@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "2M86V3TI4510KNGMAQ6KBCMI6F6LJOLNBG5UCTGM0CGO73F0TL8G===="
-									scriptHash: "PAI404POIKUUM99L8NCDFGN9D02KMNQ7P3GMJ306ECQ5U49VIE3G===="
+									hash:       "JCUJ3NR2U6Q65SPUGI791D9JP8ER06K8TH5278P1JG51F1TQCJU0===="
+									scriptHash: "OPLJOKDU419PM66J8EKTR1HT63PTUCK0DOVBP1DKVNAID2L4QSI0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -32,7 +32,9 @@ package site
 												CUE packages are specified as an import path. An import path
 												that begins with a "." or ".." element is a relative import path,
 												is interpreted as a file system path, and denotes the
-												package instance in that directory.
+												package instance in that directory. Inside a module, the directory
+												must also form a valid absolute import path when joined with the
+												module path, so its name cannot contain spaces, for example.
 
 												Otherwise, the import path P is absolute and denotes a package that
 												may be external, usually found in an external registry. It may also
@@ -66,7 +68,7 @@ package site
 												import paths.
 
 												Directory and file names that begin with "." or "_" are ignored,
-												unless explicitly listed as inputs. File with names ending "_tool.cue"
+												unless explicitly listed as inputs. Files with names ending "_tool.cue"
 												are ignored unless running "cue cmd" and they are in packages
 												explicitly mentioned on the command line. Files with names ending
 												"_test.cue" are ignored for the time being; they are reserved for
@@ -95,7 +97,7 @@ package site
 												"definitions". In all other cases, the -d flag is a CUE
 												expression that is evaluated within the package.
 
-												Examples (also see also "flags" and "filetypes" help topics):
+												Examples (see also "flags" and "filetypes" help topics):
 
 												# Show the definition of each package named foo for each
 												# directory dir under path.

@@ -7,15 +7,15 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"docker-compose.yml broken":          "I//l8IdHHr53NGvpNT6k5gShw8FTzHTDMJA2qgo84/Q="
-								schema:                               "hwew3seYHppGUFaahVQOEtvqLUvnbzS7fZgv9Ee7APg="
-								"docker-compose.yaml fixed":          "6zYPZYQxbTvQLay2M6tKbwPt1iIDfns3SCkg/I5oC/0="
-								"moreschema.cue":                     "fX0gNtSEkvOftatVeESyl4z/Q3WXFe4Ttq2eWEGIf1M="
-								"docker-compose.yaml really fixed":   "EsZsJJ3ytSC4S4WPlL9kF7p+5jlcCjraJLddCBY0PtM="
-								"link splotpolicy and splotservice1": "wX9tAGyW4+TbJ2fifoapm3xrZJX7I+tMad4I6zUOzak="
+								"docker-compose.yml broken":          "G1OpbSYetTDKQLpQHH+HGLBJYkpY7Q779rxsO4qn5V8="
+								schema:                               "piwzN0KIYDv5nXqtp8tEaW8/c3jbO0aN/yJi1rkLJkA="
+								"docker-compose.yaml fixed":          "8ZNUxxaX7IIWygSRvieZfzR2B3QBG1T0BG2GZsZ7+/8="
+								"moreschema.cue":                     "Us+Pe5kBy4VAyGrFZMNtHXemOAICjTT6Hs2aGRIXPKY="
+								"docker-compose.yaml really fixed":   "JRW7P66YNkG5LjBi1jpgsfQ+g2SqFlhCtM7zkcb5AGk="
+								"link splotpolicy and splotservice1": "L5WCm4Y2EoQzC2cJMR6769VtaVJiwB7jiEASXNZ/4V8="
 							}
 							multi_step: {
-								hash:       "E4VJ57TQU3AT6QV7V6VP10M1ACG0Q048GE3RKRN96F23J6CQNPC0===="
+								hash:       "267BQ015OI45O5ON5TUT5LVEBPEB09643FKU4D2LE1RT2BQEPL40===="
 								scriptHash: "D400CN0SES1U7PK9SLC4NJT5DJ9RNFL9M51DT6ONBCC5N2KGFOP0===="
 								steps: [{
 									doc:      ""
@@ -46,6 +46,7 @@ package site
 									exitCode: 1
 									output: """
 											services: field is required but not present:
+											    ./docker-compose.yaml:1:1
 											    ./schema.cue:4:2
 
 											"""
@@ -70,14 +71,10 @@ package site
 									exitCode: 0
 									output: """
 											module: "cue.example"
-											language: {
-											\tversion: "v0.17.0"
-											}
-											deps: {
-											\t"github.com/cue-tmp/jsonschema-pub/exp2/dockercompose@v0": {
-											\t\tv:       "v0.0.1"
-											\t\tdefault: true
-											\t}
+											language: version: "v0.19.0"
+											deps: "github.com/cue-tmp/jsonschema-pub/exp2/dockercompose@v0": {
+											\tv:       "v0.0.1"
+											\tdefault: true
 											}
 
 											"""

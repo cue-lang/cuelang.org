@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"x.json":       "BOpXziFk5qH1K2Hy5P6SZH6Ff2z12LWy1LCRE/EH9wA="
-								"x.cue":        "zVYR1Nowu0yV82Ocx86+pcxIvHREnr3YjUW+jb7M1i4="
-								"x.json v2":    "IQeXdKlPvYDjpOv6rN4giiRodT+pCn8V/ZXSoWOOzB8="
-								"fixed x.json": "XIsWCMLrjOvotxbLvJr+X1KMjmSerO0eeziWrlrxNwk="
+								"x.json":       "0+2NHmYqV3jRjV8PFurcXKhumut3O8ywVoNYX3YWZl4="
+								"x.cue":        "5wZQSZABDTeyybA5BkSYSPHOXzVej4G287hZiiNB4cw="
+								"x.json v2":    "q8JKj7xToCoLr7CpP+jS8+e87qB0Ophyuyg66QAfOZY="
+								"fixed x.json": "Z/mQ9S/sFdF5Zf5COLAJwQpOSpr8WQiYuTrkT89LNwQ="
 							}
 							multi_step: {
-								hash:       "0JMJKD17KJJMU3JJ5E54U6RL2VGKLQ7L2PCNIAO84CEDH7O1DNG0===="
-								scriptHash: "U165M0FDB210K43KGC992DB07G23RP7ULJKBO7O7UJ28GPM1DEFG===="
+								hash:       "AJLU7M38V8EBK7DG3GT842CHF7S7T1LFGQKT45OPAMS6H6OSHQ80===="
+								scriptHash: "AAA3CVDQRKSCMFV7CUP90CM199MG6USVJE9DE2KGITAA48SRPHGG===="
 								steps: [{
 									doc:      ""
 									cmd:      "cue vet -c x.cue x.json"
@@ -27,7 +27,7 @@ package site
 									output: """
 											people.Rob.age: conflicting values 42.2 and int (mismatched types float and int):
 											    ./x.cue:3:11
-											    ./x.cue:7:21
+											    ./x.cue:7:25
 											    ./x.json:15:20
 
 											"""

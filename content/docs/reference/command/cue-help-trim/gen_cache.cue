@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "KNTDJS19TCI84JKEBSBMVDIH7SUGTEKTOCA8PRHB4CIEV2S4OEA0===="
-									scriptHash: "184UNTVILN4M8S7MB9P9KAMTP68EQHP391AO9N1OT6OG2URK51R0===="
+									hash:       "NM97GI2TOF9D527A0GKO7BRVSB0B7B3E6S1VO5ULT19MN3H04470===="
+									scriptHash: "C2O71S09VAEHM9BSK6LJVVGHNKRL0GF1JNCIMQ1MESG4LQLQU3R0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -24,7 +24,8 @@ package site
 
 												A field, struct, or list is removed if it is implied by a constraint, such
 												as from an optional field matching a required field, a list type value,
-												a comprehension or any other implied content. It will modify the files in place.
+												a comprehension or any other implied content. It will modify the files in place,
+												except for standard input given as "-", which is written to standard output.
 
 
 												Limitations
@@ -34,7 +35,6 @@ package site
 												  they are included, but are only resolved on a best-effort basis.
 												- Disjunctions that contain structs in implied content cannot be used to
 												  remove fields.
-												- There is currently no verification step: manual verification is required.
 
 												Examples:
 
@@ -71,16 +71,17 @@ package site
 												  cue trim [flags] [inputs]
 
 												Flags:
-												  -n, --dry-run          only run simulation
-												  -f, --force            force overwriting existing files
-												  -o, --outfile string   filename or - for stdout with optional file prefix (run 'cue help filetypes' for more info)
-												      --trace            trace computation
+												  -n, --dry-run[=true|false]      only run simulation
+												  -f, --force[=true|false]        overwrite existing regular files
+												      --language-version string   fallback language version for input outside a module (for example, v0.17.0)
+												  -o, --outfile string            filename or - for stdout with optional file prefix (run 'cue help filetypes' for more info)
+												  -s, --simplify[=true|false]     simplify output
+												      --trace[=true|false]        trace computation
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

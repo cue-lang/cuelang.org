@@ -7,14 +7,14 @@ package site
 					page: {
 						cache: {
 							upload: {
-								"schema-v0.0.1":            "DhLa42njV1snBNxInMLjDYQTV4ttrW7blBcTfFhk7vc="
-								"config.cue":               "8UfG4xPB8IzouoAxuwP7MLMxSgXSAd1xbSnwnm9SzBY="
-								"second-module-to-publish": "K0aFl5DuAs3bR+u7AFDCjVjcGAnBeuyYc17HGOFeklY="
-								"update-frostyapp":         "HGDydenurFnippa8JfBYB979h2cEDXH3jb+AW7LAInk="
-								"schema-v0.1.0":            "cLqHJ+tAT1zO3WfmQxoSgFv0qIfMSiLjbfxm4AKdom0="
+								"schema-v0.0.1":            "1rUBfcg60MyC0Bnpo4cEtm1qVqIFUoUG8BqmkUIE0A4="
+								"config.cue":               "1O6QIe5tNTO7CqUsGesCigMdslNxxrGG9VzuZWBJpD8="
+								"second-module-to-publish": "pE4k/tdN4gpDtlycLl7/w1r3wS1VU025tQtZKlLhu8E="
+								"update-frostyapp":         "RU+2z35DF4qnBrptaMH+tCWszEV8t9R5dryBU3Qmkg0="
+								"schema-v0.1.0":            "JAT+8xCxZK33tciwy+LjbwhyMYkZL1Wryr6MHDjdZQw="
 							}
 							multi_step: {
-								hash:       "V4HQASFOVFSS7BJUMEPJ0TJUNPEFK7MKJR6BV0M4S892LMNUS620===="
+								hash:       "E3IFJ2548PA53QM5P912NI8DBS0SQ8GME6SKF00T8MJSITCKBNS0===="
 								scriptHash: "MHNUU8GT0EEGLQCV7OVKG62H1EG7POGJ8ANFSN43U1OTV4QH2F3G===="
 								steps: [{
 									doc:      ""
@@ -40,7 +40,7 @@ package site
 									cmd:      "cue version"
 									exitCode: 0
 									output: """
-											cue version v0.17.0
+											cue version v0.19.0-0.dev.0.20261231170329-e9dfd72e6650
 											...
 
 											"""
@@ -123,17 +123,9 @@ package site
 									exitCode: 0
 									output: """
 											module: "glacial-tech.example/frostyapp@v0"
-											language: {
-											\tversion: "v0.17.0"
-											}
-											source: {
-											\tkind: "git"
-											}
-											deps: {
-											\t"glacial-tech.example/frostyconfig@v0": {
-											\t\tv: "v0.0.1"
-											\t}
-											}
+											language: version: "v0.19.0"
+											source: kind:      "git"
+											deps: "glacial-tech.example/frostyconfig@v0": v: "v0.0.1"
 
 											"""
 								}, {
@@ -207,19 +199,11 @@ package site
 									exitCode: 0
 									output: """
 											module: "glacial-tech.example/frostyapp@v0"
-											language: {
-											\tversion: "v0.17.0"
-											}
-											source: {
-											\tkind: "git"
-											}
+											language: version: "v0.19.0"
+											source: kind:      "git"
 											deps: {
-											\t"glacial-tech.example/frostyconfig@v0": {
-											\t\tv: "v0.0.1"
-											\t}
-											\t"glacial-tech.example/frostytemplate@v0": {
-											\t\tv: "v0.0.1"
-											\t}
+											\t"glacial-tech.example/frostyconfig@v0": v:   "v0.0.1"
+											\t"glacial-tech.example/frostytemplate@v0": v: "v0.0.1"
 											}
 
 											"""

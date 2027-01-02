@@ -8,11 +8,11 @@ package site
 						page: {
 							cache: {
 								multi_step: {
-									hash:       "362IIM7MVDS0MHP233S8F5CR1TK29A8JCKH44FETUBCSSUVJ01E0===="
-									scriptHash: "5AGS0RG3IDQFHPV1HJILRQUIBJTIVJ4D7BQQK9NV8NRL2T7PHD0G===="
+									hash:       "551AFNT0GL2L3LENO5D5C0LI387KU6OHI41RH74HIRFRCQQD6PN0===="
+									scriptHash: "J0U3VK7RM2OJ1ON8S4HIJIVOHCSA4ATHDI7U2DBO4J2RJVF4VCA0===="
 									steps: [{
 										doc:      ""
-										cmd:      "export PATH=/cues/v0.17.0:$PATH"
+										cmd:      "export PATH=/cues/v0.19.0-0.dev.0.20261231170329-e9dfd72e6650:$PATH"
 										exitCode: 0
 										output:   ""
 									}, {
@@ -20,7 +20,7 @@ package site
 										cmd:      "cue help mod mirror"
 										exitCode: 0
 										output: """
-												This commmand ensures that a set of modules and their dependencies
+												This command ensures that a set of modules and their dependencies
 												are available ("mirrored") in a registry.
 
 												For each module specified on the command line, it ensures that the module and
@@ -40,7 +40,7 @@ package site
 												\tcue mod mirror --to my.registry.example foo.com/m1@v1.2.3 bar.org@v2
 
 												will copy the exact module foo.com/m1@v1.2.3 but the latest version
-												of bar.org@2, or all v2.x.y versions if --all-versions is given.
+												of bar.org@v2, or all v2.x.y versions if --all-versions is given.
 												If no major version is specified, the latest major version will be chosen.
 
 												By default the latest version is chosen by consulting the source registry,
@@ -53,18 +53,17 @@ package site
 												  cue mod mirror [module...] [flags]
 
 												Flags:
-												  -a, --all-versions   copy all available versions of the specified modules
-												  -n, --dry-run        only run simulation
-												      --from string    source registry (defaults to $CUE_REGISTRY)
-												  -m, --mod            mirror the current main module's dependency modules by default
-												      --no-deps        do not copy module dependencies
-												      --to string      destination registry (defaults to $CUE_REGISTRY)
+												  -a, --all-versions[=true|false]   copy all available versions of the specified modules
+												  -n, --dry-run[=true|false]        only run simulation
+												      --from string                 source registry (defaults to $CUE_REGISTRY)
+												  -m, --mod[=true|false]            mirror the current main module's dependency modules by default
+												      --no-deps[=true|false]        do not copy module dependencies
+												      --to string                   destination registry (defaults to $CUE_REGISTRY)
 
 												Global Flags:
-												  -E, --all-errors     print all available errors
-												  -C, --chdir string   change working directory before running command (must be the first flag)
-												  -i, --ignore         proceed in the presence of errors
-												  -s, --simplify       simplify output
+												  -E, --all-errors[=true|false]   print all available errors
+												  -C, --chdir string              change working directory before running command (must be the first flag)
+												  -i, --ignore[=true|false]       proceed in the presence of errors
 
 												"""
 									}]

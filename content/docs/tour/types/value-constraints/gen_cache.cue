@@ -8,7 +8,7 @@ package site
 						page: {
 							cache: {
 								code: {
-									"value constraint": "bPB5Etx3aQEgG+HiqJcsspaJThgTQMJRz0KNP1gVfmQ="
+									"value constraint": "3IAgYmqUfReJ1N0Vwx860r19bSM0y1pzxmu5ZvNptnY="
 								}
 							}
 						}
