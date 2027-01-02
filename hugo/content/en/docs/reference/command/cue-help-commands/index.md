@@ -25,9 +25,8 @@ Tasks are found as regular fields underneath the top-level "command" field,
 excluding hidden fields and definitions. Note that regular fields
 may be produced by comprehensions or from the result of other tasks,
 which can result in discovering more tasks.
-To avoid this, set the CUE_EXPERIMENT=cmdreferencepkg experiment flag.
 
-Inputs of tasks my refer to outputs of other tasks. The cue tool
+Inputs of tasks may refer to outputs of other tasks. The cue tool
 does a static analysis of the configuration and only starts tasks
 that are fully specified. Upon completion of each task, cue
 rewrites the instance, filling in the completed task, and
@@ -42,7 +41,7 @@ Examples:
 
 In this simple example, we define a workflow command called
 "hello", which declares a single task called "print" which uses
-"tool/exec.Run" to execute a shell command that echos output to
+"tool/exec.Run" to execute a shell command that echoes output to
 the terminal:
 
 	$ cat <<EOF > hello_tool.cue
@@ -70,12 +69,12 @@ We run the "hello" workflow command like this:
 	Hello Jan! Welcome to Amsterdam.
 
 
-In this example we declare the "prompted" workflow command which
+In this example we declare the "prompter" workflow command which
 has four tasks. The first task prompts the user for a string
-input. The second task depends on the first, and echos the
+input. The second task depends on the first, and echoes the
 response back to the user with a friendly message. The third task
 pipes the output from the second to a file. The fourth task pipes
-the output from the second to standard output (i.e. it echos it
+the output from the second to standard output (i.e. it echoes it
 again).
 
 	package foo
@@ -138,18 +137,18 @@ cuelang.org/go/pkg/tool/tool.cue.
 		//     mycmd [-n] names
 		$usage?: string
 
-		// $short is short description of what the command does.
+		// $short is a short description of what the command does.
 		$short?: string
 
 		// $long is a longer description that spans multiple lines and
-		// likely contain examples of usage of the command.
+		// likely contains examples of usage of the command.
 		$long?: string
 	}
 
 	// Tasks defines a hierarchy of tasks. A command completes if all
 	// tasks have run to completion.
 	Tasks: Task | {
-		[name=Name]: Tasks
+		[Name]: Tasks
 	}
 
 	// Name defines a valid task or command name.

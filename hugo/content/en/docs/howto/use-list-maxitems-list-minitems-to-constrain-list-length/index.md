@@ -67,6 +67,7 @@ f: [1, 2]
 $ cue vet -c
 f: incompatible list lengths (2 and 3):
     ./file.cue:6:4
+    ./file.cue:4:4
 {{< /code-tab >}}
 {{< /code-tabs >}}
 

@@ -71,22 +71,21 @@ For example:
 	# Use a different identifier for the import of the pubsub package.
 	cue refactor imports --ident otherPubSub github.com/cue-unity/services/pubsub
 
-	# Update only foo.com/bar, not (say) foo.com/baz/somethingelse
+	# Update only foo.com/bar, not (say) foo.com/bar/somethingelse
 	cue refactor imports --exact foo.com/bar foo.com/baz
 
 Usage:
-  cue refactor imports [<oldImportPath] <newImportPath> [flags]
+  cue refactor imports [<oldImportPath>] <newImportPath> [flags]
 
 Flags:
-      --all-major      match all versions when major version omitted
-      --exact          exact match for package path instead of prefix match
-      --ident string   specify imported identifier (implies --exact)
-      --update-ident   update imported identifier name too
+      --all-major[=true|false]      match all versions when major version omitted
+      --exact[=true|false]          exact match for package path instead of prefix match
+      --ident string                specify imported identifier (implies --exact)
+      --update-ident[=true|false]   update imported identifier name too
 
 Global Flags:
-  -E, --all-errors     print all available errors
-  -C, --chdir string   change working directory before running command (must be the first flag)
-  -i, --ignore         proceed in the presence of errors
-  -s, --simplify       simplify output
+  -E, --all-errors[=true|false]   print all available errors
+  -C, --chdir string              change working directory before running command (must be the first flag)
+  -i, --ignore[=true|false]       proceed in the presence of errors
 ````
 

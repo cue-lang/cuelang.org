@@ -19,7 +19,9 @@ named package in this directory.
 CUE packages are specified as an import path. An import path
 that begins with a "." or ".." element is a relative import path,
 is interpreted as a file system path, and denotes the
-package instance in that directory.
+package instance in that directory. Inside a module, the directory
+must also form a valid absolute import path when joined with the
+module path, so its name cannot contain spaces, for example.
 
 Otherwise, the import path P is absolute and denotes a package that
 may be external, usually found in an external registry. It may also
@@ -53,7 +55,7 @@ excluded from the result. "..." is not currently supported in external
 import paths.
 
 Directory and file names that begin with "." or "_" are ignored,
-unless explicitly listed as inputs. File with names ending "_tool.cue"
+unless explicitly listed as inputs. Files with names ending "_tool.cue"
 are ignored unless running "cue cmd" and they are in packages
 explicitly mentioned on the command line. Files with names ending
 "_test.cue" are ignored for the time being; they are reserved for
@@ -82,7 +84,7 @@ For JSON Schema the -d flag specifies a schema defined in
 "definitions". In all other cases, the -d flag is a CUE
 expression that is evaluated within the package.
 
-Examples (also see also "flags" and "filetypes" help topics):
+Examples (see also "flags" and "filetypes" help topics):
 
 # Show the definition of each package named foo for each
 # directory dir under path.
